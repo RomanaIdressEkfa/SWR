@@ -1,0 +1,8428 @@
+[{
+  "_id": {
+    "$oid": "67a89e2ef94e0ba3f83d8924"
+  },
+  "invoice": "INV-S2502090002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50a3dd0222889a038a01b"
+      },
+      "quantity": 1,
+      "price": 1800,
+      "_id": {
+        "$oid": "67a89e2ef94e0ba3f83d8925"
+      }
+    }
+  ],
+  "totalAmount": 1800,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-09T12:23:10.598Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-09T12:23:10.598Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a8a439f94e0ba3f83d8951"
+  },
+  "invoice": "INV-S2502090001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5da6fd0222889a038a3ea"
+      },
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67a8a439f94e0ba3f83d8952"
+      }
+    }
+  ],
+  "totalAmount": 1600,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-09T12:48:57.844Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-09T12:48:57.844Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a8a484f94e0ba3f83d896a"
+  },
+  "invoice": "INV-S2502090003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5da6fd0222889a038a3ea"
+      },
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67a8a484f94e0ba3f83d896b"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a3a46e25f20cf018a7bcd1"
+      },
+      "quantity": 1,
+      "price": 1580,
+      "_id": {
+        "$oid": "67a8a484f94e0ba3f83d896c"
+      }
+    }
+  ],
+  "totalAmount": 3180,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-09T12:50:12.160Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-09T12:50:12.160Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a8a5fff94e0ba3f83d89ad"
+  },
+  "invoice": "INV-S2502090004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5d6b5d0222889a038a3b4"
+      },
+      "quantity": 1,
+      "price": 1950,
+      "_id": {
+        "$oid": "67a8a5fff94e0ba3f83d89ae"
+      }
+    }
+  ],
+  "totalAmount": 1950,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-09T12:56:31.982Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-09T12:56:31.982Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a8a84af94e0ba3f83d89de"
+  },
+  "invoice": "INV-S2502090005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a268a325f20cf018a7bb17"
+      },
+      "quantity": 1,
+      "price": 3000,
+      "_id": {
+        "$oid": "67a8a84af94e0ba3f83d89df"
+      }
+    }
+  ],
+  "totalAmount": 3000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-09T13:06:18.863Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-09T13:06:18.863Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a8a86cf94e0ba3f83d89fe"
+  },
+  "invoice": "INV-S2502090006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a268a325f20cf018a7bb17"
+      },
+      "quantity": 1,
+      "price": 3000,
+      "_id": {
+        "$oid": "67a8a86cf94e0ba3f83d89ff"
+      }
+    }
+  ],
+  "totalAmount": 3000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-09T13:06:52.782Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-09T13:06:52.782Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9cdc6f94e0ba3f83d8b4e"
+  },
+  "invoice": "INV-S2502100001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a38c5225f20cf018a7bc3f"
+      },
+      "quantity": 1,
+      "price": 2900,
+      "_id": {
+        "$oid": "67a9cdc6f94e0ba3f83d8b4f"
+      }
+    }
+  ],
+  "totalAmount": 2900,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-10T09:58:30.165Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-10T09:58:30.165Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9d17bf94e0ba3f83d8bad"
+  },
+  "invoice": "INV-S2502100002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3a69a25f20cf018a7bce2"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67a9d17bf94e0ba3f83d8bae"
+      }
+    }
+  ],
+  "totalAmount": 2000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-10T10:14:19.311Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-10T10:14:19.311Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9d307f94e0ba3f83d8bc6"
+  },
+  "invoice": "INV-S2502100003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5d505d0222889a038a3a7"
+      },
+      "quantity": 1,
+      "price": 2300,
+      "_id": {
+        "$oid": "67a9d307f94e0ba3f83d8bc7"
+      }
+    }
+  ],
+  "totalAmount": 2300,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-10T10:20:55.452Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-10T10:20:55.452Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9e397f94e0ba3f83d8c2c"
+  },
+  "invoice": "INV-S2502100004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5d505d0222889a038a3a7"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67a9e397f94e0ba3f83d8c2d"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-10T11:31:35.248Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-10T11:31:35.248Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9e3f1f94e0ba3f83d8c49"
+  },
+  "invoice": "INV-S2502100005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a9de08f94e0ba3f83d8bf7"
+      },
+      "quantity": 1,
+      "price": 2150,
+      "_id": {
+        "$oid": "67a9e3f1f94e0ba3f83d8c4a"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a5da6fd0222889a038a3ea"
+      },
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67a9e3f1f94e0ba3f83d8c4b"
+      }
+    }
+  ],
+  "totalAmount": 3750,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-10T11:33:05.454Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-10T11:33:05.454Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9e421f94e0ba3f83d8c6d"
+  },
+  "invoice": "INV-S2502100006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3be6a25f20cf018a7bd79"
+      },
+      "quantity": 1,
+      "price": 2100,
+      "_id": {
+        "$oid": "67a9e421f94e0ba3f83d8c6e"
+      }
+    }
+  ],
+  "totalAmount": 2100,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-10T11:33:53.641Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-10T11:33:53.641Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ac7fa0f94e0ba3f83d8f0d"
+  },
+  "invoice": "INV-S2502120001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4e039d0222889a0389e6d"
+      },
+      "quantity": 1,
+      "price": 3050,
+      "_id": {
+        "$oid": "67ac7fa0f94e0ba3f83d8f0e"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a9de08f94e0ba3f83d8bf7"
+      },
+      "quantity": 1,
+      "price": 2150,
+      "_id": {
+        "$oid": "67ac7fa0f94e0ba3f83d8f0f"
+      }
+    }
+  ],
+  "totalAmount": 5200,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-12T11:01:52.104Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-12T11:01:52.104Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ac8a70f94e0ba3f83d8f4f"
+  },
+  "invoice": "INV-S2502120002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3c2d8d0222889a03899b9"
+      },
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "67ac8a70f94e0ba3f83d8f50"
+      }
+    }
+  ],
+  "totalAmount": 1900,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-12T11:48:00.339Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-12T11:48:00.339Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ac90a0f94e0ba3f83d8f69"
+  },
+  "invoice": "INV-S2502120003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a233b825f20cf018a7b8f2"
+      },
+      "quantity": 1,
+      "price": 1200,
+      "_id": {
+        "$oid": "67ac90a0f94e0ba3f83d8f6a"
+      }
+    }
+  ],
+  "totalAmount": 1200,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-12T12:14:24.813Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-12T12:14:24.813Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ac9177f94e0ba3f83d8f85"
+  },
+  "invoice": "INV-S2502120004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50a3dd0222889a038a01b"
+      },
+      "quantity": 1,
+      "price": 1800,
+      "_id": {
+        "$oid": "67ac9177f94e0ba3f83d8f86"
+      }
+    }
+  ],
+  "totalAmount": 1800,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-12T12:17:59.919Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-12T12:17:59.919Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ac92fef94e0ba3f83d8fa3"
+  },
+  "invoice": "INV-S2502120005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a395a225f20cf018a7bc55"
+      },
+      "quantity": 2,
+      "price": 1160,
+      "_id": {
+        "$oid": "67ac92fef94e0ba3f83d8fa4"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a3c2d8d0222889a03899b9"
+      },
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "67ac92fef94e0ba3f83d8fa5"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a2861c25f20cf018a7bb93"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67ac92fef94e0ba3f83d8fa6"
+      }
+    }
+  ],
+  "totalAmount": 6570,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-12T12:24:30.602Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-12T12:24:30.602Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ac9ccbf94e0ba3f83d8ff3"
+  },
+  "invoice": "INV-S2502120006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a68d43f94e0ba3f83d8598"
+      },
+      "quantity": 1,
+      "price": 1100,
+      "_id": {
+        "$oid": "67ac9ccbf94e0ba3f83d8ff4"
+      }
+    }
+  ],
+  "totalAmount": 1100,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-12T13:06:19.765Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-12T13:06:19.765Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ac9ce4f94e0ba3f83d9017"
+  },
+  "invoice": "INV-S2502120007",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67ac968ff94e0ba3f83d8fcf"
+      },
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "67ac9ce4f94e0ba3f83d9018"
+      }
+    }
+  ],
+  "totalAmount": 2550,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-12T13:06:44.949Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-12T13:06:44.949Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67aca9bdf94e0ba3f83d90c7"
+  },
+  "invoice": "INV-S2502120008",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a8718df94e0ba3f83d88c8"
+      },
+      "quantity": 1,
+      "price": 3500,
+      "_id": {
+        "$oid": "67aca9bdf94e0ba3f83d90c8"
+      }
+    }
+  ],
+  "totalAmount": 3500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-12T14:01:33.440Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-12T14:01:33.440Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ada267f94e0ba3f83d9199"
+  },
+  "invoice": "INV-S2502130001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4ddf6d0222889a0389e5f"
+      },
+      "quantity": 1,
+      "price": 1450,
+      "_id": {
+        "$oid": "67ada267f94e0ba3f83d919a"
+      }
+    }
+  ],
+  "totalAmount": 1450,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-13T07:42:31.700Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-13T07:42:31.700Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67adc57ff94e0ba3f83d91d8"
+  },
+  "invoice": "INV-S2502130002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3a69a25f20cf018a7bce2"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67adc57ff94e0ba3f83d91d9"
+      }
+    }
+  ],
+  "totalAmount": 2000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-13T10:12:15.867Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-13T10:12:15.867Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67adc7ecf94e0ba3f83d91fd"
+  },
+  "invoice": "INV-S2502130003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50d82d0222889a038a15b"
+      },
+      "quantity": 1,
+      "price": 2400,
+      "_id": {
+        "$oid": "67adc7ecf94e0ba3f83d91fe"
+      }
+    }
+  ],
+  "totalAmount": 2400,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-13T10:22:36.469Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-13T10:22:36.469Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67aef4c1f94e0ba3f83d9388"
+  },
+  "invoice": "INV-S2502140001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3badf25f20cf018a7bd21"
+      },
+      "quantity": 1,
+      "price": 2400,
+      "_id": {
+        "$oid": "67aef4c1f94e0ba3f83d9389"
+      }
+    }
+  ],
+  "totalAmount": 2400,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-14T07:46:09.124Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-14T07:46:09.124Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67aefa3ff94e0ba3f83d93ab"
+  },
+  "invoice": "INV-S2502140002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a9b11bf94e0ba3f83d8aff"
+      },
+      "quantity": 1,
+      "price": 1800,
+      "_id": {
+        "$oid": "67aefa3ff94e0ba3f83d93ac"
+      }
+    }
+  ],
+  "totalAmount": 1800,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-14T08:09:35.825Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-14T08:09:35.825Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67af2908f94e0ba3f83d946f"
+  },
+  "invoice": "INV-S2502140003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5d6b5d0222889a038a3b4"
+      },
+      "quantity": 1,
+      "price": 1950,
+      "_id": {
+        "$oid": "67af2908f94e0ba3f83d9470"
+      }
+    }
+  ],
+  "totalAmount": 1950,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-14T11:29:12.030Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-14T11:29:12.030Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b053a8f94e0ba3f83d9591"
+  },
+  "invoice": "INV-S2502150001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50d82d0222889a038a15b"
+      },
+      "quantity": 1,
+      "price": 2400,
+      "_id": {
+        "$oid": "67b053a8f94e0ba3f83d9592"
+      }
+    }
+  ],
+  "totalAmount": 2400,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-15T08:43:20.377Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-15T08:43:20.377Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b18a90df471f5f58b0ac40"
+  },
+  "invoice": "INV-S2502160001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50d82d0222889a038a15b"
+      },
+      "quantity": 1,
+      "price": 2400,
+      "_id": {
+        "$oid": "67b18a90df471f5f58b0ac41"
+      }
+    }
+  ],
+  "totalAmount": 2400,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-16T06:49:52.534Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-16T06:49:52.534Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b18bfedf471f5f58b0ac7e"
+  },
+  "invoice": "INV-S2502160002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50d82d0222889a038a15b"
+      },
+      "quantity": 1,
+      "price": 2400,
+      "_id": {
+        "$oid": "67b18bfedf471f5f58b0ac7f"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a233b825f20cf018a7b8f2"
+      },
+      "quantity": 1,
+      "price": 1200,
+      "_id": {
+        "$oid": "67b18bfedf471f5f58b0ac80"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a5effbd0222889a038a4ff"
+      },
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67b18bfedf471f5f58b0ac81"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6aef7f94e0ba3f83d874a"
+      },
+      "quantity": 1,
+      "price": 170,
+      "_id": {
+        "$oid": "67b18bfedf471f5f58b0ac82"
+      }
+    }
+  ],
+  "totalAmount": 5370,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-16T06:55:58.201Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-16T06:55:58.201Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b18fbfdf471f5f58b0aca9"
+  },
+  "invoice": "INV-S2502160003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a39a1b25f20cf018a7bc8b"
+      },
+      "quantity": 1,
+      "price": 230,
+      "_id": {
+        "$oid": "67b18fbfdf471f5f58b0acaa"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6839bf94e0ba3f83d828f"
+      },
+      "quantity": 1,
+      "price": 220,
+      "_id": {
+        "$oid": "67b18fbfdf471f5f58b0acab"
+      }
+    }
+  ],
+  "totalAmount": 450,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-16T07:11:59.909Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-16T07:11:59.909Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b1fa9edf471f5f58b0b12e"
+  },
+  "invoice": "INV-S2502160004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5dc4ed0222889a038a3f8"
+      },
+      "quantity": 1,
+      "price": 190,
+      "_id": {
+        "$oid": "67b1fa9edf471f5f58b0b12f"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6a0dff94e0ba3f83d86a4"
+      },
+      "quantity": 1,
+      "price": 210,
+      "_id": {
+        "$oid": "67b1fa9edf471f5f58b0b130"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a662c8d0222889a038a77b"
+      },
+      "quantity": 1,
+      "price": 150,
+      "_id": {
+        "$oid": "67b1fa9edf471f5f58b0b131"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6acccf94e0ba3f83d8736"
+      },
+      "quantity": 1,
+      "price": 110,
+      "_id": {
+        "$oid": "67b1fa9edf471f5f58b0b132"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a666d2d0222889a038a787"
+      },
+      "quantity": 1,
+      "price": 150,
+      "_id": {
+        "$oid": "67b1fa9edf471f5f58b0b133"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67b176aadf471f5f58b0ac07"
+      },
+      "quantity": 1,
+      "price": 130,
+      "_id": {
+        "$oid": "67b1fa9edf471f5f58b0b134"
+      }
+    }
+  ],
+  "totalAmount": 940,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-16T14:47:58.269Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-16T14:47:58.269Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b31a3adf471f5f58b0b381"
+  },
+  "invoice": "INV-S2502170001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67b06f7af94e0ba3f83d96ec"
+      },
+      "quantity": 1,
+      "price": 2800,
+      "_id": {
+        "$oid": "67b31a3adf471f5f58b0b382"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a21c4d25f20cf018a7b89d"
+      },
+      "quantity": 1,
+      "price": 290,
+      "_id": {
+        "$oid": "67b31a3adf471f5f58b0b383"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a4e686d0222889a0389eb1"
+      },
+      "quantity": 1,
+      "price": 170,
+      "_id": {
+        "$oid": "67b31a3adf471f5f58b0b384"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6ae71f94e0ba3f83d8745"
+      },
+      "quantity": 1,
+      "price": 210,
+      "_id": {
+        "$oid": "67b31a3adf471f5f58b0b385"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a220fa25f20cf018a7b8ad"
+      },
+      "quantity": 1,
+      "price": 170,
+      "_id": {
+        "$oid": "67b31a3adf471f5f58b0b386"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6a0dff94e0ba3f83d86a4"
+      },
+      "quantity": 1,
+      "price": 210,
+      "_id": {
+        "$oid": "67b31a3adf471f5f58b0b387"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a1ef5b25f20cf018a7b819"
+      },
+      "quantity": 1,
+      "price": 350,
+      "_id": {
+        "$oid": "67b31a3adf471f5f58b0b388"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6ac3af94e0ba3f83d8705"
+      },
+      "quantity": 1,
+      "price": 240,
+      "_id": {
+        "$oid": "67b31a3adf471f5f58b0b389"
+      }
+    }
+  ],
+  "totalAmount": 4440,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-17T11:15:06.348Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-17T11:15:06.348Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b322acdf471f5f58b0b3d4"
+  },
+  "invoice": "INV-S2502170002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a395a225f20cf018a7bc55"
+      },
+      "quantity": 1,
+      "price": 1160,
+      "_id": {
+        "$oid": "67b322acdf471f5f58b0b3d5"
+      }
+    }
+  ],
+  "totalAmount": 1160,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-17T11:51:08.114Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-17T11:51:08.114Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b326cadf471f5f58b0b40e"
+  },
+  "invoice": "INV-S2502170003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5e4add0222889a038a457"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67b326cadf471f5f58b0b40f"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a5d505d0222889a038a3a7"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67b326cadf471f5f58b0b410"
+      }
+    }
+  ],
+  "totalAmount": 4700,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-17T12:08:42.811Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-17T12:08:42.811Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b32d4ddf471f5f58b0b480"
+  },
+  "invoice": "INV-S2502170004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3be6a25f20cf018a7bd79"
+      },
+      "quantity": 1,
+      "price": 2100,
+      "_id": {
+        "$oid": "67b32d4ddf471f5f58b0b481"
+      }
+    }
+  ],
+  "totalAmount": 2100,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-17T12:36:29.829Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-17T12:36:29.829Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b330d8df471f5f58b0b50c"
+  },
+  "invoice": "INV-S2502170005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6727bd0222889a038a7a5"
+      },
+      "quantity": 1,
+      "price": 270,
+      "_id": {
+        "$oid": "67b330d8df471f5f58b0b50d"
+      }
+    }
+  ],
+  "totalAmount": 270,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-17T12:51:36.795Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-17T12:51:36.795Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b336dfdf471f5f58b0b54f"
+  },
+  "invoice": "INV-S2502170006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5f480d0222889a038a536"
+      },
+      "quantity": 1,
+      "price": 1740,
+      "_id": {
+        "$oid": "67b336dfdf471f5f58b0b550"
+      }
+    }
+  ],
+  "totalAmount": 1740,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-17T13:17:19.014Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-17T13:17:19.014Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b5bb00df471f5f58b0ba5e"
+  },
+  "invoice": "INV-S2502190001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5e5c1d0222889a038a466"
+      },
+      "quantity": 1,
+      "price": 2050,
+      "_id": {
+        "$oid": "67b5bb00df471f5f58b0ba5f"
+      }
+    }
+  ],
+  "totalAmount": 2050,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-19T11:05:36.744Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-19T11:05:36.744Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b5bdd3df471f5f58b0ba81"
+  },
+  "invoice": "INV-S2502190002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2861c25f20cf018a7bb93"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67b5bdd3df471f5f58b0ba82"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-19T11:17:39.722Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-19T11:17:39.722Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b5c310df471f5f58b0bb15"
+  },
+  "invoice": "INV-S2502190003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3be6a25f20cf018a7bd79"
+      },
+      "quantity": 1,
+      "price": 2100,
+      "_id": {
+        "$oid": "67b5c310df471f5f58b0bb16"
+      }
+    }
+  ],
+  "totalAmount": 2100,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-19T11:40:00.862Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-19T11:40:00.862Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b5c99adf471f5f58b0bb44"
+  },
+  "invoice": "INV-S2502190004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5d89fd0222889a038a3c7"
+      },
+      "quantity": 1,
+      "price": 2480,
+      "_id": {
+        "$oid": "67b5c99adf471f5f58b0bb45"
+      }
+    }
+  ],
+  "totalAmount": 2480,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-19T12:07:54.469Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-19T12:07:54.469Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b5caf5df471f5f58b0bb64"
+  },
+  "invoice": "INV-S2502190005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50d82d0222889a038a15b"
+      },
+      "quantity": 1,
+      "price": 2400,
+      "_id": {
+        "$oid": "67b5caf5df471f5f58b0bb65"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a233b825f20cf018a7b8f2"
+      },
+      "quantity": 1,
+      "price": 1200,
+      "_id": {
+        "$oid": "67b5caf5df471f5f58b0bb66"
+      }
+    }
+  ],
+  "totalAmount": 3600,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-19T12:13:41.328Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-19T12:13:41.328Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b857efdf471f5f58b0be9f"
+  },
+  "invoice": "INV-S2502210001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4ecd3d0222889a0389ef8"
+      },
+      "quantity": 1,
+      "price": 1750,
+      "_id": {
+        "$oid": "67b857efdf471f5f58b0bea0"
+      }
+    }
+  ],
+  "totalAmount": 1750,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-21T10:39:43.030Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-21T10:39:43.030Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b8587adf471f5f58b0beb9"
+  },
+  "invoice": "INV-S2502210002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5da6fd0222889a038a3ea"
+      },
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67b8587adf471f5f58b0beba"
+      }
+    }
+  ],
+  "totalAmount": 1600,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-21T10:42:02.569Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-21T10:42:02.569Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b862cddf471f5f58b0bef4"
+  },
+  "invoice": "INV-S2502210003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a27a8e25f20cf018a7bb5d"
+      },
+      "quantity": 1,
+      "price": 2300,
+      "_id": {
+        "$oid": "67b862cddf471f5f58b0bef5"
+      }
+    }
+  ],
+  "totalAmount": 2300,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-21T11:26:05.725Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-21T11:26:05.725Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b86befdf471f5f58b0bf88"
+  },
+  "invoice": "INV-S2502210004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a26bd425f20cf018a7bb2a"
+      },
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "67b86befdf471f5f58b0bf89"
+      }
+    }
+  ],
+  "totalAmount": 1900,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-21T12:05:03.883Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-21T12:05:03.883Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b872f5df471f5f58b0bfc7"
+  },
+  "invoice": "INV-S2502210005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3c2d8d0222889a03899b9"
+      },
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "67b872f5df471f5f58b0bfc8"
+      }
+    }
+  ],
+  "totalAmount": 1900,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-21T12:35:01.527Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-21T12:35:01.527Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b99927df471f5f58b0c44f"
+  },
+  "invoice": "INV-S2502220001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6a63ef94e0ba3f83d86d9"
+      },
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67b99927df471f5f58b0c450"
+      }
+    }
+  ],
+  "totalAmount": 1600,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-22T09:30:15.423Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-22T09:30:15.423Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b9a255df471f5f58b0c52d"
+  },
+  "invoice": "INV-S2502220002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5f115d0222889a038a50d"
+      },
+      "quantity": 1,
+      "price": 1620,
+      "_id": {
+        "$oid": "67b9a255df471f5f58b0c52e"
+      }
+    }
+  ],
+  "totalAmount": 1620,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-22T10:09:25.238Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-22T10:09:25.238Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b9a316df471f5f58b0c5c4"
+  },
+  "invoice": "INV-S2502220003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50774d0222889a038a00b"
+      },
+      "quantity": 1,
+      "price": 2230,
+      "_id": {
+        "$oid": "67b9a316df471f5f58b0c5c5"
+      }
+    }
+  ],
+  "totalAmount": 2230,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-22T10:12:38.069Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-22T10:12:38.069Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bb0360df471f5f58b0ce0e"
+  },
+  "invoice": "INV-S2502230001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3a69a25f20cf018a7bce2"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67bb0360df471f5f58b0ce0f"
+      }
+    }
+  ],
+  "totalAmount": 2000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-23T11:15:44.689Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-23T11:15:44.689Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bb0ce8df471f5f58b0ce51"
+  },
+  "invoice": "INV-S2502230002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5e5c1d0222889a038a466"
+      },
+      "quantity": 1,
+      "price": 2050,
+      "_id": {
+        "$oid": "67bb0ce8df471f5f58b0ce52"
+      }
+    }
+  ],
+  "totalAmount": 2050,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-23T11:56:24.300Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-23T11:56:24.300Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bc54c5df471f5f58b0d078"
+  },
+  "invoice": "INV-S2502240001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5d89fd0222889a038a3c7"
+      },
+      "quantity": 1,
+      "price": 2480,
+      "_id": {
+        "$oid": "67bc54c5df471f5f58b0d079"
+      }
+    }
+  ],
+  "totalAmount": 2480,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-24T11:15:17.470Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-24T11:15:17.470Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bc558ddf471f5f58b0d092"
+  },
+  "invoice": "INV-S2502240002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a220fa25f20cf018a7b8ad"
+      },
+      "quantity": 2,
+      "price": 170,
+      "_id": {
+        "$oid": "67bc558ddf471f5f58b0d093"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a1f08725f20cf018a7b81f"
+      },
+      "quantity": 1,
+      "price": 230,
+      "_id": {
+        "$oid": "67bc558ddf471f5f58b0d094"
+      }
+    }
+  ],
+  "totalAmount": 570,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-24T11:18:37.136Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-24T11:18:37.136Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bc82b4df471f5f58b0d361"
+  },
+  "invoice": "INV-S2502240003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a39bb525f20cf018a7bc93"
+      },
+      "quantity": 1,
+      "price": 2600,
+      "_id": {
+        "$oid": "67bc82b4df471f5f58b0d362"
+      }
+    }
+  ],
+  "totalAmount": 2600,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-24T14:31:16.315Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-24T14:31:16.315Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bc8360df471f5f58b0d380"
+  },
+  "invoice": "INV-S2502240004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a39bb525f20cf018a7bc93"
+      },
+      "quantity": 1,
+      "price": 2600,
+      "_id": {
+        "$oid": "67bc8360df471f5f58b0d381"
+      }
+    }
+  ],
+  "totalAmount": 2600,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-24T14:34:08.570Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-24T14:34:08.570Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bc8627df471f5f58b0d460"
+  },
+  "invoice": "INV-S2502240005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a9a831f94e0ba3f83d8add"
+      },
+      "quantity": 1,
+      "price": 2100,
+      "_id": {
+        "$oid": "67bc8627df471f5f58b0d461"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a5e748d0222889a038a481"
+      },
+      "quantity": 1,
+      "price": 1720,
+      "_id": {
+        "$oid": "67bc8627df471f5f58b0d462"
+      }
+    }
+  ],
+  "totalAmount": 3820,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-24T14:45:59.703Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-24T14:45:59.703Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67beafb4df471f5f58b0e67f"
+  },
+  "invoice": "INV-S2502260001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67be2d69df471f5f58b0e479"
+      },
+      "quantity": 1,
+      "price": 3550,
+      "_id": {
+        "$oid": "67beafb4df471f5f58b0e680"
+      }
+    }
+  ],
+  "totalAmount": 3550,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-26T06:07:48.442Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T06:07:48.442Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bef0b7df471f5f58b0ea01"
+  },
+  "invoice": "INV-S2502260002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3a2d825f20cf018a7bcc5"
+      },
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "67bef0b7df471f5f58b0ea02"
+      }
+    }
+  ],
+  "totalAmount": 1650,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-26T10:45:11.037Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T10:45:11.037Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bef112df471f5f58b0ea1d"
+  },
+  "invoice": "INV-S2502260003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4e039d0222889a0389e6d"
+      },
+      "quantity": 1,
+      "price": 3050,
+      "_id": {
+        "$oid": "67bef112df471f5f58b0ea1e"
+      }
+    }
+  ],
+  "totalAmount": 3050,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-26T10:46:42.321Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T10:46:42.321Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bef62cdf471f5f58b0ea99"
+  },
+  "invoice": "INV-S2502260004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67bef612df471f5f58b0ea7e"
+      },
+      "quantity": 1,
+      "price": 350,
+      "_id": {
+        "$oid": "67bef62cdf471f5f58b0ea9a"
+      }
+    }
+  ],
+  "totalAmount": 350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-26T11:08:28.677Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T11:08:28.677Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c02f5ddf471f5f58b0f394"
+  },
+  "invoice": "INV-S2502270001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3a2d825f20cf018a7bcc5"
+      },
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "67c02f5ddf471f5f58b0f395"
+      }
+    }
+  ],
+  "totalAmount": 1650,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-27T09:24:45.386Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-27T09:24:45.386Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c030e8df471f5f58b0f3eb"
+  },
+  "invoice": "INV-S2502270002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5edfad0222889a038a4e7"
+      },
+      "quantity": 1,
+      "price": 1050,
+      "_id": {
+        "$oid": "67c030e8df471f5f58b0f3ec"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a25a7f25f20cf018a7b97d"
+      },
+      "quantity": 1,
+      "price": 250,
+      "_id": {
+        "$oid": "67c030e8df471f5f58b0f3ed"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6ac3af94e0ba3f83d8705"
+      },
+      "quantity": 1,
+      "price": 240,
+      "_id": {
+        "$oid": "67c030e8df471f5f58b0f3ee"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6727bd0222889a038a7a5"
+      },
+      "quantity": 1,
+      "price": 270,
+      "_id": {
+        "$oid": "67c030e8df471f5f58b0f3ef"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6ae71f94e0ba3f83d8745"
+      },
+      "quantity": 1,
+      "price": 210,
+      "_id": {
+        "$oid": "67c030e8df471f5f58b0f3f0"
+      }
+    }
+  ],
+  "totalAmount": 2020,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-27T09:31:20.567Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-27T09:31:20.567Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c04081df471f5f58b0f523"
+  },
+  "invoice": "INV-S2502270003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3988d25f20cf018a7bc7d"
+      },
+      "quantity": 1,
+      "price": 1960,
+      "_id": {
+        "$oid": "67c04081df471f5f58b0f524"
+      }
+    }
+  ],
+  "totalAmount": 1960,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-27T10:37:53.960Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-27T10:37:53.960Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c0432ddf471f5f58b0f556"
+  },
+  "invoice": "INV-S2502270004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a9de08f94e0ba3f83d8bf7"
+      },
+      "quantity": 1,
+      "price": 2150,
+      "_id": {
+        "$oid": "67c0432ddf471f5f58b0f557"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6c436f94e0ba3f83d879f"
+      },
+      "quantity": 1,
+      "price": 340,
+      "_id": {
+        "$oid": "67c0432ddf471f5f58b0f558"
+      }
+    }
+  ],
+  "totalAmount": 2490,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-27T10:49:17.084Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-27T10:49:17.084Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c04484df471f5f58b0f583"
+  },
+  "invoice": "INV-S2502270005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a1ef5b25f20cf018a7b819"
+      },
+      "quantity": 1,
+      "price": 350,
+      "_id": {
+        "$oid": "67c04484df471f5f58b0f584"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6c220f94e0ba3f83d8796"
+      },
+      "quantity": 1,
+      "price": 130,
+      "_id": {
+        "$oid": "67c04484df471f5f58b0f585"
+      }
+    }
+  ],
+  "totalAmount": 480,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-27T10:55:00.655Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-27T10:55:00.655Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c060fcdf471f5f58b0f7bb"
+  },
+  "invoice": "INV-S2502270006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a21c4d25f20cf018a7b89d"
+      },
+      "quantity": 1,
+      "price": 290,
+      "_id": {
+        "$oid": "67c060fcdf471f5f58b0f7bc"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a274fe25f20cf018a7bb49"
+      },
+      "quantity": 1,
+      "price": 2650,
+      "_id": {
+        "$oid": "67c060fcdf471f5f58b0f7bd"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a4ff2ed0222889a0389f9b"
+      },
+      "quantity": 1,
+      "price": 1770,
+      "_id": {
+        "$oid": "67c060fcdf471f5f58b0f7be"
+      }
+    }
+  ],
+  "totalAmount": 4710,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-27T12:56:28.670Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-27T12:56:28.670Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c16057df471f5f58b10793"
+  },
+  "invoice": "INV-S2502280001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67ad8cf9f94e0ba3f83d9118"
+      },
+      "quantity": 1,
+      "price": 2650,
+      "_id": {
+        "$oid": "67c16057df471f5f58b10794"
+      }
+    }
+  ],
+  "totalAmount": 2650,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T07:05:59.678Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T07:05:59.678Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c16501df471f5f58b107f9"
+  },
+  "invoice": "INV-S2502280002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a8718df94e0ba3f83d88c8"
+      },
+      "quantity": 1,
+      "price": 3500,
+      "_id": {
+        "$oid": "67c16501df471f5f58b107fa"
+      }
+    }
+  ],
+  "totalAmount": 3500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T07:25:53.389Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T07:25:53.389Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c17964df471f5f58b10a95"
+  },
+  "invoice": "INV-S2502280003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67b1f795df471f5f58b0b101"
+      },
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "67c17964df471f5f58b10a96"
+      }
+    }
+  ],
+  "totalAmount": 2550,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T08:52:52.329Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T08:52:52.329Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c186cedf471f5f58b10bdc"
+  },
+  "invoice": "INV-S2502280004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6839bf94e0ba3f83d828f"
+      },
+      "quantity": 1,
+      "price": 220,
+      "_id": {
+        "$oid": "67c186cedf471f5f58b10bdd"
+      }
+    }
+  ],
+  "totalAmount": 220,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T09:50:06.887Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T09:50:06.887Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c18872df471f5f58b10bfc"
+  },
+  "invoice": "INV-S2502280005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5da6fd0222889a038a3ea"
+      },
+      "quantity": 2,
+      "price": 1600,
+      "_id": {
+        "$oid": "67c18872df471f5f58b10bfd"
+      }
+    }
+  ],
+  "totalAmount": 3200,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T09:57:06.470Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T09:57:06.470Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c188aadf471f5f58b10c26"
+  },
+  "invoice": "INV-S2502280006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a26bd425f20cf018a7bb2a"
+      },
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "67c188aadf471f5f58b10c27"
+      }
+    }
+  ],
+  "totalAmount": 1900,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T09:58:02.717Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T09:58:02.717Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c188f2df471f5f58b10c5e"
+  },
+  "invoice": "INV-S2502280007",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4e383d0222889a0389e91"
+      },
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "67c188f2df471f5f58b10c5f"
+      }
+    }
+  ],
+  "totalAmount": 1650,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T09:59:14.762Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T09:59:14.762Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c1893bdf471f5f58b10ca3"
+  },
+  "invoice": "INV-S2502280008",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67b1f4dbdf471f5f58b0b0f0"
+      },
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "67c1893bdf471f5f58b10ca4"
+      }
+    }
+  ],
+  "totalAmount": 2550,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T10:00:27.707Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T10:00:27.707Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c190cadf471f5f58b10eb5"
+  },
+  "invoice": "INV-S2502280009",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4fbb3d0222889a0389f87"
+      },
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "67c190cadf471f5f58b10eb6"
+      }
+    }
+  ],
+  "totalAmount": 1900,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T10:32:42.697Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T10:32:42.697Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c1954edf471f5f58b10edf"
+  },
+  "invoice": "INV-S2502280010",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a21c4d25f20cf018a7b89d"
+      },
+      "quantity": 1,
+      "price": 290,
+      "_id": {
+        "$oid": "67c1954edf471f5f58b10ee0"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a692aff94e0ba3f83d85d9"
+      },
+      "quantity": 1,
+      "price": 260,
+      "_id": {
+        "$oid": "67c1954edf471f5f58b10ee1"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6ae71f94e0ba3f83d8745"
+      },
+      "quantity": 1,
+      "price": 210,
+      "_id": {
+        "$oid": "67c1954edf471f5f58b10ee2"
+      }
+    }
+  ],
+  "totalAmount": 760,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T10:51:58.655Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T10:51:58.655Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c1b8f3df471f5f58b1121a"
+  },
+  "invoice": "INV-S2502280011",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3a69a25f20cf018a7bce2"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67c1b8f3df471f5f58b1121b"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a21c4d25f20cf018a7b89d"
+      },
+      "quantity": 1,
+      "price": 290,
+      "_id": {
+        "$oid": "67c1b8f3df471f5f58b1121c"
+      }
+    }
+  ],
+  "totalAmount": 2290,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T13:24:03.528Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T13:24:03.528Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c1c134df471f5f58b112a9"
+  },
+  "invoice": "INV-S2502280012",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2298c25f20cf018a7b8c7"
+      },
+      "quantity": 1,
+      "price": 170,
+      "_id": {
+        "$oid": "67c1c134df471f5f58b112aa"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a5da6fd0222889a038a3ea"
+      },
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67c1c134df471f5f58b112ab"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a26bd425f20cf018a7bb2a"
+      },
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "67c1c134df471f5f58b112ac"
+      }
+    }
+  ],
+  "totalAmount": 3670,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T13:59:16.647Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T13:59:16.647Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c1c4cedf471f5f58b11315"
+  },
+  "invoice": "INV-S2502280013",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67b1f4dbdf471f5f58b0b0f0"
+      },
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "67c1c4cedf471f5f58b11316"
+      }
+    }
+  ],
+  "totalAmount": 2550,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-02-28T14:14:38.713Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T14:14:38.713Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c2b1aadf471f5f58b11e47"
+  },
+  "invoice": "INV-S2503010001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3badf25f20cf018a7bd21"
+      },
+      "quantity": 1,
+      "price": 2400,
+      "_id": {
+        "$oid": "67c2b1aadf471f5f58b11e48"
+      }
+    }
+  ],
+  "totalAmount": 2400,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-01T07:05:14.753Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-01T07:05:14.753Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c2b5f2df471f5f58b11f34"
+  },
+  "invoice": "INV-S2503010002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2895125f20cf018a7bb9d"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67c2b5f2df471f5f58b11f35"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-01T07:23:30.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-01T07:23:30.637Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c2d0eddf471f5f58b124ba"
+  },
+  "invoice": "INV-S2503010003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5dff9d0222889a038a41c"
+      },
+      "quantity": 1,
+      "price": 2300,
+      "_id": {
+        "$oid": "67c2d0eddf471f5f58b124bb"
+      }
+    }
+  ],
+  "totalAmount": 2300,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-01T09:18:37.923Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-01T09:18:37.923Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c2d69adf471f5f58b12580"
+  },
+  "invoice": "INV-S2503010004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67ad8cf9f94e0ba3f83d9118"
+      },
+      "quantity": 1,
+      "price": 2650,
+      "_id": {
+        "$oid": "67c2d69adf471f5f58b12581"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a3a2d825f20cf018a7bcc5"
+      },
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "67c2d69adf471f5f58b12582"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a4e56fd0222889a0389ea5"
+      },
+      "quantity": 1,
+      "price": 1450,
+      "_id": {
+        "$oid": "67c2d69adf471f5f58b12583"
+      }
+    }
+  ],
+  "totalAmount": 5750,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-01T09:42:50.663Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-01T09:42:50.663Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c2e5a8df471f5f58b12b5d"
+  },
+  "invoice": "INV-S2503010005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a60e40d0222889a038a659"
+      },
+      "quantity": 1,
+      "price": 1300,
+      "_id": {
+        "$oid": "67c2e5a8df471f5f58b12b5e"
+      }
+    }
+  ],
+  "totalAmount": 1300,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-01T10:47:04.115Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-01T10:47:04.115Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c2f4cadf471f5f58b12de5"
+  },
+  "invoice": "INV-S2503010006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3a69a25f20cf018a7bce2"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67c2f4cadf471f5f58b12de6"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a4ff2ed0222889a0389f9b"
+      },
+      "quantity": 1,
+      "price": 1770,
+      "_id": {
+        "$oid": "67c2f4cadf471f5f58b12de7"
+      }
+    }
+  ],
+  "totalAmount": 3770,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-01T11:51:38.563Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-01T11:51:38.563Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c3002cdf471f5f58b133d2"
+  },
+  "invoice": "INV-S2503010007",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3b55e25f20cf018a7bd01"
+      },
+      "quantity": 1,
+      "price": 200,
+      "_id": {
+        "$oid": "67c3002cdf471f5f58b133d3"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a69ec1f94e0ba3f83d869a"
+      },
+      "quantity": 1,
+      "price": 260,
+      "_id": {
+        "$oid": "67c3002cdf471f5f58b133d4"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a1f5dc25f20cf018a7b826"
+      },
+      "quantity": 1,
+      "price": 220,
+      "_id": {
+        "$oid": "67c3002cdf471f5f58b133d5"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a1ef5b25f20cf018a7b819"
+      },
+      "quantity": 1,
+      "price": 350,
+      "_id": {
+        "$oid": "67c3002cdf471f5f58b133d6"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6c436f94e0ba3f83d879f"
+      },
+      "quantity": 1,
+      "price": 340,
+      "_id": {
+        "$oid": "67c3002cdf471f5f58b133d7"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a3a12225f20cf018a7bcb9"
+      },
+      "quantity": 1,
+      "price": 1020,
+      "_id": {
+        "$oid": "67c3002cdf471f5f58b133d8"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a5da6fd0222889a038a3ea"
+      },
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67c3002cdf471f5f58b133d9"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6025cd0222889a038a5e4"
+      },
+      "quantity": 1,
+      "price": 2600,
+      "_id": {
+        "$oid": "67c3002cdf471f5f58b133da"
+      }
+    }
+  ],
+  "totalAmount": 6590,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-01T12:40:12.899Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-01T12:40:12.899Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c321dfdf471f5f58b13805"
+  },
+  "invoice": "INV-S2503010008",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5eae3d0222889a038a4b2"
+      },
+      "quantity": 1,
+      "price": 2150,
+      "_id": {
+        "$oid": "67c321dfdf471f5f58b13806"
+      }
+    }
+  ],
+  "totalAmount": 2150,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-01T15:03:59.919Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-01T15:03:59.919Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c32214df471f5f58b138be"
+  },
+  "invoice": "INV-S2503010009",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67bef612df471f5f58b0ea7e"
+      },
+      "quantity": 1,
+      "price": 350,
+      "_id": {
+        "$oid": "67c32214df471f5f58b138bf"
+      }
+    }
+  ],
+  "totalAmount": 350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-01T15:04:52.939Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-01T15:04:52.939Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c55317df471f5f58b14436"
+  },
+  "invoice": "INV-S2503030001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6dd1ff94e0ba3f83d87bd"
+      },
+      "quantity": 1,
+      "price": 2200,
+      "_id": {
+        "$oid": "67c55317df471f5f58b14437"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6a836f94e0ba3f83d86e0"
+      },
+      "quantity": 1,
+      "price": 1800,
+      "_id": {
+        "$oid": "67c55317df471f5f58b14438"
+      }
+    }
+  ],
+  "totalAmount": 4000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-03T06:58:31.220Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-03T06:58:31.220Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c57b64df471f5f58b14889"
+  },
+  "invoice": "INV-S2503030002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c13e3bdf471f5f58b1039b"
+      },
+      "quantity": 1,
+      "price": 2250,
+      "_id": {
+        "$oid": "67c57b64df471f5f58b1488a"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a2624f25f20cf018a7ba4b"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67c57b64df471f5f58b1488b"
+      }
+    }
+  ],
+  "totalAmount": 4250,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-03T09:50:28.279Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-03T09:50:28.279Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c57d01df471f5f58b149cc"
+  },
+  "invoice": "INV-S2503030003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3a69a25f20cf018a7bce2"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67c57d01df471f5f58b149cd"
+      }
+    }
+  ],
+  "totalAmount": 2000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-03T09:57:21.451Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-03T09:57:21.451Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c57d12df471f5f58b149e3"
+  },
+  "invoice": "INV-S2503030004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3a69a25f20cf018a7bce2"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67c57d12df471f5f58b149e4"
+      }
+    }
+  ],
+  "totalAmount": 2000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-03T09:57:38.400Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-03T09:57:38.400Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c57e6ddf471f5f58b14a0a"
+  },
+  "invoice": "INV-S2503030005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a21bab25f20cf018a7b897"
+      },
+      "quantity": 1,
+      "price": 250,
+      "_id": {
+        "$oid": "67c57e6ddf471f5f58b14a0b"
+      }
+    }
+  ],
+  "totalAmount": 250,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-03T10:03:25.763Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-03T10:03:25.763Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c57e94df471f5f58b14a25"
+  },
+  "invoice": "INV-S2503030006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2895125f20cf018a7bb9d"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67c57e94df471f5f58b14a26"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-03T10:04:04.334Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-03T10:04:04.334Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c57eb8df471f5f58b14a42"
+  },
+  "invoice": "INV-S2503030007",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5dff9d0222889a038a41c"
+      },
+      "quantity": 1,
+      "price": 2300,
+      "_id": {
+        "$oid": "67c57eb8df471f5f58b14a43"
+      }
+    }
+  ],
+  "totalAmount": 2300,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-03T10:04:40.695Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-03T10:04:40.695Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6ae6cdf471f5f58b15828"
+  },
+  "invoice": "INV-S2503040001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6c436f94e0ba3f83d879f"
+      },
+      "quantity": 1,
+      "price": 340,
+      "_id": {
+        "$oid": "67c6ae6cdf471f5f58b15829"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67c31e6ddf471f5f58b137a0"
+      },
+      "quantity": 1,
+      "price": 80,
+      "_id": {
+        "$oid": "67c6ae6cdf471f5f58b1582a"
+      }
+    }
+  ],
+  "totalAmount": 420,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T07:40:28.932Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T07:40:28.932Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6b6e6df471f5f58b158ec"
+  },
+  "invoice": "INV-S2503040002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6bcfdf94e0ba3f83d8787"
+      },
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "67c6b6e6df471f5f58b158ed"
+      }
+    }
+  ],
+  "totalAmount": 300,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T08:16:38.224Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T08:16:38.224Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6b7ebdf471f5f58b15904"
+  },
+  "invoice": "INV-S2503040003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67adce17f94e0ba3f83d9232"
+      },
+      "quantity": 1,
+      "price": 1400,
+      "_id": {
+        "$oid": "67c6b7ebdf471f5f58b15905"
+      }
+    }
+  ],
+  "totalAmount": 1400,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T08:20:59.553Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T08:20:59.553Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6d016df471f5f58b15c91"
+  },
+  "invoice": "INV-S2503040004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4ddf6d0222889a0389e5f"
+      },
+      "quantity": 1,
+      "price": 1450,
+      "_id": {
+        "$oid": "67c6d016df471f5f58b15c92"
+      }
+    }
+  ],
+  "totalAmount": 1450,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:04:06.490Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:04:06.490Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6d978df471f5f58b15db3"
+  },
+  "invoice": "INV-S2503040005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6d978df471f5f58b15db4"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:44:08.194Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:44:08.194Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6d98edf471f5f58b15dd1"
+  },
+  "invoice": "INV-S2503040006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6d98edf471f5f58b15dd2"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:44:30.418Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:44:30.418Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6d9a5df471f5f58b15df1"
+  },
+  "invoice": "INV-S2503040007",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6d9a5df471f5f58b15df2"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:44:53.289Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:44:53.289Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6d9c0df471f5f58b15e13"
+  },
+  "invoice": "INV-S2503040008",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6d9c0df471f5f58b15e14"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:45:20.886Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:45:20.886Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6d9d7df471f5f58b15e37"
+  },
+  "invoice": "INV-S2503040009",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6d9d7df471f5f58b15e38"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:45:43.094Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:45:43.094Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6da23df471f5f58b15e5d"
+  },
+  "invoice": "INV-S2503040010",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6da23df471f5f58b15e5e"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:46:59.662Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:46:59.662Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6da4adf471f5f58b15e85"
+  },
+  "invoice": "INV-S2503040011",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6da4adf471f5f58b15e86"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:47:38.788Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:47:38.788Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6da57df471f5f58b15eaf"
+  },
+  "invoice": "INV-S2503040012",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6da57df471f5f58b15eb0"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:47:51.160Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:47:51.160Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6da87df471f5f58b15edb"
+  },
+  "invoice": "INV-S2503040013",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6da87df471f5f58b15edc"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:48:39.106Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:48:39.106Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6da9cdf471f5f58b15f09"
+  },
+  "invoice": "INV-S2503040014",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6da9cdf471f5f58b15f0a"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:49:00.400Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:49:00.400Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6daaddf471f5f58b15f39"
+  },
+  "invoice": "INV-S2503040015",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6daaddf471f5f58b15f3a"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:49:17.671Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:49:17.671Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6dacbdf471f5f58b15f6b"
+  },
+  "invoice": "INV-S2503040016",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6dacbdf471f5f58b15f6c"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:49:47.242Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:49:47.242Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6dadedf471f5f58b15f9f"
+  },
+  "invoice": "INV-S2503040017",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6dadedf471f5f58b15fa0"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:50:06.789Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:50:06.789Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6daf2df471f5f58b15fd5"
+  },
+  "invoice": "INV-S2503040018",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6daf2df471f5f58b15fd6"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:50:26.848Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:50:26.848Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6db03df471f5f58b1600d"
+  },
+  "invoice": "INV-S2503040019",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6db03df471f5f58b1600e"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:50:43.147Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:50:43.147Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6db17df471f5f58b16047"
+  },
+  "invoice": "INV-S2503040020",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6db17df471f5f58b16048"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:51:03.426Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:51:03.426Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6db28df471f5f58b16083"
+  },
+  "invoice": "INV-S2503040021",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6db28df471f5f58b16084"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:51:20.862Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:51:20.862Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6db3adf471f5f58b160c1"
+  },
+  "invoice": "INV-S2503040022",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6db3adf471f5f58b160c2"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:51:38.770Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:51:38.770Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6db4cdf471f5f58b16108"
+  },
+  "invoice": "INV-S2503040023",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6db4cdf471f5f58b16109"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:51:56.773Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:51:56.773Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6db5bdf471f5f58b1614a"
+  },
+  "invoice": "INV-S2503040024",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6db5bdf471f5f58b1614b"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:52:11.372Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:52:11.372Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6dc3fdf471f5f58b161a9"
+  },
+  "invoice": "INV-S2503040025",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67c6dc3fdf471f5f58b161aa"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T10:55:59.573Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T10:55:59.573Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6dfb3df471f5f58b162dc"
+  },
+  "invoice": "INV-S2503040026",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c6d47adf471f5f58b15d93"
+      },
+      "quantity": 1,
+      "price": 250,
+      "_id": {
+        "$oid": "67c6dfb3df471f5f58b162dd"
+      }
+    }
+  ],
+  "totalAmount": 250,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T11:10:43.351Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T11:10:43.351Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c711e5df471f5f58b168a9"
+  },
+  "invoice": "INV-S2503040027",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67ad8cf9f94e0ba3f83d9118"
+      },
+      "quantity": 1,
+      "price": 2650,
+      "_id": {
+        "$oid": "67c711e5df471f5f58b168aa"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a3be6a25f20cf018a7bd79"
+      },
+      "quantity": 1,
+      "price": 2100,
+      "_id": {
+        "$oid": "67c711e5df471f5f58b168ab"
+      }
+    }
+  ],
+  "totalAmount": 4750,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T14:44:53.182Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T14:44:53.182Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c8075afe82da60504958e8"
+  },
+  "invoice": "INV-S2503050001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a274fe25f20cf018a7bb49"
+      },
+      "quantity": 1,
+      "price": 2650,
+      "_id": {
+        "$oid": "67c8075afe82da60504958e9"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a39a1b25f20cf018a7bc8b"
+      },
+      "quantity": 1,
+      "price": 230,
+      "_id": {
+        "$oid": "67c8075afe82da60504958ea"
+      }
+    }
+  ],
+  "totalAmount": 2880,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-05T08:12:10.272Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-05T08:12:10.272Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c83612fe82da6050495ebd"
+  },
+  "invoice": "INV-S2503050002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2861c25f20cf018a7bb93"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67c83612fe82da6050495ebe"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-05T11:31:30.652Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-05T11:31:30.652Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c84439fe82da6050495fdd"
+  },
+  "invoice": "INV-S2503050003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6bcfdf94e0ba3f83d8787"
+      },
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "67c84439fe82da6050495fde"
+      }
+    }
+  ],
+  "totalAmount": 300,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-05T12:31:53.138Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-05T12:31:53.138Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c84479fe82da6050495ff7"
+  },
+  "invoice": "INV-S2503050004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2861c25f20cf018a7bb93"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67c84479fe82da6050495ff8"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-05T12:32:57.102Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-05T12:32:57.102Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c84539fe82da6050496013"
+  },
+  "invoice": "INV-S2503050005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c65feadf471f5f58b154cf"
+      },
+      "quantity": 1,
+      "price": 2800,
+      "_id": {
+        "$oid": "67c84539fe82da6050496014"
+      }
+    }
+  ],
+  "totalAmount": 2800,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-05T12:36:09.397Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-05T12:36:09.397Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c969f6fe82da6050496a9f"
+  },
+  "invoice": "INV-S2503060001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4e686d0222889a0389eb1"
+      },
+      "quantity": 1,
+      "price": 170,
+      "_id": {
+        "$oid": "67c969f6fe82da6050496aa0"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a66e83d0222889a038a795"
+      },
+      "quantity": 1,
+      "price": 270,
+      "_id": {
+        "$oid": "67c969f6fe82da6050496aa1"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a26dd925f20cf018a7bb36"
+      },
+      "quantity": 1,
+      "price": 280,
+      "_id": {
+        "$oid": "67c969f6fe82da6050496aa2"
+      }
+    }
+  ],
+  "totalAmount": 720,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-06T09:25:10.055Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-06T09:25:10.055Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c96bb6fe82da6050496ac2"
+  },
+  "invoice": "INV-S2503060002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2861c25f20cf018a7bb93"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67c96bb6fe82da6050496ac3"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-06T09:32:38.680Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-06T09:32:38.680Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c97610fe82da6050497370"
+  },
+  "invoice": "INV-S2503060003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2861c25f20cf018a7bb93"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67c97610fe82da6050497371"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-06T10:16:48.602Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-06T10:16:48.602Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c99e8dfe82da6050497830"
+  },
+  "invoice": "INV-S2503060004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6c436f94e0ba3f83d879f"
+      },
+      "quantity": 1,
+      "price": 340,
+      "_id": {
+        "$oid": "67c99e8dfe82da6050497831"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a666d2d0222889a038a787"
+      },
+      "quantity": 1,
+      "price": 150,
+      "_id": {
+        "$oid": "67c99e8dfe82da6050497832"
+      }
+    }
+  ],
+  "totalAmount": 490,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-06T13:09:33.146Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-06T13:09:33.146Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67caa943fe82da6050498ae5"
+  },
+  "invoice": "INV-S2503070001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3988d25f20cf018a7bc7d"
+      },
+      "quantity": 1,
+      "price": 1960,
+      "_id": {
+        "$oid": "67caa943fe82da6050498ae6"
+      }
+    }
+  ],
+  "totalAmount": 1960,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-07T08:07:31.799Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-07T08:07:31.799Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67caa9ddfe82da6050498afa"
+  },
+  "invoice": "INV-S2503070002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c31e6ddf471f5f58b137a0"
+      },
+      "quantity": 1,
+      "price": 80,
+      "_id": {
+        "$oid": "67caa9ddfe82da6050498afb"
+      }
+    }
+  ],
+  "totalAmount": 80,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-07T08:10:05.837Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-07T08:10:05.837Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cabd9ffe82da6050498c79"
+  },
+  "invoice": "INV-S2503070003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50d82d0222889a038a15b"
+      },
+      "quantity": 2,
+      "price": 2400,
+      "_id": {
+        "$oid": "67cabd9ffe82da6050498c7a"
+      }
+    }
+  ],
+  "totalAmount": 4800,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-07T09:34:23.789Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-07T09:34:23.789Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67caecb3fe82da6050499004"
+  },
+  "invoice": "INV-S2503070004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c9dbaffe82da6050498572"
+      },
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "67caecb3fe82da6050499005"
+      }
+    }
+  ],
+  "totalAmount": 2550,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-07T12:55:15.854Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-07T12:55:15.854Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67caedabfe82da605049902e"
+  },
+  "invoice": "INV-S2503070005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5ecded0222889a038a4d8"
+      },
+      "quantity": 1,
+      "price": 1250,
+      "_id": {
+        "$oid": "67caedabfe82da605049902f"
+      }
+    }
+  ],
+  "totalAmount": 1250,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-07T12:59:23.671Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-07T12:59:23.671Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67caf752fe82da60504991d4"
+  },
+  "invoice": "INV-S2503070006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a39e1425f20cf018a7bca9"
+      },
+      "quantity": 1,
+      "price": 1450,
+      "_id": {
+        "$oid": "67caf752fe82da60504991d5"
+      }
+    }
+  ],
+  "totalAmount": 1450,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-07T13:40:34.316Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-07T13:40:34.316Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cc141c489d05b08f61fe82"
+  },
+  "invoice": "INV-S2503080001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3be6a25f20cf018a7bd79"
+      },
+      "quantity": 1,
+      "price": 2100,
+      "_id": {
+        "$oid": "67cc141c489d05b08f61fe83"
+      }
+    }
+  ],
+  "totalAmount": 2100,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-08T09:55:40.900Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-08T09:55:40.900Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cc153e489d05b08f61fe97"
+  },
+  "invoice": "INV-S2503080002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a60e40d0222889a038a659"
+      },
+      "quantity": 1,
+      "price": 1300,
+      "_id": {
+        "$oid": "67cc153e489d05b08f61fe98"
+      }
+    }
+  ],
+  "totalAmount": 1300,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-08T10:00:30.379Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-08T10:00:30.379Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cc169b489d05b08f61feb2"
+  },
+  "invoice": "INV-S2503080003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67b32d62df471f5f58b0b48b"
+      },
+      "quantity": 1,
+      "price": 2450,
+      "_id": {
+        "$oid": "67cc169b489d05b08f61feb3"
+      }
+    }
+  ],
+  "totalAmount": 2450,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-08T10:06:19.064Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-08T10:06:19.064Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cc1772489d05b08f61fed4"
+  },
+  "invoice": "INV-S2503080004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a9de08f94e0ba3f83d8bf7"
+      },
+      "quantity": 1,
+      "price": 2150,
+      "_id": {
+        "$oid": "67cc1772489d05b08f61fed5"
+      }
+    }
+  ],
+  "totalAmount": 2150,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-08T10:09:54.460Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-08T10:09:54.460Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cc18b5489d05b08f61ff00"
+  },
+  "invoice": "INV-S2503080005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5effbd0222889a038a4ff"
+      },
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67cc18b5489d05b08f61ff01"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a4e949d0222889a0389ece"
+      },
+      "quantity": 1,
+      "price": 3400,
+      "_id": {
+        "$oid": "67cc18b5489d05b08f61ff02"
+      }
+    }
+  ],
+  "totalAmount": 5000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-08T10:15:17.938Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-08T10:15:17.938Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cc1967489d05b08f61ff22"
+  },
+  "invoice": "INV-S2503080006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2895125f20cf018a7bb9d"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67cc1967489d05b08f61ff23"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-08T10:18:15.478Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-08T10:18:15.478Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cc2358489d05b08f6202c1"
+  },
+  "invoice": "INV-S2503080007",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5eae3d0222889a038a4b2"
+      },
+      "quantity": 1,
+      "price": 2150,
+      "_id": {
+        "$oid": "67cc2358489d05b08f6202c2"
+      }
+    }
+  ],
+  "totalAmount": 2150,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-08T11:00:40.799Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-08T11:00:40.799Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cc236c489d05b08f6202e3"
+  },
+  "invoice": "INV-S2503080008",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67cbf777489d05b08f61fb55"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cc236c489d05b08f6202e4"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-08T11:01:00.899Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-08T11:01:00.899Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cc2387489d05b08f620307"
+  },
+  "invoice": "INV-S2503080009",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67cc1b32489d05b08f620281"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67cc2387489d05b08f620308"
+      }
+    }
+  ],
+  "totalAmount": 2000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-08T11:01:27.820Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-08T11:01:27.820Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cc2399489d05b08f62032e"
+  },
+  "invoice": "INV-S2503080010",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67ca14b2fe82da60504986a5"
+      },
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "67cc2399489d05b08f62032f"
+      }
+    }
+  ],
+  "totalAmount": 1650,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-08T11:01:45.810Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-08T11:01:45.810Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cd5ac1489d05b08f620847"
+  },
+  "invoice": "INV-S2503090001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a1bc3b25f20cf018a7b7db"
+      },
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "67cd5ac1489d05b08f620848"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67cd566e489d05b08f620830"
+      },
+      "quantity": 1,
+      "price": 520,
+      "_id": {
+        "$oid": "67cd5ac1489d05b08f620849"
+      }
+    }
+  ],
+  "totalAmount": 2170,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-09T09:09:21.672Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-09T09:09:21.672Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cd6015489d05b08f620862"
+  },
+  "invoice": "INV-S2503090002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a60989d0222889a038a648"
+      },
+      "quantity": 1,
+      "price": 1050,
+      "_id": {
+        "$oid": "67cd6015489d05b08f620863"
+      }
+    }
+  ],
+  "totalAmount": 1050,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-09T09:32:05.349Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-09T09:32:05.349Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ce9058489d05b08f622322"
+  },
+  "invoice": "INV-S2503100001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4ddf6d0222889a0389e5f"
+      },
+      "quantity": 2,
+      "price": 1450,
+      "_id": {
+        "$oid": "67ce9058489d05b08f622323"
+      }
+    }
+  ],
+  "totalAmount": 2900,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-10T07:10:16.930Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-10T07:10:16.930Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ce911b489d05b08f62233b"
+  },
+  "invoice": "INV-S2503100002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4ddf6d0222889a0389e5f"
+      },
+      "quantity": 1,
+      "price": 1450,
+      "_id": {
+        "$oid": "67ce911b489d05b08f62233c"
+      }
+    }
+  ],
+  "totalAmount": 1450,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-10T07:13:31.568Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-10T07:13:31.568Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ce919c489d05b08f622353"
+  },
+  "invoice": "INV-S2503100003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a39e1425f20cf018a7bca9"
+      },
+      "quantity": 1,
+      "price": 1450,
+      "_id": {
+        "$oid": "67ce919c489d05b08f622354"
+      }
+    }
+  ],
+  "totalAmount": 1450,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-10T07:15:40.631Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-10T07:15:40.631Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cea75f489d05b08f62259d"
+  },
+  "invoice": "INV-S2503100004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3c2d8d0222889a03899b9"
+      },
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "67cea75f489d05b08f62259e"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a9aa6bf94e0ba3f83d8af3"
+      },
+      "quantity": 1,
+      "price": 2150,
+      "_id": {
+        "$oid": "67cea75f489d05b08f62259f"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a268a325f20cf018a7bb17"
+      },
+      "quantity": 1,
+      "price": 3000,
+      "_id": {
+        "$oid": "67cea75f489d05b08f6225a0"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a605dcd0222889a038a61a"
+      },
+      "quantity": 1,
+      "price": 2900,
+      "_id": {
+        "$oid": "67cea75f489d05b08f6225a1"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a274fe25f20cf018a7bb49"
+      },
+      "quantity": 1,
+      "price": 2650,
+      "_id": {
+        "$oid": "67cea75f489d05b08f6225a2"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67b8503fdf471f5f58b0be67"
+      },
+      "quantity": 1,
+      "price": 3550,
+      "_id": {
+        "$oid": "67cea75f489d05b08f6225a3"
+      }
+    }
+  ],
+  "totalAmount": 16150,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-10T08:48:31.765Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-10T08:48:31.765Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cea98d489d05b08f6226be"
+  },
+  "invoice": "INV-S2503100005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a68697f94e0ba3f83d84e6"
+      },
+      "quantity": 1,
+      "price": 270,
+      "_id": {
+        "$oid": "67cea98d489d05b08f6226bf"
+      }
+    }
+  ],
+  "totalAmount": 270,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-10T08:57:49.226Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-10T08:57:49.226Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cebd49489d05b08f622a75"
+  },
+  "invoice": "INV-S2503100006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c315b7df471f5f58b13688"
+      },
+      "quantity": 1,
+      "price": 250,
+      "_id": {
+        "$oid": "67cebd49489d05b08f622a76"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67c31828df471f5f58b136ea"
+      },
+      "quantity": 1,
+      "price": 220,
+      "_id": {
+        "$oid": "67cebd49489d05b08f622a77"
+      }
+    }
+  ],
+  "totalAmount": 470,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-10T10:22:01.281Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-10T10:22:01.281Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cebf4f489d05b08f622bed"
+  },
+  "invoice": "INV-S2503100007",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67cdc0fb489d05b08f621c5b"
+      },
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67cebf4f489d05b08f622bee"
+      }
+    }
+  ],
+  "totalAmount": 1600,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-10T10:30:39.378Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-10T10:30:39.378Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cebf6a489d05b08f622c16"
+  },
+  "invoice": "INV-S2503100008",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67ac968ff94e0ba3f83d8fcf"
+      },
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "67cebf6a489d05b08f622c17"
+      }
+    }
+  ],
+  "totalAmount": 2550,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-10T10:31:06.147Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-10T10:31:06.147Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cebf95489d05b08f622c44"
+  },
+  "invoice": "INV-S2503100009",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67cbf777489d05b08f61fb55"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cebf95489d05b08f622c45"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-10T10:31:49.965Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-10T10:31:49.965Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cec124489d05b08f622cc3"
+  },
+  "invoice": "INV-S2503100010",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67cec103489d05b08f622c8a"
+      },
+      "quantity": 1,
+      "price": 3000,
+      "_id": {
+        "$oid": "67cec124489d05b08f622cc4"
+      }
+    }
+  ],
+  "totalAmount": 3000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-10T10:38:28.050Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-10T10:38:28.050Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cec1d2489d05b08f622d04"
+  },
+  "invoice": "INV-S2503100011",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67cdc37f489d05b08f621c9c"
+      },
+      "quantity": 1,
+      "price": 3000,
+      "_id": {
+        "$oid": "67cec1d2489d05b08f622d05"
+      }
+    }
+  ],
+  "totalAmount": 3000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-10T10:41:22.283Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-10T10:41:22.283Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ceeace489d05b08f6231ec"
+  },
+  "invoice": "INV-S2503100012",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67cd566e489d05b08f620830"
+      },
+      "quantity": 1,
+      "price": 520,
+      "_id": {
+        "$oid": "67ceeace489d05b08f6231ed"
+      }
+    }
+  ],
+  "totalAmount": 520,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-10T13:36:14.678Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-10T13:36:14.678Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfe569489d05b08f62426c"
+  },
+  "invoice": "INV-S2503110001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5f9b3d0222889a038a581"
+      },
+      "quantity": 1,
+      "price": 2050,
+      "_id": {
+        "$oid": "67cfe569489d05b08f62426d"
+      }
+    }
+  ],
+  "totalAmount": 2050,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T07:25:29.934Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T07:25:29.934Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfe5ff489d05b08f624299"
+  },
+  "invoice": "INV-S2503110002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6082bd0222889a038a632"
+      },
+      "quantity": 1,
+      "price": 2600,
+      "_id": {
+        "$oid": "67cfe5ff489d05b08f62429a"
+      }
+    }
+  ],
+  "totalAmount": 2600,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T07:27:59.707Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T07:27:59.707Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfe6b0489d05b08f6242d1"
+  },
+  "invoice": "INV-S2503110003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a38c5225f20cf018a7bc3f"
+      },
+      "quantity": 1,
+      "price": 2900,
+      "_id": {
+        "$oid": "67cfe6b0489d05b08f6242d2"
+      }
+    }
+  ],
+  "totalAmount": 2900,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T07:30:56.967Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T07:30:56.967Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfeaa5489d05b08f6242fe"
+  },
+  "invoice": "INV-S2503110004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2895125f20cf018a7bb9d"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67cfeaa5489d05b08f6242ff"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67af0cacf94e0ba3f83d942a"
+      },
+      "quantity": 1,
+      "price": 2250,
+      "_id": {
+        "$oid": "67cfeaa5489d05b08f624300"
+      }
+    }
+  ],
+  "totalAmount": 4600,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T07:47:49.662Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T07:47:49.662Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfeba8489d05b08f624348"
+  },
+  "invoice": "INV-S2503110005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a26bd425f20cf018a7bb2a"
+      },
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "67cfeba8489d05b08f624349"
+      }
+    }
+  ],
+  "totalAmount": 1900,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T07:52:08.487Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T07:52:08.487Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfecf7489d05b08f62437e"
+  },
+  "invoice": "INV-S2503110006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c9c23bfe82da60504982b1"
+      },
+      "quantity": 1,
+      "price": 2180,
+      "_id": {
+        "$oid": "67cfecf7489d05b08f62437f"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a3a2d825f20cf018a7bcc5"
+      },
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "67cfecf7489d05b08f624380"
+      }
+    }
+  ],
+  "totalAmount": 3830,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T07:57:43.014Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T07:57:43.014Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfee4d489d05b08f6243c0"
+  },
+  "invoice": "INV-S2503110007",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfee4d489d05b08f6243c1"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:03:25.778Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:03:25.778Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfee6f489d05b08f6243e3"
+  },
+  "invoice": "INV-S2503110008",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfee6f489d05b08f6243e4"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:03:59.280Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:03:59.280Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfee7e489d05b08f624408"
+  },
+  "invoice": "INV-S2503110009",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfee7e489d05b08f624409"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:04:14.136Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:04:14.136Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfee92489d05b08f624436"
+  },
+  "invoice": "INV-S2503110010",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfee92489d05b08f624437"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:04:34.044Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:04:34.044Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfeea0489d05b08f624460"
+  },
+  "invoice": "INV-S2503110011",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfeea0489d05b08f624461"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:04:48.208Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:04:48.208Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfeed5489d05b08f6245b8"
+  },
+  "invoice": "INV-S2503110012",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfeed5489d05b08f6245b9"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:05:41.839Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:05:41.839Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfeee2489d05b08f6245e5"
+  },
+  "invoice": "INV-S2503110013",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfeee2489d05b08f6245e6"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:05:54.237Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:05:54.237Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfeef8489d05b08f624614"
+  },
+  "invoice": "INV-S2503110014",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfeef8489d05b08f624615"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:06:16.578Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:06:16.578Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfef50489d05b08f624651"
+  },
+  "invoice": "INV-S2503110015",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfef50489d05b08f624652"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:07:44.041Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:07:44.041Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfef60489d05b08f624684"
+  },
+  "invoice": "INV-S2503110016",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfef60489d05b08f624685"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:08:00.792Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:08:00.792Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfef6f489d05b08f6246b9"
+  },
+  "invoice": "INV-S2503110017",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfef6f489d05b08f6246ba"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:08:15.733Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:08:15.733Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfef7f489d05b08f6246f0"
+  },
+  "invoice": "INV-S2503110018",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfef7f489d05b08f6246f1"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:08:31.197Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:08:31.197Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfef92489d05b08f624729"
+  },
+  "invoice": "INV-S2503110019",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfef92489d05b08f62472a"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:08:50.853Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:08:50.853Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfefb3489d05b08f62476d"
+  },
+  "invoice": "INV-S2503110020",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfefb3489d05b08f62476e"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:09:23.048Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:09:23.048Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfefc0489d05b08f6247aa"
+  },
+  "invoice": "INV-S2503110021",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfefc0489d05b08f6247ab"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:09:36.152Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:09:36.152Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfefd0489d05b08f6247e9"
+  },
+  "invoice": "INV-S2503110022",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfefd0489d05b08f6247ea"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:09:52.484Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:09:52.484Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfefe5489d05b08f62482a"
+  },
+  "invoice": "INV-S2503110023",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfefe5489d05b08f62482b"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:10:13.765Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:10:13.765Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cfeff5489d05b08f62486d"
+  },
+  "invoice": "INV-S2503110024",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cfeff5489d05b08f62486e"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:10:29.923Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:10:29.923Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cff001489d05b08f6248b3"
+  },
+  "invoice": "INV-S2503110025",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cff001489d05b08f6248b4"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:10:41.331Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:10:41.331Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cff00d489d05b08f6248fa"
+  },
+  "invoice": "INV-S2503110026",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cff00d489d05b08f6248fb"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:10:53.206Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:10:53.206Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cff017489d05b08f624947"
+  },
+  "invoice": "INV-S2503110027",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cff017489d05b08f624948"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:11:03.515Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:11:03.515Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cff023489d05b08f624995"
+  },
+  "invoice": "INV-S2503110028",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cff023489d05b08f624996"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:11:15.490Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:11:15.490Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cff032489d05b08f6249e2"
+  },
+  "invoice": "INV-S2503110029",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cff032489d05b08f6249e3"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:11:30.659Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:11:30.659Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cff03e489d05b08f624a31"
+  },
+  "invoice": "INV-S2503110030",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cff03e489d05b08f624a32"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:11:42.272Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:11:42.272Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cff048489d05b08f624a82"
+  },
+  "invoice": "INV-S2503110031",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cff048489d05b08f624a83"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:11:52.589Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:11:52.589Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cff053489d05b08f624ad5"
+  },
+  "invoice": "INV-S2503110032",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cff053489d05b08f624ad6"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:12:03.154Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:12:03.154Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cff062489d05b08f624b2a"
+  },
+  "invoice": "INV-S2503110033",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cff062489d05b08f624b2b"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:12:18.537Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:12:18.537Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cff06e489d05b08f624b81"
+  },
+  "invoice": "INV-S2503110034",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cff06e489d05b08f624b82"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:12:30.702Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:12:30.702Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cff07b489d05b08f624bda"
+  },
+  "invoice": "INV-S2503110035",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "67cff07b489d05b08f624bdb"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:12:43.358Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:12:43.358Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cff0a6489d05b08f624c41"
+  },
+  "invoice": "INV-S2503110036",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67cff010489d05b08f624904"
+      },
+      "quantity": 1,
+      "price": 1520,
+      "_id": {
+        "$oid": "67cff0a6489d05b08f624c42"
+      }
+    }
+  ],
+  "totalAmount": 1520,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T08:13:26.557Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T08:13:26.557Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d00466489d05b08f624dd9"
+  },
+  "invoice": "INV-S2503110037",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a68a62f94e0ba3f83d853c"
+      },
+      "quantity": 1,
+      "price": 1200,
+      "_id": {
+        "$oid": "67d00466489d05b08f624dda"
+      }
+    }
+  ],
+  "totalAmount": 1200,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T09:37:42.616Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T09:37:42.616Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d00648489d05b08f624f5c"
+  },
+  "invoice": "INV-S2503110038",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3be6a25f20cf018a7bd79"
+      },
+      "quantity": 1,
+      "price": 2100,
+      "_id": {
+        "$oid": "67d00648489d05b08f624f5d"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a3a12225f20cf018a7bcb9"
+      },
+      "quantity": 1,
+      "price": 1020,
+      "_id": {
+        "$oid": "67d00648489d05b08f624f5e"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a3a46e25f20cf018a7bcd1"
+      },
+      "quantity": 1,
+      "price": 1580,
+      "_id": {
+        "$oid": "67d00648489d05b08f624f5f"
+      }
+    }
+  ],
+  "totalAmount": 4700,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T09:45:44.120Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T09:45:44.120Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d007a3489d05b08f6250df"
+  },
+  "invoice": "INV-S2503110039",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a1ef5b25f20cf018a7b819"
+      },
+      "quantity": 1,
+      "price": 350,
+      "_id": {
+        "$oid": "67d007a3489d05b08f6250e0"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a50d82d0222889a038a15b"
+      },
+      "quantity": 1,
+      "price": 2400,
+      "_id": {
+        "$oid": "67d007a3489d05b08f6250e1"
+      }
+    }
+  ],
+  "totalAmount": 2750,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T09:51:31.789Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T09:51:31.789Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d00881489d05b08f625263"
+  },
+  "invoice": "INV-S2503110040",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6adcff94e0ba3f83d8740"
+      },
+      "quantity": 1,
+      "price": 220,
+      "_id": {
+        "$oid": "67d00881489d05b08f625264"
+      }
+    }
+  ],
+  "totalAmount": 220,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T09:55:13.892Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T09:55:13.892Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d00a47489d05b08f6253f1"
+  },
+  "invoice": "INV-S2503110041",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50d82d0222889a038a15b"
+      },
+      "quantity": 1,
+      "price": 2400,
+      "_id": {
+        "$oid": "67d00a47489d05b08f6253f2"
+      }
+    }
+  ],
+  "totalAmount": 2400,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T10:02:47.463Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T10:02:47.463Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d00c31489d05b08f62559a"
+  },
+  "invoice": "INV-S2503110042",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6acccf94e0ba3f83d8736"
+      },
+      "quantity": 1,
+      "price": 110,
+      "_id": {
+        "$oid": "67d00c31489d05b08f62559b"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6ae71f94e0ba3f83d8745"
+      },
+      "quantity": 1,
+      "price": 210,
+      "_id": {
+        "$oid": "67d00c31489d05b08f62559c"
+      }
+    }
+  ],
+  "totalAmount": 320,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-11T10:10:57.465Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-11T10:10:57.465Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d14ac9489d05b08f6264b8"
+  },
+  "invoice": "INV-S2503120001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67b8503fdf471f5f58b0be67"
+      },
+      "quantity": 1,
+      "price": 3550,
+      "_id": {
+        "$oid": "67d14ac9489d05b08f6264b9"
+      }
+    }
+  ],
+  "totalAmount": 3550,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-12T08:50:17.347Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-12T08:50:17.347Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d1570d489d05b08f626747"
+  },
+  "invoice": "INV-S2503120002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c9dbaffe82da6050498572"
+      },
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "67d1570d489d05b08f626748"
+      }
+    }
+  ],
+  "totalAmount": 2550,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-12T09:42:37.876Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-12T09:42:37.876Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d16327489d05b08f626782"
+  },
+  "invoice": "INV-S2503120003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3b55e25f20cf018a7bd01"
+      },
+      "quantity": 1,
+      "price": 200,
+      "_id": {
+        "$oid": "67d16327489d05b08f626783"
+      }
+    }
+  ],
+  "totalAmount": 200,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-12T10:34:15.148Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-12T10:34:15.148Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d1a153489d05b08f626a54"
+  },
+  "invoice": "INV-S2503120004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3a69a25f20cf018a7bce2"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67d1a153489d05b08f626a55"
+      }
+    }
+  ],
+  "totalAmount": 2000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-12T14:59:31.975Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-12T14:59:31.975Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d277cd489d05b08f627397"
+  },
+  "invoice": "INV-S2503130001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2895125f20cf018a7bb9d"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67d277cd489d05b08f627398"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-13T06:14:37.614Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-13T06:14:37.614Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d29733489d05b08f62755b"
+  },
+  "invoice": "INV-S2503130002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67b8503fdf471f5f58b0be67"
+      },
+      "quantity": 1,
+      "price": 3550,
+      "_id": {
+        "$oid": "67d29733489d05b08f62755c"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a27a8e25f20cf018a7bb5d"
+      },
+      "quantity": 1,
+      "price": 2300,
+      "_id": {
+        "$oid": "67d29733489d05b08f62755d"
+      }
+    }
+  ],
+  "totalAmount": 5850,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-13T08:28:35.433Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-13T08:28:35.433Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d297f9489d05b08f627577"
+  },
+  "invoice": "INV-S2503130003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a27a8e25f20cf018a7bb5d"
+      },
+      "quantity": 1,
+      "price": 2300,
+      "_id": {
+        "$oid": "67d297f9489d05b08f627578"
+      }
+    }
+  ],
+  "totalAmount": 2300,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-13T08:31:53.684Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-13T08:31:53.684Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d2bbde489d05b08f627e5a"
+  },
+  "invoice": "INV-S2503130004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50d82d0222889a038a15b"
+      },
+      "quantity": 1,
+      "price": 2400,
+      "_id": {
+        "$oid": "67d2bbde489d05b08f627e5b"
+      }
+    }
+  ],
+  "totalAmount": 2400,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-13T11:05:02.044Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-13T11:05:02.044Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d2bc6a489d05b08f627e76"
+  },
+  "invoice": "INV-S2503130005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67d256f0489d05b08f627183"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67d2bc6a489d05b08f627e77"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a3b55e25f20cf018a7bd01"
+      },
+      "quantity": 1,
+      "price": 200,
+      "_id": {
+        "$oid": "67d2bc6a489d05b08f627e78"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67d29b92489d05b08f627800"
+      },
+      "quantity": 2,
+      "price": 100,
+      "_id": {
+        "$oid": "67d2bc6a489d05b08f627e79"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a5fb47d0222889a038a592"
+      },
+      "quantity": 1,
+      "price": 200,
+      "_id": {
+        "$oid": "67d2bc6a489d05b08f627e7a"
+      }
+    }
+  ],
+  "totalAmount": 2600,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-13T11:07:22.514Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-13T11:07:22.514Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d2bd0c489d05b08f627ea3"
+  },
+  "invoice": "INV-S2503130006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67d29d76489d05b08f627922"
+      },
+      "quantity": 1,
+      "price": 350,
+      "_id": {
+        "$oid": "67d2bd0c489d05b08f627ea4"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67d29b92489d05b08f627800"
+      },
+      "quantity": 2,
+      "price": 100,
+      "_id": {
+        "$oid": "67d2bd0c489d05b08f627ea5"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a3b55e25f20cf018a7bd01"
+      },
+      "quantity": 2,
+      "price": 200,
+      "_id": {
+        "$oid": "67d2bd0c489d05b08f627ea6"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67d29f39489d05b08f62792a"
+      },
+      "quantity": 1,
+      "price": 550,
+      "_id": {
+        "$oid": "67d2bd0c489d05b08f627ea7"
+      }
+    }
+  ],
+  "totalAmount": 1500,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-13T11:10:04.776Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-13T11:10:04.776Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d2beb2489d05b08f627efc"
+  },
+  "invoice": "INV-S2503130007",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67cd566e489d05b08f620830"
+      },
+      "quantity": 2,
+      "price": 520,
+      "_id": {
+        "$oid": "67d2beb2489d05b08f627efd"
+      }
+    }
+  ],
+  "totalAmount": 1040,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-13T11:17:06.302Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-13T11:17:06.302Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d2bece489d05b08f627f24"
+  },
+  "invoice": "INV-S2503130008",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5d6b5d0222889a038a3b4"
+      },
+      "quantity": 1,
+      "price": 1950,
+      "_id": {
+        "$oid": "67d2bece489d05b08f627f25"
+      }
+    }
+  ],
+  "totalAmount": 1950,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-13T11:17:34.939Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-13T11:17:34.939Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d2bf8e489d05b08f627fa6"
+  },
+  "invoice": "INV-S2503130009",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67d2bf77489d05b08f627f73"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67d2bf8e489d05b08f627fa7"
+      }
+    }
+  ],
+  "totalAmount": 2000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-13T11:20:46.060Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-13T11:20:46.060Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d304ae489d05b08f62853b"
+  },
+  "invoice": "INV-S2503130010",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50d82d0222889a038a15b"
+      },
+      "quantity": 1,
+      "price": 2400,
+      "_id": {
+        "$oid": "67d304ae489d05b08f62853c"
+      }
+    }
+  ],
+  "totalAmount": 2400,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-13T16:15:42.862Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-13T16:15:42.862Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d3bfdb489d05b08f6293e1"
+  },
+  "invoice": "INV-S2503140001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6dd1ff94e0ba3f83d87bd"
+      },
+      "quantity": 1,
+      "price": 2200,
+      "_id": {
+        "$oid": "67d3bfdb489d05b08f6293e2"
+      }
+    }
+  ],
+  "totalAmount": 2200,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T05:34:19.507Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T05:34:19.507Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d3e40d489d05b08f629a70"
+  },
+  "invoice": "INV-S2503140002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5da6fd0222889a038a3ea"
+      },
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67d3e40d489d05b08f629a71"
+      }
+    }
+  ],
+  "totalAmount": 1600,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T08:08:45.420Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T08:08:45.420Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d3eb60489d05b08f629e71"
+  },
+  "invoice": "INV-S2503140003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a68697f94e0ba3f83d84e6"
+      },
+      "quantity": 1,
+      "price": 270,
+      "_id": {
+        "$oid": "67d3eb60489d05b08f629e72"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a66e83d0222889a038a795"
+      },
+      "quantity": 1,
+      "price": 270,
+      "_id": {
+        "$oid": "67d3eb60489d05b08f629e73"
+      }
+    }
+  ],
+  "totalAmount": 540,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T08:40:00.579Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T08:40:00.579Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d3fe96489d05b08f62a0c2"
+  },
+  "invoice": "INV-S2503140004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6a9edf94e0ba3f83d86ea"
+      },
+      "quantity": 1,
+      "price": 2400,
+      "_id": {
+        "$oid": "67d3fe96489d05b08f62a0c3"
+      }
+    }
+  ],
+  "totalAmount": 2400,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T10:01:58.125Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T10:01:58.125Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d3ff4f489d05b08f62a0e2"
+  },
+  "invoice": "INV-S2503140005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2861c25f20cf018a7bb93"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67d3ff4f489d05b08f62a0e3"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T10:05:03.774Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T10:05:03.774Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d3ff69489d05b08f62a102"
+  },
+  "invoice": "INV-S2503140006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2861c25f20cf018a7bb93"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67d3ff69489d05b08f62a103"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T10:05:29.911Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T10:05:29.911Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d3ff79489d05b08f62a126"
+  },
+  "invoice": "INV-S2503140007",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3a69a25f20cf018a7bce2"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67d3ff79489d05b08f62a127"
+      }
+    }
+  ],
+  "totalAmount": 2000,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T10:05:45.824Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T10:05:45.824Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d3ffd7489d05b08f62a165"
+  },
+  "invoice": "INV-S2503140008",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67ad92edf94e0ba3f83d912d"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67d3ffd7489d05b08f62a166"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T10:07:19.870Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T10:07:19.870Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d40362489d05b08f62a1be"
+  },
+  "invoice": "INV-S2503140009",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c9c23bfe82da60504982b1"
+      },
+      "quantity": 1,
+      "price": 2180,
+      "_id": {
+        "$oid": "67d40362489d05b08f62a1bf"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67cdc5b0489d05b08f621cb9"
+      },
+      "quantity": 1,
+      "price": 3300,
+      "_id": {
+        "$oid": "67d40362489d05b08f62a1c0"
+      }
+    }
+  ],
+  "totalAmount": 5480,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T10:22:26.878Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T10:22:26.878Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d4060e489d05b08f62a355"
+  },
+  "invoice": "INV-S2503140010",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67c9dbaffe82da6050498572"
+      },
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "67d4060e489d05b08f62a356"
+      }
+    }
+  ],
+  "totalAmount": 2550,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T10:33:50.672Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T10:33:50.672Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d408a1489d05b08f62a37e"
+  },
+  "invoice": "INV-S2503140011",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67cd566e489d05b08f620830"
+      },
+      "quantity": 1,
+      "price": 520,
+      "_id": {
+        "$oid": "67d408a1489d05b08f62a37f"
+      }
+    }
+  ],
+  "totalAmount": 520,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T10:44:49.226Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T10:44:49.226Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d42449489d05b08f62ad8b"
+  },
+  "invoice": "INV-S2503140012",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5eae3d0222889a038a4b2"
+      },
+      "quantity": 1,
+      "price": 2150,
+      "_id": {
+        "$oid": "67d42449489d05b08f62ad8c"
+      }
+    }
+  ],
+  "totalAmount": 2150,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T12:42:49.816Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T12:42:49.816Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d53c23db81f09dc42e678d"
+  },
+  "invoice": "INV-S2503150001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3be6a25f20cf018a7bd79"
+      },
+      "quantity": 1,
+      "price": 2100,
+      "_id": {
+        "$oid": "67d53c23db81f09dc42e678e"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67b048d1f94e0ba3f83d9526"
+      },
+      "quantity": 1,
+      "price": 2300,
+      "_id": {
+        "$oid": "67d53c23db81f09dc42e678f"
+      }
+    }
+  ],
+  "totalAmount": 4400,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-15T08:36:51.193Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-15T08:36:51.193Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d55b8bdb81f09dc42e72ef"
+  },
+  "invoice": "INV-S2503150002",
+  "order": {
+    "$oid": "67d49202db81f09dc42e5f19"
+  },
+  "customer": {
+    "$oid": "67d3f11b489d05b08f62a01f"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5ebced0222889a038a4c5"
+      },
+      "quantity": 1,
+      "price": 1500,
+      "_id": {
+        "$oid": "67d55b8bdb81f09dc42e72f0"
+      }
+    }
+  ],
+  "totalAmount": 1500,
+  "shippingCost": 70,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-15T10:50:51.167Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-15T10:50:51.167Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d55c72db81f09dc42e759a"
+  },
+  "invoice": "INV-S2503150003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a39bb525f20cf018a7bc93"
+      },
+      "quantity": 1,
+      "price": 2600,
+      "_id": {
+        "$oid": "67d55c72db81f09dc42e759b"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67b4bbe9df471f5f58b0b8d5"
+      },
+      "quantity": 1,
+      "price": 1750,
+      "_id": {
+        "$oid": "67d55c72db81f09dc42e759c"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a3be6a25f20cf018a7bd79"
+      },
+      "quantity": 1,
+      "price": 2100,
+      "_id": {
+        "$oid": "67d55c72db81f09dc42e759d"
+      }
+    }
+  ],
+  "totalAmount": 6450,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-15T10:54:42.240Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-15T10:54:42.240Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d55e66db81f09dc42e75d8"
+  },
+  "invoice": "INV-S2503150004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5e86bd0222889a038a491"
+      },
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67d55e66db81f09dc42e75d9"
+      }
+    }
+  ],
+  "totalAmount": 1600,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-15T11:03:02.170Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-15T11:03:02.170Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d6a3cbdb81f09dc42ea94b"
+  },
+  "invoice": "INV-S2503160001",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a9a831f94e0ba3f83d8add"
+      },
+      "quantity": 1,
+      "price": 2100,
+      "_id": {
+        "$oid": "67d6a3cbdb81f09dc42ea94c"
+      }
+    }
+  ],
+  "totalAmount": 2100,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-16T10:11:23.364Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-16T10:11:23.364Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d6a424db81f09dc42ea961"
+  },
+  "invoice": "INV-S2503160002",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67d094a0489d05b08f625f5d"
+      },
+      "quantity": 1,
+      "price": 220,
+      "_id": {
+        "$oid": "67d6a424db81f09dc42ea962"
+      }
+    }
+  ],
+  "totalAmount": 220,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-16T10:12:52.222Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-16T10:12:52.222Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d6a77cdb81f09dc42eaac9"
+  },
+  "invoice": "INV-S2503160003",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a6ae71f94e0ba3f83d8745"
+      },
+      "quantity": 2,
+      "price": 210,
+      "_id": {
+        "$oid": "67d6a77cdb81f09dc42eaaca"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a1ef5b25f20cf018a7b819"
+      },
+      "quantity": 1,
+      "price": 350,
+      "_id": {
+        "$oid": "67d6a77cdb81f09dc42eaacb"
+      }
+    }
+  ],
+  "totalAmount": 770,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-16T10:27:08.227Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-16T10:27:08.227Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d6aa99db81f09dc42eaae8"
+  },
+  "invoice": "INV-S2503160004",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2861c25f20cf018a7bb93"
+      },
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "67d6aa99db81f09dc42eaae9"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-16T10:40:25.479Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-16T10:40:25.479Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d6aaaddb81f09dc42eab05"
+  },
+  "invoice": "INV-S2503160005",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a274fe25f20cf018a7bb49"
+      },
+      "quantity": 1,
+      "price": 2650,
+      "_id": {
+        "$oid": "67d6aaaddb81f09dc42eab06"
+      }
+    }
+  ],
+  "totalAmount": 2650,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-16T10:40:45.658Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-16T10:40:45.658Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d6aab9db81f09dc42eab3d"
+  },
+  "invoice": "INV-S2503160006",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a274fe25f20cf018a7bb49"
+      },
+      "quantity": 1,
+      "price": 2650,
+      "_id": {
+        "$oid": "67d6aab9db81f09dc42eab3e"
+      }
+    }
+  ],
+  "totalAmount": 2650,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-16T10:40:57.444Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-16T10:40:57.444Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d6cc08db81f09dc42ebb4c"
+  },
+  "invoice": "INV-S2503160007",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3c2d8d0222889a03899b9"
+      },
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "67d6cc08db81f09dc42ebb4d"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67d29b92489d05b08f627800"
+      },
+      "quantity": 2,
+      "price": 100,
+      "_id": {
+        "$oid": "67d6cc08db81f09dc42ebb4e"
+      }
+    }
+  ],
+  "totalAmount": 2100,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-16T13:03:04.826Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-16T13:03:04.826Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d6cc25db81f09dc42ebb74"
+  },
+  "invoice": "INV-S2503160008",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3b55e25f20cf018a7bd01"
+      },
+      "quantity": 1,
+      "price": 200,
+      "_id": {
+        "$oid": "67d6cc25db81f09dc42ebb75"
+      }
+    }
+  ],
+  "totalAmount": 200,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-16T13:03:33.136Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-16T13:03:33.136Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d6d736db81f09dc42ec301"
+  },
+  "invoice": "INV-S2503160009",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3a69a25f20cf018a7bce2"
+      },
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "67d6d736db81f09dc42ec302"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a60e40d0222889a038a659"
+      },
+      "quantity": 1,
+      "price": 1300,
+      "_id": {
+        "$oid": "67d6d736db81f09dc42ec303"
+      }
+    }
+  ],
+  "totalAmount": 3300,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-16T13:50:46.910Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-16T13:50:46.910Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d6f6bfdb81f09dc42ed02f"
+  },
+  "invoice": "INV-S2503160010",
+  "order": null,
+  "customer": null,
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4ff2ed0222889a0389f9b"
+      },
+      "quantity": 1,
+      "price": 1770,
+      "_id": {
+        "$oid": "67d6f6bfdb81f09dc42ed030"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6848df94e0ba3f83d8292"
+      },
+      "quantity": 1,
+      "price": 250,
+      "_id": {
+        "$oid": "67d6f6bfdb81f09dc42ed031"
+      }
+    }
+  ],
+  "totalAmount": 2020,
+  "shippingCost": 0,
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-16T16:05:20.026Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-16T16:05:20.026Z"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,3798 @@
+[{
+  "_id": {
+    "$oid": "67e2b094db81f09dc4312795"
+  },
+  "name": "Bristy",
+  "email": "khananjalena27@gmail.com",
+  "phone": "01959276123",
+  "password": "$2a$10$x164WopR0GyKnPEo52kRnecjPGnZK1slIOBttazVmel4J8rth.Ada",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-03-25T13:33:08.842Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-25T13:33:08.842Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "682300bdca1dfe41ce0b22ce"
+  },
+  "name": "Bushra Anika",
+  "email": "bushraanika314@gmail.com",
+  "phone": "01794541955",
+  "password": "$2a$10$keH2VOphJyni4r54NXrrheNRY6M8lnE8XoU/85/LDeKSuGAi3gjKC",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-13T08:20:13.022Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-13T08:20:13.022Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828784aca1dfe41ce0ba0b6"
+  },
+  "name": "Jannatul Ferdous",
+  "email": "amran01977385020@gmail.com",
+  "phone": " 01977385020",
+  "password": "$2a$10$72n0CRJ8MH4h5RooShaW.O1sxOw4RoqLuZs5Ml9iu3Hae78sDsysu",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-17T11:51:38.583Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-17T11:51:38.583Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "685ef85bee4e7d0b128c0913"
+  },
+  "name": "Nahrin Tahira",
+  "email": "nahrin444@gmail.com",
+  "phone": "naahriinn",
+  "password": "$2a$10$rzJM3HPEp9KUWN1Q5Lq1Y.F7C3SS35obkGEWcT7WT.6c9ZhNwzxfC",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-27T20:00:27.211Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-27T20:00:27.211Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a20e51e5894a0ad59e11e5"
+  },
+  "name": "nudar nawal",
+  "email": "nudar.nawal@gmail.com",
+  "phone": "01770520030",
+  "password": "$2a$10$9LZhTM51Wht9t3G00e1yk.7Ul/Kt.aFSqbP22TKIX7eUK3pNYKnsy",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-17T17:16:01.913Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-17T17:16:01.913Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68af2a94e5894a0ad59f7c37"
+  },
+  "name": "Sutonu Saha",
+  "email": "sahamukta218@gmail.com",
+  "phone": "01701573713",
+  "password": "$2a$10$EEJf2mOPR/80G2muTopbterzufIkbjCRXRoZ/FaZN7MDN3E6rsMee",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-27T15:56:04.516Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-27T15:56:04.516Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b1224ae5894a0ad59f9723"
+  },
+  "name": "Mehrin Hassan Sarah",
+  "email": "meherunnesaasarah@gmail.com",
+  "phone": "01328955943",
+  "password": "$2a$10$U8AGrlrmEcvi6oqzux40t.4LtlXbMBFokhKbTLOE46SuMaKFl9CCC",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-29T03:45:14.455Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T03:45:14.455Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68bd9c67e5894a0ad5a0ebae"
+  },
+  "name": "Yash Bajaj",
+  "email": "rishiosggamingyt@gmail.com",
+  "phone": "7894584769",
+  "password": "$2a$10$SmFPgS5CLbxNUwSVIpaQSe.ZJVxoVC40I8MqFYy4LOeluSjw81PYS",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-07T14:53:27.301Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-07T14:53:27.301Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f360e5e5894a0ad5a5d27c"
+  },
+  "name": "Nazifa",
+  "email": "ahmednajifa10@gmail.com",
+  "phone": "01737980910",
+  "password": "$2a$10$kJFFa3E6pNNZTVl0g0c2Ye7JZezuOy99dbS/sUBjA9USrxOVLlPzG",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-18T09:41:57.625Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-18T09:41:57.625Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67fd87238c95e388986b99dc"
+  },
+  "name": "Tabassum Omi",
+  "email": "tabassummuniaomi@gmail.com",
+  "phone": "01706421375",
+  "password": "$2a$10$UD1cjOMjrJxtAH9IujpMTukqP33bsnCtmT4PTmfzXGly4c9huWN/.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-14T22:07:31.814Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-14T22:07:31.814Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680f67698c95e388986d36c2"
+  },
+  "name": "Fatima Saba",
+  "email": "fatimarahimsaba1918@gmail.com",
+  "phone": "01308782326",
+  "password": "$2a$10$ZQGbaPMCaxyfT.VK1oCI6eqZwzXXrNF2MnjOQJX2CKRc/SJjzYc8G",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-28T11:32:57.088Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-28T11:32:57.088Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6829793bca1dfe41ce0bb263"
+  },
+  "name": "Nazifa Anjum",
+  "email": "nazifaanjumona@gmail.com",
+  "phone": "01717497948",
+  "password": "$2a$10$6iLczNYgMNR5.SLSczW8Meltt8cQhldO2B2ka46Dx06n2C4Ii7Tim",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-18T06:07:55.720Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-18T06:07:55.720Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6845a8afee4e7d0b12895f3f"
+  },
+  "name": "khadija Tul Any",
+  "email": "khadijaany31@gmail.com",
+  "phone": "01750349669",
+  "password": "$2a$10$RFT2wZV0yToMlEV3KMh6NeM/y8aosLFyuRAWJqekJt7sdGAoI.zLK",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-08T15:13:51.713Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-08T15:13:51.713Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68561825ee4e7d0b128aa12b"
+  },
+  "name": "Shifa Rahman",
+  "email": "shifarahman830@gmail.com",
+  "phone": "01892200260",
+  "password": "$2a$10$walyU8QOgMEaMYjY/B3kbulTYzCjly32xtzsnXMg/Obtujd3KlS9W",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-21T02:25:41.163Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-21T02:25:41.163Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6856dc0eee4e7d0b128ac8a9"
+  },
+  "name": "Tahsina farhin",
+  "email": "athoyabid@gmail.com",
+  "phone": "01705201060",
+  "password": "$2a$10$90ZUyC3Ms98s.7nS67U.9.sYPw7rIidEkimNM.ojLtXeUrInzPG.G",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-21T16:21:34.826Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-21T16:21:34.826Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68602206f4d3f8f7e5ede0ed"
+  },
+  "name": "Tasnia",
+  "email": "tasniaemu21@gmail.com",
+  "phone": "0182779051",
+  "password": "$2a$10$yaW.w5iolVwqnA41s8./pelcONZ1owBWqg0ih.N9Fkh2BiXY0R6a.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-28T17:10:30.818Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-28T17:10:30.818Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b6abcfe5894a0ad5a02ae3"
+  },
+  "name": "Shakila Akter",
+  "email": "shakiila.me@gmail.com",
+  "phone": "01537322046",
+  "password": "$2a$10$GkvK4xSRP.yTUXd0jJEUzOrlJLRNwPiPqgvkI6blcbNExFtSjqKTa",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-02T08:33:19.180Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-02T08:33:19.180Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68cd3636e5894a0ad5a250a3"
+  },
+  "name": "Mushfikasadia",
+  "email": "mushfikasadiaarnima@gmail.com",
+  "phone": "01765910182",
+  "password": "$2a$10$WHucpTjfoe93k6blbF5iBe/75d4KxDCyJnXxVnFXszoQ9RW/72v3O",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-19T10:53:42.202Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-19T10:53:42.202Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68dbb29be5894a0ad5a3c004"
+  },
+  "name": "Apurba",
+  "email": "apurba123@icloud.com",
+  "phone": "01615571587",
+  "password": "$2a$10$yNMBIzXJY/BXnoOV3xrAO.ckoa5pl1y8VoTGQjFSBrV8ulUHW.ZZW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-30T10:36:11.086Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-30T10:36:11.086Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68e5171ee5894a0ad5a487c2"
+  },
+  "name": "Masriba Zaman",
+  "email": "masriba505@gmail.com",
+  "phone": "01321992888",
+  "password": "$2a$10$SbfORLCzwPubCS4wZvesbe5yKXcRxNtIq.vxhhITr9B.2KefFAK5y",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-07T13:35:26.126Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-07T13:35:26.126Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ee3505e5894a0ad5a52832"
+  },
+  "name": "Feroza Akhter",
+  "email": "ferozaakhter24@gmail.com",
+  "phone": "01711612756",
+  "password": "$2a$10$/9S6fRgK2LBdmJVmUN9DG.zxaBUTl8oowbaSVRtqjMFMocGLTe.be",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-14T11:33:25.988Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-14T11:33:25.988Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6912a888e5894a0ad5a90325"
+  },
+  "name": "Nowshin",
+  "email": "nooreshams09@gmail.com",
+  "phone": "01726042007",
+  "password": "$2a$10$E0nKKWp4vNxgjWsAj3CNeum1grraBrdo7yGTZMlYvsYoXR0ePXb1W",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-11T03:07:52.416Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-11T03:07:52.416Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6915e371e5894a0ad5a98ff8"
+  },
+  "name": "Sneha Rahman",
+  "email": "ishu1362019@gmail.com",
+  "phone": "01914669911",
+  "password": "$2a$10$Ep33rlF8n2ZnIbnNkqv8duf1aMLNU1ZbHZhtqJ6UIZ.EQoVJdW0HW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-13T13:56:01.630Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-13T13:56:01.630Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692eb6c1e5894a0ad5abfd4a"
+  },
+  "name": "Mahmudul Hassan",
+  "email": "mahmudulhassan0083@gmail.com",
+  "phone": "01611428871",
+  "password": "$2a$10$Q5Kmdv/nRWWZ8N5CGKVCBOfWBybNk1.FgILHAxtXdT3tElYsss6pq",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-02T09:52:01.696Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-02T09:52:01.696Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680da6f18c95e388986cf1ee"
+  },
+  "name": "Taslima Yeasmin Oyshi",
+  "email": "ty.oyshi@gmail.com",
+  "phone": "01537516652",
+  "password": "$2a$10$pEJffDgZiMi53vGWtZ5WY.dVF4f4MyGN2glpVkKG1IeOErRGQrw7a",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-27T03:39:29.160Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-27T03:39:29.160Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681cff71ca1dfe41ce0a38c7"
+  },
+  "name": "Nahian Samiha Meghla",
+  "email": "meghlanahiansamiha@gmail.com",
+  "phone": "01533439788",
+  "password": "$2a$10$CaJNfZnNId5H.psmiLP4FudJ7jpqfdnJAuiKolJemlhyfvMxV/YyK",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-08T19:01:05.358Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-08T19:01:05.358Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68262217ca1dfe41ce0b5766"
+  },
+  "name": "Mukta ahmed Ornill",
+  "email": "muktaahamedornill8886@gmail.com",
+  "phone": "01711721753",
+  "password": "$2a$10$w6mnbNts3XX4GJxCPwd6SuwvIbK3mzerWU5PXaKR4gVBnBf2HVPH6",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-15T17:19:19.690Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-15T17:19:19.690Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68724415f4d3f8f7e5ef9f9b"
+  },
+  "name": "Nabiha Tahsin Nobah",
+  "email": "nnobah76@gmail.com",
+  "phone": "01913088214",
+  "password": "$2a$10$BOncn1EZYm.rvrLgtchMkuASl7TdguJrn0U2Ln1kCwXbJK1KN/bi.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-12T11:16:37.142Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-12T11:16:37.142Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b063a0e5894a0ad59f8ecf"
+  },
+  "name": "Fahmida",
+  "email": "nupur1988ttr@gmail.com",
+  "phone": "01798090875",
+  "password": "$2a$10$7uOaimUApja8O9RiJ4uiLeI0a0B7I4Mmuy9fN5m.UoP6ZZe2js/Ei",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-28T14:11:44.256Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-28T14:11:44.256Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c1871ce5894a0ad5a13c7c"
+  },
+  "name": "Zareen Tasnim",
+  "email": "zareen.fatema14@gmail.com",
+  "phone": "01622678060",
+  "password": "$2a$10$AfHNfGeUpb/o5dHGOr7u4OjEWvGCap2k/ZYCIAeu0peG8cfrXxMXm",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-10T14:11:40.883Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-10T14:11:40.883Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68e3ee0de5894a0ad5a47946"
+  },
+  "name": "Zoana",
+  "email": "ashurazoana4@gmail.com",
+  "phone": "01612378808",
+  "password": "$2a$10$X3Yu64Eg2r2I5TvpRnPeIetlQuZP9AmJeN7nUFWdhSlsqKJg2uqQ2",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-06T16:27:57.390Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-06T16:27:57.390Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68e62feae5894a0ad5a498ba"
+  },
+  "name": "Soron Sheikh Seher",
+  "email": "soronsheikhseher@gmail.com",
+  "phone": "01610985898",
+  "password": "$2a$10$Oo7tFFk.jvK9NEPA8Nvnse7HRxNNSwJUzLHaIOcy7meH9DDhOgGfC",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-08T09:33:30.206Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T09:33:30.206Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68e808bae5894a0ad5a4bda1"
+  },
+  "name": "Afrin Islam",
+  "email": "tomaafrinislam24@gmail.com",
+  "phone": "01795242953",
+  "password": "$2a$10$RlZKVcLQtLqagvTOaclpOud/TxCD/vzGuv5ztompe1UEarxGPUTJa",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-09T19:10:50.735Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T19:10:50.735Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6908a50ce5894a0ad5a82377"
+  },
+  "name": "Zfpriya",
+  "email": "zfpriya12345@gmail.com",
+  "phone": "01878-696400 ",
+  "password": "$2a$10$2UM2EHIfeSFpf6qhJGlM2.UgKbHpftf7woL31fJdydL6e1NVHonWC",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-03T12:50:20.972Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-03T12:50:20.972Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690cf8fce5894a0ad5a87c84"
+  },
+  "name": "Dilshad Begum",
+  "email": "nadia8008174@gmail.com",
+  "phone": "01732483090",
+  "password": "$2a$10$6LUpiAY1Ucjxmh9g8YeOBeuA0gIK8FlHq68P9jjL1WRvC6H/qqdWO",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-06T19:37:32.117Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-06T19:37:32.117Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690dd7d5e5894a0ad5a890c3"
+  },
+  "name": "Bushea",
+  "email": "bushrasanjida14@gmail.com",
+  "phone": "01540197168",
+  "password": "$2a$10$Vl2i5Xqf5ht2IhF47ookdeNQ/jKLdCTY7L97vQdQXB7nKtaadUMhu",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-07T11:28:21.926Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-07T11:28:21.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69347648e5894a0ad5ad7636"
+  },
+  "name": "Saima Angel",
+  "email": "saima1020@gmail.com",
+  "phone": "01605955499",
+  "password": "$2a$10$q4i7cv9CRGKHmsIc1KDYYe9i3PdF.X0vO89/zZH9yeDrhTqidtmO2",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-06T18:30:32.249Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-06T18:30:32.249Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a67584f94e0ba3f83d7d27"
+  },
+  "name": "SWR Employee",
+  "email": "radhika.employee@swr.com",
+  "phone": "01795805165",
+  "password": "$2a$10$gnfPNpaTTsg0/0P9GJOHZe2.rneb7ELqzJpXW9VN1VJ9ZGSk5WcW.",
+  "role": "employee",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-02-07T21:05:08.863Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-07T21:05:08.863Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681cb7ffca1dfe41ce0a2aca"
+  },
+  "name": "Santanu Banik",
+  "email": "santanubanik2k@gmail.com",
+  "phone": "01817533313",
+  "password": "$2a$10$N6p1QNkanwmpktg478DoZOhzrHBxQ/V5qQUUOqpJARJr7i3cNivF2",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-08T13:56:15.959Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-08T13:56:15.959Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6822b886ca1dfe41ce0b204a"
+  },
+  "name": "tarek",
+  "email": "tarekhossenofficial123@gmail.com",
+  "phone": "01836417949",
+  "password": "$2a$10$aIvPVAXocFMCPvqwEYb9nexZbCKmKBPI.8qexKfccuK2KzxByW6j.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-13T03:12:06.778Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-13T03:12:06.778Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68454e09ee4e7d0b128959c3"
+  },
+  "name": "Kazi Fariah",
+  "email": "kazifaraiah498@gmail.com",
+  "phone": "01869917098",
+  "password": "$2a$10$SQCNSo22ySm8BplYvj.qUeLicJKUh5p8O2pZWJBNvX1R5inRYd5Ha",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-08T08:47:05.739Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-08T08:47:05.739Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68457349ee4e7d0b12895bc0"
+  },
+  "name": "Tahsin Nishat",
+  "email": "tahsintamannanishat@gmail.com",
+  "phone": "01821414500",
+  "password": "$2a$10$OPB1FpUyI98O71gFTH/IUOzOkmIFNHccZBLzTfYcUvxu/FwzRmNSy",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-08T11:26:01.616Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-08T11:26:01.616Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "685a57f0ee4e7d0b128b4070"
+  },
+  "name": "Mst Marzia",
+  "email": "marziamst623@gmail.com",
+  "phone": "01334423238",
+  "password": "$2a$10$/G4dlxCDEWy4ooZ66VB0MuG/BiVML0coJMY5dwZ1DRcsd2B1T.TSW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-24T07:46:56.390Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-24T07:46:56.390Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "685baedeee4e7d0b128b507e"
+  },
+  "name": "Shoib hossain",
+  "email": "hossainshoib8@gmail.com",
+  "phone": "01750682240",
+  "password": "$2a$10$qLizn1SvtCB/0X4W2ncykelWLMyRJH9W5PKX7EGUVuAttqMem5TUa",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-25T08:10:06.253Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-25T08:10:06.253Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68629faef4d3f8f7e5ee6bc4"
+  },
+  "name": "Debosmita",
+  "email": "debosmita.debs999@gmail.com",
+  "phone": "01781429855",
+  "password": "$2a$10$YCo/nG9FTAbd4ZHVRbv15OfgCDUjRTyDYbX1CpNQtF64aoa53ujcy",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-30T14:31:10.734Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-30T14:31:10.734Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68767d10f4d3f8f7e5efe90b"
+  },
+  "name": "sharmin ferdous",
+  "email": "sharminpinky06@gmail.com",
+  "phone": "+8801711299917",
+  "password": "$2a$10$SZnVxIuLPzIMBGuk1YYRseWnU6ZwfK3rVPB7q97qX6.uwVXiNO1Xi",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-15T16:08:48.457Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-15T16:08:48.457Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "687e727af4d3f8f7e5f0a1ad"
+  },
+  "name": "Borni",
+  "email": "borninil47@gmail.com",
+  "phone": "01830672558",
+  "password": "$2a$10$RC9SngjlO4zEFdMpq1kAaugN6c30Nur7VzrbBA2z7PTU.aWHXC8G.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-21T17:01:46.279Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-21T17:01:46.279Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "687f9b63f4d3f8f7e5f0a7c0"
+  },
+  "name": "Habiba Babul",
+  "email": "habibababul03@gmail.com",
+  "phone": "01863409006",
+  "password": "$2a$10$rV/zFAtVxUEEIQvLfjGsA.2xKn74KLjADvVtMUFLlTj.T5kdRwxyi",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-22T14:08:35.982Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-22T14:08:35.982Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6899c743e5894a0ad59d1fd0"
+  },
+  "name": "Nadia",
+  "email": "priyanadia2@gmail.com",
+  "phone": "01886705835",
+  "password": "$2a$10$V4oKIxygZsXxp72A8AIzDObNco744/cKpTVazyQ2jAu5OOUrCGoxC",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-11T10:34:43.052Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T10:34:43.052Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b59f88e5894a0ad5a01d3a"
+  },
+  "name": "Fatema Tuz Mim",
+  "email": "ftmim4410@gmail.com",
+  "phone": "01533845374",
+  "password": "$2a$10$F0pwG8YELNBiLQbd8shrw.zl.V6GHKNr8DFBsGvM3wvDCw9cyi1ui",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-01T13:28:40.398Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T13:28:40.398Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c44f23e5894a0ad5a172c2"
+  },
+  "name": "ahdha",
+  "email": "arnob@gmail.com",
+  "phone": "01300000000",
+  "password": "$2a$10$jZv.XdYTdo0MQrTENSHTYuNu7Q84032ABfyWMmQUK0dEFLzDEFlH6",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-12T16:49:39.678Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-12T16:49:39.678Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68e0e121e5894a0ad5a44074"
+  },
+  "name": "Tasfiya Zahid",
+  "email": "tasfiyazahid@gmail.com",
+  "phone": "01706632773",
+  "password": "$2a$10$WCE05eL3kNlk8pw1LFu8BOPo0Dc.jLGUuTosry00ncmUkqBFljF2e",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-04T08:56:01.451Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-04T08:56:01.451Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6910af57e5894a0ad5a8d4f5"
+  },
+  "name": "Sneha Aisha",
+  "email": "snehaaisha199@gmail.com",
+  "phone": "1304386158",
+  "password": "$2a$10$VbhnveiasO5fs4XsVOrxj.HpKEYN2BYtMVCcRW0B8V5xGBL8gkAw6",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-09T15:12:23.945Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-09T15:12:23.945Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691737e4e5894a0ad5a9afd5"
+  },
+  "name": "Afia anjum",
+  "email": "afiapushpita0618@gmail.com",
+  "phone": "+8801749518786",
+  "password": "$2a$10$iIqwLKEf0x.qKpaA.HitJumcCWcrXWaQOVRa8M..B./TLLoztf95i",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-14T14:08:36.381Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-14T14:08:36.381Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6926ce67e5894a0ad5ab3109"
+  },
+  "name": "Soiba najnine",
+  "email": "soibatonny.com",
+  "phone": "01844906819",
+  "password": "$2a$10$lk8V1S2CmUurgPJ2XfogGe6E6jEKp6GoZla72zAn5br37DRPzFhQK",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-26T09:54:47.844Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-26T09:54:47.844Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692db5dce5894a0ad5abf70b"
+  },
+  "name": "Moitree Sikder",
+  "email": "moitreesikder12@gmail.com",
+  "phone": "01966560247",
+  "password": "$2a$10$o3F5eZrQ2YL6tKg1PFW.pOz5v9ARlZHZxUnYylm4XeSRCrUXD5hbq",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-01T15:35:56.729Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-01T15:35:56.729Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67f609498c95e388986aee68"
+  },
+  "name": "Tandra acharjee",
+  "email": "tanuach50@gmail.com",
+  "phone": "01647578416",
+  "password": "$2a$10$kXrA7RGev4a72UrPAB3tO.K2lz7qRUZK7ZxDN2.3lz3vIa4fwqoWm",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-09T05:44:41.144Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-09T05:44:41.144Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6804f4ca8c95e388986c3193"
+  },
+  "name": "Fayashna Arab Arab",
+  "email": "fayashna21@gmail.com",
+  "phone": "+44 7901941075",
+  "password": "$2a$10$3ONDBJCUzoH2Rx6o6ZlAHuWMMsY6JyJq92DLTSEEWvu5DsXYKUBNS",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-20T13:21:14.377Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-20T13:21:14.377Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6832244aee4e7d0b12865a27"
+  },
+  "name": "Moumita Rani",
+  "email": "moupaul017@gmail.com",
+  "phone": "01860995702",
+  "password": "$2a$10$lFMm4jP2x10B0hS58Qqw1u2fEwU5cTDdtO/17QPPYnvTQRge51xEe",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-24T19:55:54.120Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-24T19:55:54.120Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "685dfb16ee4e7d0b128bd4fd"
+  },
+  "name": "Mahmuda khan Mitu",
+  "email": "mitumahmudakhan9@gmail.com",
+  "phone": "01940411096",
+  "password": "$2a$10$KMTlVVS.LNsIK1O1dUoWLuOgnPJ6QrcC/QEVOTeRE6Yhti/LpUcsS",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-27T01:59:50.916Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-27T01:59:50.916Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68715670f4d3f8f7e5ef9362"
+  },
+  "name": "Nazifa Hossain",
+  "email": "nazifataha07@gmail.com",
+  "phone": "01739187979",
+  "password": "$2a$10$ZJEunywmRRlMcahenqny.elqFhk/zj3wEIB.37uZi7Bc8mAHEHIpG",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-11T18:22:40.729Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-11T18:22:40.729Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ae0735e5894a0ad59f6ac5"
+  },
+  "name": "Raisa",
+  "email": "jahan",
+  "phone": "01973471481",
+  "password": "$2a$10$GFz.wxX89kQv0f9dJhPuROnJ6VRN.MeatpckxSg4CCYg5c90WWLJ6",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-26T19:12:53.050Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T19:12:53.050Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b349b5e5894a0ad59fe365"
+  },
+  "name": "Raisha",
+  "email": "habibmeem99@gmail.com",
+  "phone": "01762560886",
+  "password": "$2a$10$NV8qmOkGIq3NcAQP3/jIqOWSWirqH/jLWhMNaDI431vJjceCpCSE6",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-30T18:57:57.121Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-30T18:57:57.121Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d3f11b489d05b08f62a01f"
+  },
+  "name": "Rafsana rahim",
+  "email": "rafsanarahim30@gmail.com",
+  "phone": "01795053611",
+  "password": "$2a$10$N78eNjRAqHT6ljuvrAdMou.Qmc6919QHJOHgl1ag5GnH1rYnGovMm",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-03-14T09:04:27.350Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T09:04:27.350Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6806779d8c95e388986c5b76"
+  },
+  "name": "MAhamud isti",
+  "email": "imamistizamahamud@gmail.com",
+  "phone": "+8801635112734",
+  "password": "$2a$10$s7hR2vjJa2b6GXr9g32gZuZtUjwBcVI6.x0rxMDcCII2KJR7Rsqny",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-21T16:51:41.707Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-21T16:51:41.707Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6826cc84ca1dfe41ce0b5a51"
+  },
+  "name": "Aurna Hasan",
+  "email": "aurnahasan82@gmail.com",
+  "phone": "1618996924",
+  "password": "$2a$10$0x61ZSXH5ArMewkLKPzDmuJhyk/LlM6sAk3HY0Vf1.QnF1fpO9kyS",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-16T05:26:28.990Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-16T05:26:28.990Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686408d4f4d3f8f7e5ee7c1c"
+  },
+  "name": "Najnin islam moumita",
+  "email": "islamnajnin94@gmail.com",
+  "phone": "01915-795396",
+  "password": "$2a$10$xAfU3HjgMubDRvERQAZA7u/wzztdGzINlaG8xWibTDzGWChctClxW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-01T16:12:04.883Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-01T16:12:04.883Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686e5867f4d3f8f7e5ef6be8"
+  },
+  "name": "Aruhi islam",
+  "email": "mdlutforkhan228@gmail.com",
+  "phone": "01339223932",
+  "password": "$2a$10$Y6VH7qM5SVM6qenlwKeed.VpURceYIxNLRXHQ6DQTaEMZDt.Seg/.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-09T11:54:15.792Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-09T11:54:15.792Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68791a6bf4d3f8f7e5f02a93"
+  },
+  "name": "Anika Anjum",
+  "email": "anikaanjum315@gmail.com",
+  "phone": "01624661224",
+  "password": "$2a$10$ueylckCowt36ki0R4tSfsOVwHnCS8Gb.TGqJYL6E5stFr3io0vluO",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-17T15:44:43.318Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-17T15:44:43.318Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b15825e5894a0ad59f9d3c"
+  },
+  "name": "Tahira",
+  "email": "tasnim",
+  "phone": "01988517679",
+  "password": "$2a$10$Nmyl.jH2FfS3em.AOiyGAeTtGjKxpznuEwAwW8ItoDX.Aui0PmIb2",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-29T07:35:01.280Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T07:35:01.280Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ffb17ee5894a0ad5a734c2"
+  },
+  "name": "Tasfiya Sammi",
+  "email": "jesnimjoss43@gmil.com",
+  "phone": "01956509458",
+  "password": "$2a$10$g2QHtd8Ia32zKeqhEeMVVuL/swr9aotwoUQel1e99dNFdrGOqC.Wm",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-27T17:53:02.187Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-27T17:53:02.187Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6909e5fee5894a0ad5a82fb2"
+  },
+  "name": "Mithila Khan Mity",
+  "email": "mithilakhanmity@gmail.com",
+  "phone": "01946779951",
+  "password": "$2a$10$wy1VVxf2wnQUnn6WSJQ4ZeMvqA0piENBqtSwtxIbVz3Is8rKZ89AS",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-04T11:39:42.078Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-04T11:39:42.078Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6915c5a4e5894a0ad5a9847e"
+  },
+  "name": "Shahi Shahdina",
+  "email": "dinashahi744@gmail.com",
+  "phone": "01735785527",
+  "password": "$2a$10$HoT1R1ailWMANY1EBI196OtdMeVtozxHk7xvnj4qjddr3qb6iBfiG",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-13T11:48:52.761Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-13T11:48:52.761Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6ab8adf471f5f58b1580e"
+  },
+  "name": "Lovely hossain",
+  "email": "hossainlovely34@gmail.com",
+  "phone": "01738926822",
+  "password": "$2a$10$b5Tyy1M7nffu8b9JlVxxpekuleA0ite4JjHlcLmIppkdEsoGQNt1q",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-03-04T07:28:10.544Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-04T07:28:10.544Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67fca2128c95e388986b8e00"
+  },
+  "name": "Athay Saha",
+  "email": "athaysaha999@gmail.com",
+  "phone": "01316515039",
+  "password": "$2a$10$ZjK/Fj.poHlgwrjIQcUiqujnXemCEgShLI1hI1dW8NTVQnkW4GbhK",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-14T05:50:10.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-14T05:50:10.635Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680d10dc8c95e388986cedea"
+  },
+  "name": "Saima Fairooz",
+  "email": "saimafairooz1234@gmail.com",
+  "phone": "01521233031",
+  "password": "$2a$10$owqgh/kzOkMj1oB39EXOzuUioV5cCVbTmaZcHErMpf5INwrBESMQq",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-26T16:59:08.183Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-26T16:59:08.183Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683875a8ee4e7d0b12876026"
+  },
+  "name": "Asha Tasmeem",
+  "email": "tasmeemjahan85@gmail.com",
+  "phone": "01847347306",
+  "password": "$2a$10$DwAyjzku8MEKoqLC/AoDP.2OCDCSjbBxDnMGWDjZ3VMeZ33i1QR1.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-29T14:56:40.063Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-29T14:56:40.063Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68664845f4d3f8f7e5ee9e11"
+  },
+  "name": "Samiul Sami",
+  "email": "samiulsami672@gmail.com",
+  "phone": "1984993005",
+  "password": "$2a$10$.bOFvHWD7VE5NvqByN6Rku4EmhAeooHfGEUYlhpPq/1uEbK1nXGNe",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-03T09:07:17.834Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T09:07:17.834Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68734401f4d3f8f7e5efb089"
+  },
+  "name": "Jannatul Ferdoes",
+  "email": "jannatulferdoes766@gmail.com",
+  "phone": "jannatulferdoes766@gmail.com",
+  "password": "$2a$10$MJhiVsZ.ewjJtRSXxNbfcenpMZ6XImvv60No35lll9UGxIg4apWKW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-13T05:28:33.936Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-13T05:28:33.936Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688b8f27e5894a0ad59c05ee"
+  },
+  "name": "Fatema tuj zohura",
+  "email": "zohazj5@gmail.com",
+  "phone": "01710399080",
+  "password": "$2a$10$w1cy.dVgJW7Nyxkgzv0uReWLFhMP.ugAwE/6CLfX.UChz1z7jfBN.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-31T15:43:35.746Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-31T15:43:35.746Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a95661e5894a0ad59ea130"
+  },
+  "name": "tasnuba tahia",
+  "email": "tasnuba.tahiaaa@gmail.com",
+  "phone": "01601522715",
+  "password": "$2a$10$DtB5oc6B0v19odFwf/vLeuDmvDFlwRvMdTDcwJpA.ZLmlZlKK51T.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-23T05:49:21.298Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-23T05:49:21.298Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b7baece5894a0ad5a034fe"
+  },
+  "name": "Reshmi Bhuiyan",
+  "email": "rehnomareshmi17@gmail.com",
+  "phone": "1612863722",
+  "password": "$2a$10$f2zKEWBKZT/CTBGVz2DpqOMfFfPf5GZhcIy7jQUhgWw0Rg/P55GTS",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-03T03:50:04.291Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T03:50:04.291Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691c0e00e5894a0ad5aa223a"
+  },
+  "name": "Tanvir",
+  "email": "tanvirmd94@gmail.com",
+  "phone": "01722213367",
+  "password": "$2a$10$impM/vG3HVgkgZJm9nkjwecVym1K.tuyLev8bNcF9S/lWkL2XjtZW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-18T06:11:12.035Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-18T06:11:12.035Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6808bf6f8c95e388986c820c"
+  },
+  "name": "Tasnim Roja",
+  "email": "tasnimroja239@gmail.com",
+  "phone": "01884444778",
+  "password": "$2a$10$uWUKs00SuJD5rEhKORRGxOWQaUvxR1fCLrya1P0Rb8iABRQ54fJKW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-23T10:22:39.236Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-23T10:22:39.236Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6808fd3c8c95e388986c8fef"
+  },
+  "name": "Rifah Tasnia",
+  "email": "rifah5531@gmail.com",
+  "phone": "01721577965",
+  "password": "$2a$10$jIpXn8ziDQ.h5OMjrgbttu95J1HLL1QH.ZAOjcseAOaOOyKegGLZC",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-23T14:46:20.352Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-23T14:46:20.352Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680c39988c95e388986ccd17"
+  },
+  "name": "Atkia Lamisha Hossain",
+  "email": "atkialamishahossain@gmail.com",
+  "phone": "01314170296",
+  "password": "$2a$10$/4MgXxdZMmU0MMK3lIT3eOM7pWPdfr3YfzgwJ80jYgLQMBL6zttRG",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-26T01:40:40.491Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-26T01:40:40.491Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680d0b8f8c95e388986ceda6"
+  },
+  "name": "Ome",
+  "email": "omid0333@gamil.com",
+  "phone": "01833052076",
+  "password": "$2a$10$4luxFYZ7JG46CC7oo6r7/u/h0Kf7LaosXZf9lgVKuXv0Z5M0g477K",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-26T16:36:31.615Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-26T16:36:31.615Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681a4486ca1dfe41ce09d559"
+  },
+  "name": "Tasnia",
+  "email": "tasniatasnia203@gmail.com",
+  "phone": "01674545008",
+  "password": "$2a$10$OUGhi0n44MtSarv1QoSgCeatt7IN2wQRQPi3629CqZGnaHSHlgbT6",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-06T17:19:02.124Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-06T17:19:02.124Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "682bc1c1ca1dfe41ce0bfafc"
+  },
+  "name": "Taha Chowdhury",
+  "email": "anikatahminac@gmail",
+  "phone": "01713661523",
+  "password": "$2a$10$9J.0vjP6raZynDJ7z/R2Jek14Si99RLwQxyZhgsUiu.9XZyh8igxG",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-19T23:41:53.120Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-19T23:41:53.120Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ddf98ee4e7d0b12885c8f"
+  },
+  "name": "razia runa",
+  "email": "raziaruna57@gmail.com",
+  "phone": "raziaruna57@gmail.com",
+  "password": "$2a$10$T321SEK2Veb2NJC9hBFA/u3UkglF3vG/wbiB0j3qMUQw.LlLIsAU.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-02T17:30:00.738Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-02T17:30:00.738Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "685c4f74ee4e7d0b128b880c"
+  },
+  "name": "Nurshath",
+  "email": "nurshathneshi@gmail.com",
+  "phone": "01779130542",
+  "password": "$2a$10$BrNwwk30SSuDtBUBGFLZLuGQR4s8MbSFoH5rjldK/WgIfKoewrKcq",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-25T19:35:16.163Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-25T19:35:16.163Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "685ef471ee4e7d0b128c084f"
+  },
+  "name": "Sheah Nila Tilat Sharna",
+  "email": "sheahnilasharna@gmail.com",
+  "phone": "01533495997",
+  "password": "$2a$10$AQo9x56cA8to6wEpL56fGeCQtoKD0LFmCG8f.qPN7xHI92HyHYsPm",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-27T19:43:45.703Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-27T19:43:45.703Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68690690f4d3f8f7e5eed9dd"
+  },
+  "name": "Abid",
+  "email": "abidbiswas675@gmail.com",
+  "phone": "01990773979",
+  "password": "$2a$10$IZ7qGNoVofLfqk/F6U8fduYvOPuuPHtEYChGjS4spa1GuagckqL.q",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-05T11:03:44.359Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-05T11:03:44.359Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689240c4e5894a0ad59c9493"
+  },
+  "name": "Juairia Ahona",
+  "email": "juairiyaahona05@gmail.com",
+  "phone": "01994439939",
+  "password": "$2a$10$nJamzfK2MuyI2haHTwlc5O8TZzhLURMABAVMfnL4VcpdtCiBOIq4e",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-05T17:35:00.275Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T17:35:00.275Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6894eaa9e5894a0ad59ccab9"
+  },
+  "name": "Sonali",
+  "email": "sonalimarmaac@gmail.com",
+  "phone": "01552357252",
+  "password": "$2a$10$DUlPM837dRT5kQn.QJIfIe9XKGbWJRvBfXAOLkAk2z3jmos.nEtSu",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-07T18:04:25.907Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-07T18:04:25.907Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c5bdcde5894a0ad5a190da"
+  },
+  "name": "anshika vishnoi",
+  "email": "vishnoianshika21@gmail.com",
+  "phone": "7017125902",
+  "password": "$2a$10$9PTV.m.ieXjmBLwPJKBV2..v/s3Z4jS66VND8cyHEiRHY8KqR7AWm",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-13T18:54:05.716Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-13T18:54:05.716Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ce880ce5894a0ad5a280f1"
+  },
+  "name": "Tasnim Islam",
+  "email": "tasnimislambandhan@gmail.com",
+  "phone": "01718166057",
+  "password": "$2a$10$iR7.WjcspInbXtxxVWBP6OYUqxEDQv.7HwbLOl6xdc2A14iDBf7gG",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-20T10:55:08.462Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-20T10:55:08.462Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6918de30e5894a0ad5a9e289"
+  },
+  "name": "Phawzia Islam",
+  "email": "phawziaislamreti19@gmail.com",
+  "phone": "01781751053",
+  "password": "$2a$10$XfIhYiB52tW0ubCDsR8eqe3GYu4gZSp653yjLNUTCtgB6oF/n4d6G",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-15T20:10:24.274Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-15T20:10:24.274Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a523dbd0222889a038a21f"
+  },
+  "name": "Nazmus Sakib",
+  "email": "nazmus222sakib@gmail.com",
+  "phone": "01632328828",
+  "password": "$2a$10$C.xqISBvDZJrbFUVHhVOZulcMjTYgTi427B6EmS78k916ZABfIgzy",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-02-06T21:04:27.035Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-06T21:04:27.035Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680238a28c95e388986bfb12"
+  },
+  "name": "Shobnom Mustari",
+  "email": "abishared.07.ae@gmail.com",
+  "phone": "01718236143",
+  "password": "$2a$10$iXACFuli6Js1o1z5XwMHQ.FwIMCmpKdAcYw5aVd12X0Yv7deNzsAi",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-18T11:33:54.555Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-18T11:33:54.555Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681220e58c95e388986d822d"
+  },
+  "name": "Habiba .",
+  "email": "ferdusehabiba@gmail.com",
+  "phone": "01812087871",
+  "password": "$2a$10$is19wXZ9pikmQz8T1qA5uuhUNCsLXyjSYyUfYOTQ0bUtLrqKVFDoa",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-30T13:08:53.413Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-30T13:08:53.413Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6822f807ca1dfe41ce0b2286"
+  },
+  "name": "Samiha",
+  "email": "samiharoshid2009@gmail.com",
+  "phone": "01732579991",
+  "password": "$2a$10$cKXLOyMlS07BKzZrtIqjfO5VgP6q0jTgBrq/FcnyRqUsJLdKLYV2G",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-13T07:43:03.091Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-13T07:43:03.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683a0d60ee4e7d0b1287d046"
+  },
+  "name": "Sanjida Bari Spondon",
+  "email": "sanjidabaris@gmail.com",
+  "phone": "01325767223",
+  "password": "$2a$10$rhCYus3z9W3U3hIi/pbcWuV5S3dpJQFe8m268Fv2ajNzdXbUcjgfK",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-30T19:56:16.036Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-30T19:56:16.036Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6899ba90e5894a0ad59d1e79"
+  },
+  "name": "Fareham Adiba",
+  "email": "adibaestifareha@gmail.com",
+  "phone": "01404186530",
+  "password": "$2a$10$921oEac8YImSpVoz3Ku0SeV5ph4t/sj9qrRF0BB3qH2XB/MreQArK",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-11T09:40:32.460Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T09:40:32.460Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b5ba6ae5894a0ad5a01ff6"
+  },
+  "name": "Anamika Farzana",
+  "email": "anamikafar@gmail.com",
+  "phone": "01339680482",
+  "password": "$2a$10$8zG6/JKOeUpdUYVYsdeb6uhKY2TFNGWj4zTTPW9ygq68hSM93RNIG",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-01T15:23:22.254Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T15:23:22.254Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68bc31b2e5894a0ad5a0bfd8"
+  },
+  "name": "suhi",
+  "email": "suhialam07@gmail.com",
+  "phone": "01621953181",
+  "password": "$2a$10$X8DhD9cM6iCGco2f4FSnfe8vn0B2Br9qMmGVgiT3Lr3EOr6dHJJga",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-06T13:05:54.699Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-06T13:05:54.699Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c8468ae5894a0ad5a1cfa4"
+  },
+  "name": "Saleha Tabassum Snigdha",
+  "email": "stsnigdha009@gmail.com",
+  "phone": "01781595048",
+  "password": "$2a$10$6zur/0.R8ZmZ3lJn4sJHS.UK21EorEV8Ut66T4rgMuKE/EyA5x23W",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-15T17:02:02.472Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-15T17:02:02.472Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68cee025e5894a0ad5a29cab"
+  },
+  "name": "Sadia Islam",
+  "email": "sadiaislamju616@gmail",
+  "phone": "01409457252",
+  "password": "$2a$10$cTq0md6EHgAsQO8ksFqm9Ov8WVxh/pvKgPFxGnJja0VYMgzD.TCDW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-20T17:11:01.299Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-20T17:11:01.299Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692782a1e5894a0ad5ab49e6"
+  },
+  "name": "Nuzhat",
+  "email": "nuzhattuk@gmail.com",
+  "phone": "01771095876",
+  "password": "$2a$10$8CL9rqVeMcG7XlAm9Q1Ugeo2.z1tYmG9c37d.XZFNSTY0lluQMJBm",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-26T22:43:45.840Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-26T22:43:45.840Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d3f671489d05b08f62a098"
+  },
+  "name": "Naziba Khandaker",
+  "email": "nazibakhandaker55@gmail.com",
+  "phone": "01886270805",
+  "password": "$2a$10$06Tf3i/uTVBPWye5YF5QF.aK3b4sYlVf7f1fUd1ePzfRbGFoaJ4aa",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-03-14T09:27:13.624Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T09:27:13.624Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680666008c95e388986c5989"
+  },
+  "name": "Ummehani",
+  "email": "hanibunny784@gmail.com",
+  "phone": "01866569179",
+  "password": "$2a$10$yzevMDiqXAQtJ2bNI6ADmu8mGSIFOu1OxI7yqFc0VP.nmCnteCsDm",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-21T15:36:32.568Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-21T15:36:32.568Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6809a6d38c95e388986c9536"
+  },
+  "name": "Sangita Dutta",
+  "email": "sangitadutta363@gmail.com",
+  "phone": "01642775432",
+  "password": "$2a$10$TN4VSc03TPYcCkBlF6hu4OYT03.x6bJ.IK9uTX4k9OBehqQdXiK/C",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-24T02:49:55.996Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-24T02:49:55.996Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681cb53fca1dfe41ce0a2a41"
+  },
+  "name": "Joba akter",
+  "email": "jobaa8307@gmail.com",
+  "phone": "019606799077",
+  "password": "$2a$10$wFCBsNXmI4gMmH/uP3ko3O5m/v/FyJg.cbBDTqUJJu0l8H5/62kEm",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-08T13:44:31.517Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-08T13:44:31.517Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6830588cd1f6ef6c75271a8d"
+  },
+  "name": "Sumaya",
+  "email": "asinatdisar@.com",
+  "phone": "01727037004",
+  "password": "$2a$10$zpbuVwMj2SPo/ODP2V4cXORlDQEkilbN7pLXBzWV52O5jX4A2P9xK",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-23T11:14:20.814Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-23T11:14:20.814Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686ce76cf4d3f8f7e5ef4b3f"
+  },
+  "name": "asra osman",
+  "email": "aminahosman2008@gmail.com",
+  "phone": "01833816111",
+  "password": "$2a$10$pQhMgRSoH/Fps03oQpIl3ejPhdC59PxKa1eyDZsdG9FXw4OhIJUB.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-08T09:39:56.135Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-08T09:39:56.135Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6871f745f4d3f8f7e5ef981a"
+  },
+  "name": "Samira Mehnaz",
+  "email": "samiramehnaz05@gmail.com",
+  "phone": "01817111884",
+  "password": "$2a$10$rgjpm8rfvdUk4qnOXldf5uMzk9pg.Zjsf9YnfL2IuMN4GnIWQi7aW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-12T05:48:53.560Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-12T05:48:53.560Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68752babf4d3f8f7e5efdc8d"
+  },
+  "name": "Arman Ansari",
+  "email": "mdarmanansari0555@gmail.com",
+  "phone": "9608282935",
+  "password": "$2a$10$a6sdc94iIqy1Enl0/TiXQuPwA3q21JRozTbyMNnLqjdXESdfdosE2",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-14T16:09:15.890Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-14T16:09:15.890Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c98832e5894a0ad5a1e26d"
+  },
+  "name": "ertiza",
+  "email": "ertizamilonornila@gmail.com",
+  "phone": "01898929176",
+  "password": "$2a$10$Erl24y.DxzTWt6HAqsgnle/Reavczekd6.dJMqKMfPGu/MLronH5K",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-16T15:54:26.288Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-16T15:54:26.288Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68cb1234e5894a0ad5a20912"
+  },
+  "name": "Sadia tahsin",
+  "email": "apurbo.sadia@gmail.com",
+  "phone": "01766471655",
+  "password": "$2a$10$gMkHHwlYCNPSQdxUq9M58OcKybaAJyvsbhYqLm6UQFGAXFaWaGv9u",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-17T19:55:32.364Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-17T19:55:32.364Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901deb8e5894a0ad5a749c5"
+  },
+  "name": "Afroza akter",
+  "email": "afrozaerin988@gmail.com",
+  "phone": "01601900352",
+  "password": "$2a$10$RZREdwW6DfLDK3AVenOOG.Ni8VW0StZjHQu/oimLeDReno.QGwbpy",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-29T09:30:32.691Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T09:30:32.691Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69090207e5894a0ad5a829b2"
+  },
+  "name": "Mymuna Rahman",
+  "email": "mymunaandmeat7@gmail.com",
+  "phone": "01601760103",
+  "password": "$2a$10$0BvJz6jYoPr3lWWX5moR7ulyKsEb0XKpM3D4O/0Nuj1IFG7WRXoX6",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-03T19:27:03.843Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-03T19:27:03.843Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6804c57f8c95e388986c1deb"
+  },
+  "name": "Joylyn parmar",
+  "email": "joylynparmar4103@gmail.com",
+  "phone": "+44 7823912509",
+  "password": "$2a$10$lvZR0KJK3ujJhvQ.WBuSdOI1KbJR6KFabU1/.EuuA5oOMUlUXZJJK",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-20T09:59:27.375Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-20T09:59:27.375Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68135a4d8c95e388986d9184"
+  },
+  "name": "Suraiya Sinthiya",
+  "email": "suraiyasinthiya981@gmail.com",
+  "phone": "01618-977365",
+  "password": "$2a$10$wJQpyGOgsi//uCsqYbBNzeU6SIqKCOnh00MJS3gwS4sfKaUvWHz2e",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-01T11:26:05.695Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-01T11:26:05.695Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ab775ee4e7d0b1287d7c9"
+  },
+  "name": "arfana hossain dolon",
+  "email": "arfanadolon@gmail.com",
+  "phone": "016 24 351118",
+  "password": "$2a$10$uoAUxtqgYaHWOb4vy0WOUug0wJb0vcr8g72VOpf7LQ.XiStPzdwqW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-31T08:01:57.620Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-31T08:01:57.620Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c0261ee4e7d0b1287f3ff"
+  },
+  "name": "Maisha",
+  "email": "maisha180901@gmail.com",
+  "phone": "01706500722",
+  "password": "$2a$10$YLFKytsj4ImATsa7/.PjUOwAUQ1T6cvJAKFf0TITmLo3tUqcomR3C",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-01T07:33:53.761Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-01T07:33:53.761Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683f2d7eee4e7d0b1288889b"
+  },
+  "name": "Mahmuda hussain husain",
+  "email": "rcppriyanka47@gmail.com",
+  "phone": "01681392935",
+  "password": "$2a$10$afIMZ1hVAWskMETW1LsVg.uVNMLsmWtRJsLQZp4jrsDDYa4o06cBa",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-03T17:14:38.577Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-03T17:14:38.577Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6857f893ee4e7d0b128afaa7"
+  },
+  "name": "Sidratul muntaha",
+  "email": "adhorak338@gmail.com",
+  "phone": "01761997778",
+  "password": "$2a$10$kw.xbUaMsbKLzESJMvqZ/.bGkHX2qmjqhcNmj51Cs0BO7i7T2GeK2",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-22T12:35:31.003Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-22T12:35:31.003Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68927434e5894a0ad59c96dd"
+  },
+  "name": "Krishpa Lama",
+  "email": "bbonkrishpa@gmail.com",
+  "phone": "01744151836",
+  "password": "$2a$10$08j5Nz/MVqzt10iIhyEVoefm5wl1OGrfpF4zzbgJe1qKHpcy9eVBm",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-05T21:14:28.367Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T21:14:28.367Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68af3c59e5894a0ad59f81d4"
+  },
+  "name": "Nusrat Diba",
+  "email": "jahandiba15@gmail.com",
+  "phone": "01998144024",
+  "password": "$2a$10$nP5u.a.b6n184v6O1ukhMuiux2bQibrHh3X3/KEnvnFGSwA7McJh6",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-27T17:11:53.287Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-27T17:11:53.287Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c6dbbce5894a0ad5a1a6bb"
+  },
+  "name": "Subrina Antora",
+  "email": "antoraquanta65@gmail.com",
+  "phone": "01746780322",
+  "password": "$2a$10$j49WQM8ndiFNaN8OPPrk1uhbFppNLHH38XI0LSCSsY5zDGIfloudi",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-14T15:14:04.439Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-14T15:14:04.439Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f09d18e5894a0ad5a5a664"
+  },
+  "name": "Sanvi",
+  "email": "ishitaislam178@gmail.com",
+  "phone": "01909587203",
+  "password": "$2a$10$TsEG.YY4Y7r/T7IsY3okluxTLzzfutES3yLXZw64xDZ27Wnrc.Yxu",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-16T07:22:00.881Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-16T07:22:00.881Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6913539ee5894a0ad5a9126b"
+  },
+  "name": "shetu",
+  "email": "onmo5832@gmail.com",
+  "phone": "01719732798",
+  "password": "$2a$10$2Kar05pJi5zaZhJF8p2lou6ReD762vsyF0YpBoM9AHqyqhPAGo3jG",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-11T15:17:50.623Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-11T15:17:50.623Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3c1d8d0222889a038999b"
+  },
+  "name": "Shomtirtha Barua",
+  "email": "shomtirtha.barua@gmail.com",
+  "phone": "01708073002",
+  "password": "$2a$10$MRgLpK9UBcGyo3BvzLWaH.YxTy7ebJVBanNjwf2LEpnFmGrfpYo.i",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-02-05T19:54:00.947Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-05T19:54:00.947Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a5db1f4d3f8f7e5eeeeea"
+  },
+  "name": "Shahriar Nahin",
+  "email": "shahriarnahin1@gmail.com",
+  "phone": "01791053399",
+  "password": "$2a$10$9mSz5qHGGvIaKscdOWtWs.fbl/rW.Na0bjvZTaJR2qzVjfmHUtEpO",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-06T11:27:45.089Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T11:27:45.089Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68736ad2f4d3f8f7e5efb3d8"
+  },
+  "name": "Zarin Tasnim",
+  "email": "ztasnim167@gmail.com",
+  "phone": "01888167134",
+  "password": "$2a$10$C7gCawvrTyXxAjJC55us6OcTRQJM1h6NvwhQp/YuPGetzH8yb3Wpe",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-13T08:14:10.731Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-13T08:14:10.731Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68882681f4d3f8f7e5f18491"
+  },
+  "name": "Mourika Nigar",
+  "email": "mourika2000@gmail.com",
+  "phone": "01790892247",
+  "password": "$2a$10$v2.8YSwlI54yDKKz0BrTVO/SIbB8yh/TTL6d757ZZ04zsBKgeBlVi",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-29T01:40:17.410Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-29T01:40:17.410Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688c82e7e5894a0ad59c1077"
+  },
+  "name": "Adiana odhora",
+  "email": "adianaodhora@gmail.com",
+  "phone": "01975364943",
+  "password": "$2a$10$dikZpeSrbnMC2hoISYEj.eFCHFWwE6TiLP7a7QPJYYFEjAqLGVQpi",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-01T09:03:35.037Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-01T09:03:35.037Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6890e7e3e5894a0ad59c89b0"
+  },
+  "name": "Nusaiba Binte Amin Nusaiba",
+  "email": "namiranusaiba6@gmail.com",
+  "phone": "+8801581515309",
+  "password": "$2a$10$3yj5TZL4VHxRHR9V1ZgbvO7fyIXALqiu.ec5Atk1PU0tUo1jgVNJu",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-04T17:03:31.652Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-04T17:03:31.652Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6895d49fe5894a0ad59cd786"
+  },
+  "name": "Nazaaha Mahdiya",
+  "email": "nazaahamahdiya55@gmail.com",
+  "phone": "01726086736",
+  "password": "$2a$10$GSO5EBrQ42zo/vbfx52eiO83h5eaYqw9.mKacIlSndgmOfs/vWHSO",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-08T10:42:39.754Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-08T10:42:39.754Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689c315ee5894a0ad59d5b19"
+  },
+  "name": "Sharifa",
+  "email": "sharifatutul546@gmail.com",
+  "phone": "01865706870",
+  "password": "$2a$10$OhavEUH2sr8TINAraDVDPOjy6.jBuHkz2mBnBJjC1L19ke7zClx0i",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-13T06:31:58.409Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-13T06:31:58.409Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b1a920e5894a0ad59fadbd"
+  },
+  "name": "Fatheha Wahid",
+  "email": "prionty240@gmail.com",
+  "phone": "01947332451",
+  "password": "$2a$10$k7H6/ZJb.TItPZAyOSdjk.fR0PIJm6jJosTStwSlbeXdm20G42BMy",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-29T13:20:32.453Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T13:20:32.453Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ce8cb1e5894a0ad5a287a2"
+  },
+  "name": "Bhagasree Debnath Tisa",
+  "email": "btisadebnath102886@gmail.com",
+  "phone": "1858575515",
+  "password": "$2a$10$42e31e4Gt.pGyBuhSMWfHOaQ1f.BlBZfLhocFjYkCeNPgObRhlxCW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-20T11:14:57.862Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-20T11:14:57.862Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d0d93fe5894a0ad5a2c9d8"
+  },
+  "name": "Adv. Trishna Bhattacharjee",
+  "email": "aangkaaloyaadhar03@gmail.com",
+  "phone": "1712197063",
+  "password": "$2a$10$IDVQ4EMib9JkrON4VsVtpOF8SWX8ASWwjU3MQ.rjOcQhW2ijCkFcu",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-22T05:06:07.431Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-22T05:06:07.431Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68e60916e5894a0ad5a49593"
+  },
+  "name": "Archita Barua",
+  "email": "architaarchi43@gmail.com",
+  "phone": "01959771089",
+  "password": "$2a$10$l7E9lkrYttKl2H7cdNHBeuDtm0DHC8lzATm59mTT/WA052rtSohTS",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-08T06:47:50.966Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T06:47:50.966Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680a59188c95e388986cb0d6"
+  },
+  "name": "Sumon Dutta",
+  "email": "sumondutta.it91@gmail.com",
+  "phone": "01540377108",
+  "password": "$2a$10$NEzdtIhG/00llaHRvYkxv.Z7EUfegKbvP./gES7tIn0dTOqQ5/j5G",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-24T15:30:32.578Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-24T15:30:32.578Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680f3e0a8c95e388986d1342"
+  },
+  "name": "Khadiza Akter",
+  "email": "mukterakter38@gmail.com",
+  "phone": "01833747731",
+  "password": "$2a$10$QchF9jN2gl7M..W9JHMneeL7WDnWfS8.TUBcex9OooIqGqdfhQ8em",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-28T08:36:26.703Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-28T08:36:26.703Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681846c4ca1dfe41ce098c3f"
+  },
+  "name": "Smirity Sutradhar",
+  "email": "smiritysutradhar285@gmail.com",
+  "phone": "01735888802",
+  "password": "$2a$10$3KRnWokdy1XPBtatDWiFB.llsFCEjfVdyMCbEn4Hy0ZdSV2rLm9Ju",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-05T05:04:04.759Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-05T05:04:04.759Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6870af85f4d3f8f7e5ef7d06"
+  },
+  "name": "Jannat",
+  "email": "jannatulferdous6cj@gmail.com",
+  "phone": "01722729992",
+  "password": "$2a$10$sNtS8ph522EV890OQccuCuAZcqcMMmdP0Q.nGOmFYy8pmEd28/uZ2",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-11T06:30:29.917Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-11T06:30:29.917Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68804a98f4d3f8f7e5f0aca9"
+  },
+  "name": "Rivana Imam",
+  "email": "nafiza3232@gmail.com",
+  "phone": "01723000165",
+  "password": "$2a$10$3PRKZqLCCIlmYXpJY7KXeupsQy93PSw.lT20.mjsoiDmP0e2q1JmW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-23T02:36:08.217Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-23T02:36:08.217Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6893c77ce5894a0ad59cb0a6"
+  },
+  "name": "Sabiha",
+  "email": "anny.sbe@gmail.com",
+  "phone": "01708658064",
+  "password": "$2a$10$Ax0MX5zID/xTAZWoFFC6iuPEO6Du1SLZuuop2xEKwewNQHyOVmEWO",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-06T21:22:04.871Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-06T21:22:04.871Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689f21d4e5894a0ad59da942"
+  },
+  "name": "Nazifa",
+  "email": "ahmednajifa8@gmail.com",
+  "phone": "01329417241",
+  "password": "$2a$10$ZjCYZBCnPzmlI8kPptxvG.Z8GgHdv/Wj7BYpAmltTA9PT7L4THF76",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-15T12:02:28.269Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-15T12:02:28.269Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b19eeee5894a0ad59fa425"
+  },
+  "name": "Marya mostofa",
+  "email": "gumballmohammed@gmail.com",
+  "phone": "1344-088688",
+  "password": "$2a$10$sC.BeRPi4hkyNJnUnN/ddeHgYiMBfLVjzspK2SX0QBzQ/WYyJKlYK",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-29T12:37:02.764Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T12:37:02.764Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6922bf74e5894a0ad5aaa02a"
+  },
+  "name": "Tasneem Khanam",
+  "email": "tasneemecstasy17@gmail.com",
+  "phone": "01867424459",
+  "password": "$2a$10$fhOVffb49/QHgf7p3QbWz.dRwW3jDIoj6ukXTLdQeJj1rw.JD7Joq",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-23T08:01:56.438Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-23T08:01:56.438Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b2461e5894a0ad5aba4ab"
+  },
+  "name": "Tangina khanam",
+  "email": "tanjukhantk@gmail.com",
+  "phone": "1794356100",
+  "password": "$2a$10$wobNQmVZojyA57wvOXjHDen1nYVf0uLWTX.95GHlyiWFedxAanO6O",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-29T16:50:41.727Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T16:50:41.727Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693006dae5894a0ad5ac13cf"
+  },
+  "name": "Jebin Akter Tithi",
+  "email": "jebintithi33@gmail.com",
+  "phone": "01939764111",
+  "password": "$2a$10$zedf09VVD8BA1Ga9T0w/9.3tWJeS3bALy3HsP6kkHY.blSErjToBK",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-03T09:46:02.012Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-03T09:46:02.012Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3bfb9d0222889a0389947"
+  },
+  "name": "Radhika",
+  "email": "radhika.admin@swr.com",
+  "phone": "01575170591",
+  "password": "$2a$10$FuvgPjCGgKVml.20SQL2ie8aTRRRyLXcgbgaIVFBDq9TL7bln6X6u",
+  "role": "admin",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-02-05T19:44:57.029Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-23T07:30:01.571Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67f500e78c95e388986ae0c4"
+  },
+  "name": "Abida Uddin",
+  "email": "abidaalauddin123@gmail.com",
+  "phone": "01609353631",
+  "password": "$2a$10$CUl4ISI2JSQfLTxixK7ox.GVVgaYTI73IHP5gKHk.o1lGSaRrjqVu",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-08T10:56:39.457Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-08T10:56:39.457Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6837f599ee4e7d0b128717f0"
+  },
+  "name": "Nancy M",
+  "email": "umamahendhar01@gmail.com",
+  "phone": "9844221625",
+  "password": "$2a$10$LOKNTny3R3WRsXF.rupVx.2OzlvyeXqX0pvFmtsiCflLEXhaHGCR.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-29T05:50:17.234Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-29T05:50:17.234Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c1cc9ee4e7d0b1287f789"
+  },
+  "name": "Sadia Amrin",
+  "email": "sadiaamrin2002@gmail.com",
+  "phone": "01521257970",
+  "password": "$2a$10$TpcGMeebIUipTAHeWwYndu02Zio2YWucA1p3oKPtH9eDJmyUY9Qem",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-01T09:26:33.316Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-01T09:26:33.316Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6849814eee4e7d0b12897f61"
+  },
+  "name": "Noor A Afrin",
+  "email": "01627005560",
+  "phone": "01627005560",
+  "password": "$2a$10$H7XXLZAquw1kpkRbk3Q.pO4/uDiQK55StjBx.zWfDY8txv4evgQS2",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-11T13:14:54.441Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-11T13:14:54.441Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "687762e8f4d3f8f7e5eff17f"
+  },
+  "name": "Nawshin Tabassum",
+  "email": "nawshintabassumjabin@gmail.con",
+  "phone": "01330001549",
+  "password": "$2a$10$bnG1j3SXZUNWVXM9xn98pecI9i3YkCp5495JBVL0kZ73/fsMoivzy",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-16T08:29:28.435Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T08:29:28.435Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "687c74dcf4d3f8f7e5f06ab2"
+  },
+  "name": "Shormistha Debnath",
+  "email": "sristydebnath587@gmail.com",
+  "phone": "01648199732",
+  "password": "$2a$10$bLsOQJvBYVAOtp027sMcyeoSI5Nh/aGBnsfgefBfGJm8jOQmtu0Ei",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-20T04:47:24.779Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-20T04:47:24.779Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68828e60f4d3f8f7e5f0f02e"
+  },
+  "name": "Tasfia Tabassum",
+  "email": "tasfianehaa@gmail.com",
+  "phone": "01711152554",
+  "password": "$2a$10$OlkLv.Wqy4XKMBqd2jLNsOljc.Iy8W83Y69fwPmBO5zgsxsTRIm1q",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-24T19:49:52.865Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-24T19:49:52.865Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689350f4e5894a0ad59ca95c"
+  },
+  "name": "Tazybah",
+  "email": "kaziqfatzaman@email.com",
+  "phone": "01911770111",
+  "password": "$2a$10$uX53BiEFoI.2juPk8X4WJu/lmmBhKCQOq93uZsgC2Ymjh69J2vcH2",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-06T12:56:20.923Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-06T12:56:20.923Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689df28de5894a0ad59d96b0"
+  },
+  "name": "Tahsin Haque",
+  "email": "tahsinhaque955@gmail.com",
+  "phone": "1898275718",
+  "password": "$2a$10$f3Wcmy6V01u5sR7XAMpPquPQd/3t2ib.PbMmRWKvJKEoVI/vCkBAm",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-14T14:28:29.885Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T14:28:29.885Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691b8c0ae5894a0ad5aa20b3"
+  },
+  "name": "Jetin",
+  "email": "taslimasafa63@gmail.com",
+  "phone": "01897881267",
+  "password": "$2a$10$CRGMjYhEL.IfQLxAY8Vp6e0ZBpXDDg4zTSqS7VhdMcBDSpmodqNeC",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-17T20:56:42.612Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-17T20:56:42.612Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67cd2d3a489d05b08f620729"
+  },
+  "name": "ghhh",
+  "email": "ghjjhuyuu@gmail.com",
+  "phone": "0161899553",
+  "password": "$2a$10$VMbYWW3ryoblsOrxgF6hp.RgEv5issqvg6/SuDXoReoRVdChWBgQG",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-03-09T05:55:06.138Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-09T05:55:06.138Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6807c3758c95e388986c7205"
+  },
+  "name": "Nabila Zaman",
+  "email": "nabilazamanpoushi@gmail.com",
+  "phone": "01327441103",
+  "password": "$2a$10$JmSjdWIGdROXkQGKyVqqneKwOpiFLWVt5YmFur/zkSSf9TZMe5nqe",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-22T16:27:33.433Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-22T16:27:33.433Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68094bd78c95e388986c9493"
+  },
+  "name": "Malahim",
+  "email": "malahimfahim19@gmail.com",
+  "phone": "01684495292",
+  "password": "$2a$10$YoQhYIdzQxikQGBCUv6sCerbQe8StwRVYyIPucK9kw4dASDZftJNe",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-23T20:21:43.073Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-23T20:21:43.073Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683f788dee4e7d0b12888ac4"
+  },
+  "name": "Rifat Jahan Dola",
+  "email": "zittod9@gmail.com",
+  "phone": "01789778958",
+  "password": "$2a$10$tYg2svYOIeJNL9..GuKY/u7yPSkThtphFpweCsZbieMZ5q0FHmSQi",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-03T22:34:53.026Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-03T22:34:53.026Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68593a04ee4e7d0b128b3959"
+  },
+  "name": "Humaira Shefa",
+  "email": "shefatyhumaira@gmail.com",
+  "phone": "01790407627",
+  "password": "$2a$10$IP3rMAfY3ChFv0VTCyoyOeOzC80MOT0sfOkhjReuc8ntTLoMuxqrO",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-23T11:27:00.884Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-23T11:27:00.884Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "685d883eee4e7d0b128bd0c4"
+  },
+  "name": "Nishat Jahan",
+  "email": "chanlegenf@gmail.com",
+  "phone": "01867405308",
+  "password": "$2a$10$4XaPWzdfO8K4Etv1AK.ZOesuwqfim5ZTF2qi5q5MrBG49t7NiHK16",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-26T17:49:50.748Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-26T17:49:50.748Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68915543e5894a0ad59c8e0b"
+  },
+  "name": "Tamanna islam",
+  "email": "kazitamanna052@gmail.com",
+  "phone": "1753375876",
+  "password": "$2a$10$J/kEaA2eSEid4mkj3OZdNeK9QARVr6S5KveDMh0ikVvSwCP.CSi/C",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-05T00:50:11.586Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T00:50:11.586Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c99ea0e5894a0ad5a1e49a"
+  },
+  "name": "Tapsee ikra",
+  "email": "tapseeikra@gmail.com",
+  "phone": "01609119994",
+  "password": "$2a$10$BNbIXdrFYEts0nkPaZvX6.DoGC0MVaP6/.Cjsg9rD9BBYoqLXEe9.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-16T17:30:08.585Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-16T17:30:08.585Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d5bd53e5894a0ad5a34ebf"
+  },
+  "name": "Mehek Ahmed",
+  "email": "meherunnesamina80@gmail.com",
+  "phone": "01813315358",
+  "password": "$2a$10$YW8wkulq1u/vyAkBbFTTXOioP35unFeRa2b0Q4CSZ6MXqfkPNqjNi",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-25T22:08:19.714Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-25T22:08:19.714Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ecff59e5894a0ad5a51f3d"
+  },
+  "name": "Humaira biva",
+  "email": "bivahumaira711@gmail.com",
+  "phone": "01788004530",
+  "password": "$2a$10$YUSWOPgwLPkQbT9OzUMw9ekglcuzhK.R3ldKBdli4CYq8Y0KOny8W",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-13T13:32:09.354Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-13T13:32:09.354Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69181543e5894a0ad5a9bf0f"
+  },
+  "name": "Odhora",
+  "email": "liton15caab@gmail.com",
+  "phone": "01908122966",
+  "password": "$2a$10$/IbRE1B5SQU8E4peR.Mu0eRlh7we53DN3h6.Y7bAY2dIgXt2vpXZ6",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-15T05:53:07.662Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-15T05:53:07.662Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69293239e5894a0ad5ab778d"
+  },
+  "name": "Tonni Jannat",
+  "email": "tahminatonni2024@gmail",
+  "phone": "01732131344",
+  "password": "$2a$10$DakvSDDnjGcgFsluPeeT4.zDUvL5DqdyMwW5ZuSLOa6UfqG.WCOOa",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-28T05:25:13.571Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-28T05:25:13.571Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67dafee7db81f09dc42f5aef"
+  },
+  "name": "Mahia",
+  "email": "mmahiatarinlamia@gmail",
+  "phone": "01731242085",
+  "password": "$2a$10$NS8f1aYLySQctwT9f7KICeSD5sMYSnYr7fT2jloVToDHOfu6NnPn.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-03-19T17:29:11.657Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-19T17:29:11.657Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67fad8728c95e388986b6ceb"
+  },
+  "name": "Tania Aktar",
+  "email": "taniaaktar193@gmail.com",
+  "phone": "01627097048",
+  "password": "$2a$10$FPQFHUw1AZqsDDI4mN7a/u8andex0B4maHVJWhvr5eplZGReKn.h2",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-12T21:17:38.567Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-12T21:17:38.567Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67fe939c8c95e388986ba17f"
+  },
+  "name": "Nowshin Tabassum",
+  "email": "tnowshin05@gmail.com",
+  "phone": "01710428617",
+  "password": "$2a$10$TzFf1fsU7kfHcnVHb8P8mu97NesYNYQ4wcKiBvzjOmWZk1llr58py",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-15T17:13:00.386Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-15T17:13:00.386Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6807bce08c95e388986c7184"
+  },
+  "name": "Nishat Labonno",
+  "email": "nishateww1290@gmail.com",
+  "phone": "01604157906",
+  "password": "$2a$10$9q2fk8EVAeyFHvAjikECAeFg5ksWfmuk76a.tsGmaHeLoHkDoMhJe",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-22T15:59:28.231Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-22T15:59:28.231Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f5a74ca1dfe41ce0ad7bf"
+  },
+  "name": "Sheikh Sadia",
+  "email": "sksaadiaa@gmail.com",
+  "phone": "+880 17 7785 8224",
+  "password": "$2a$10$Afh8CTJcc6YScnHNjpmoC.o/vAjA4vOcIfhidzi4heqwzyOdlHKt6",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-10T13:53:56.507Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T13:53:56.507Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "682ae7d1ca1dfe41ce0bf1a3"
+  },
+  "name": "T",
+  "email": "tasnim.arpa17@gmail.com",
+  "phone": "01740-727342",
+  "password": "$2a$10$3OstyXj6Xpv5mDb3EXbTF.qcj5sNN4mSI862yZBp3Hak3Vd3buZ8u",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-19T08:12:01.196Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-19T08:12:01.196Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "682b1bddca1dfe41ce0bf51a"
+  },
+  "name": "Slsabeel Hamed",
+  "email": "slsabeelhamed246@gmail.com",
+  "phone": "5046665441",
+  "password": "$2a$10$dhx3TUNcM3EX7KG8R7IH/ub1u9he3ChfLUfCQ7E/9EjJdkPMjpwBy",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-19T11:54:05.300Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-19T11:54:05.300Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "682b28dbca1dfe41ce0bf657"
+  },
+  "name": "Jannatul Ononna",
+  "email": "191497ononna7044w2021@gmail.com",
+  "phone": "01625510303",
+  "password": "$2a$10$QiFqsUEl/JBgI/X6ESj3reN8UBYbyrTpGO2iJl0aDWWQtR7k5vRm2",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-19T12:49:31.357Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-19T12:49:31.357Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6855d30cee4e7d0b128aa04e"
+  },
+  "name": "Fahimur Rahman",
+  "email": "11208fahim@gmail.com",
+  "phone": "+880 17 0559 2154",
+  "password": "$2a$10$4PZEpYKkR.nEBJthGTj3sOtFgcwAwol0QsolniGNE5vmIOCYlB/6W",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-06-20T21:30:52.013Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-20T21:30:52.013Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6864e2cff4d3f8f7e5ee8c1f"
+  },
+  "name": "Tareq",
+  "email": "tarekmiya4188@gmail.com",
+  "phone": "01788774100",
+  "password": "$2a$10$MHqFateTqcqI/KZpy7ape.5VxzHZGu7T23mRnb/BXpUy5vYXMK5N.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-07-02T07:42:07.374Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-02T07:42:07.374Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68abe4a7e5894a0ad59f2b07"
+  },
+  "name": "nilufar",
+  "email": "nilufaryeasmine7@gmail.com",
+  "phone": "01743055486",
+  "password": "$2a$10$39S6L8BtHu5sp3boQ76C6ehAOQUAcR/0YDKXOw18dgRFlEm.b./mm",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-08-25T04:20:55.750Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-25T04:20:55.750Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b840a9e5894a0ad5a043ee"
+  },
+  "name": "Bushra Hasan",
+  "email": "boshrahasan2023@gmail.com",
+  "phone": "01969037262",
+  "password": "$2a$10$N2afdQS13nG4nBi/aWH.j.sbKIAco1D4QRmZ.RsHVLXIozvSTHrJC",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-03T13:20:41.459Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T13:20:41.459Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d283dee5894a0ad5a2df60"
+  },
+  "name": "Fahmida Islam",
+  "email": "fahmidaislam2611@gmail.com",
+  "phone": "01325887178",
+  "password": "$2a$10$EOd61YL0FQm99NCsrDhMJu5sx6H/Yf1CKs3dDQBefhwdseakNTwhe",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-23T11:26:22.702Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-23T11:26:22.702Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ddce68e5894a0ad5a4105e"
+  },
+  "name": "Saima akther",
+  "email": "3831saimaakter@gmail.com",
+  "phone": "01784912014",
+  "password": "$2a$10$l5W/WVNu.IzVCfBddxGG2ustLaEOmnQUnV8Zd176DTQYgI5Xrtb..",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-10-02T00:59:20.683Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-02T00:59:20.683Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690a40f0e5894a0ad5a832c0"
+  },
+  "name": "Orpa",
+  "email": "nuzhaorpa@gmail.com",
+  "phone": "01302612052",
+  "password": "$2a$10$HSDjZmDjNenujyVN3ykdGu9snitJc5AzSUR2eUv78dsNKWd0h1F52",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-11-04T18:07:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-04T18:07:44.635Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693ea6057a9d22852754bd9d"
+  },
+  "name": "Aysga",
+  "email": "aysha15899@gmail.com",
+  "phone": "01799038074",
+  "password": "$2a$10$frj8qupSxxmbvdzU4EBAe.FqA.8JSIBpzHqDhOmmdQ42b6ZbXgMHG",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-14T11:56:53.401Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-14T11:56:53.401Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693ef0cf7a9d22852754c30d"
+  },
+  "name": "Madiha Moontaqa",
+  "email": "moontaqa",
+  "phone": "moontaqa",
+  "password": "$2a$10$/afzDiostlr9ah.idkfpmuowvpxz1Pzzx.t5advsrceJcdA86VAUW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-14T17:15:59.476Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-14T17:15:59.476Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693fb2b56e9787d80bafeb22"
+  },
+  "name": "Zinat Sultana Tajri",
+  "email": "tajri8100@gmail.com",
+  "phone": "01776162012",
+  "password": "$2a$10$sh1BA1nIe2cU4pLf6nUQpuLTx7fRO/t0Nb.geWtQxUuICPukGxfsy",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-15T07:03:17.218Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-15T07:03:17.218Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69424b9c6e9787d80bb04ee9"
+  },
+  "name": "Nihima Rahman Nodi",
+  "email": "nihimarahmann@gmail.com",
+  "phone": "01601269030",
+  "password": "$2a$10$qlN/jXTCVkSntd1zfc/feepFK2gKZsrzB.0P87HV9QRBJWNxwoscy",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-17T06:20:12.305Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-17T06:20:12.305Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6943c7666e9787d80bb085ae"
+  },
+  "name": "Wareesha Salim",
+  "email": "wareeshasalim@gmail.com",
+  "phone": "+880 1730-651361",
+  "password": "$2a$10$547hssdbvp7lxsPA28mqCe6cMp7MgwKsLKsa36D8gdaRFQHlYIWiS",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-18T09:20:38.266Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-18T09:20:38.266Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6943cb2b6e9787d80bb0864f"
+  },
+  "name": "Muskan Hossain",
+  "email": "muskanhossain456@gmail.com",
+  "phone": "01944898161",
+  "password": "$2a$10$XxsXhB7LPPRwy5dnD1eycO2RF/A8NMlxLQANJOdQXrT0PWeo116Ni",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-18T09:36:43.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-18T09:36:43.639Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694451d86e9787d80bb0a521"
+  },
+  "name": "Devjani Barua joya",
+  "email": "devjani0962@gmail.com",
+  "phone": "01626771679",
+  "password": "$2a$10$/P4jEENAI8vbwtneCXCVBOkQEaHLU/QU.WvyCSGFOOYq0txVUS41a",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-18T19:11:20.340Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-18T19:11:20.340Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6945231e6e9787d80bb0ae5d"
+  },
+  "name": "Sami Islam",
+  "email": "islamatika91@gmail.com",
+  "phone": "+01972134767",
+  "password": "$2a$10$96hjKBcq7oVc792xjXG56urcBRvKc2keH2a1YbwHAQpLGsyuUkIem",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-19T10:04:14.706Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-19T10:04:14.706Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69477d546e9787d80bb13da9"
+  },
+  "name": "Ori Mcbride",
+  "email": "pywe@mailinator.com",
+  "phone": "+1 (495) 115-4506",
+  "password": "$2a$10$qjdt5q5JBwoBpUni7brZKOmFQpDXFCdjlGy09sD1vN6lt1c3n.U6u",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-21T04:53:40.483Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-21T04:53:40.483Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694973b36e9787d80bb1e112"
+  },
+  "name": "Rukaiya Akter",
+  "email": "akterrukaiya73@gmail.com",
+  "phone": "01816072065",
+  "password": "$2a$10$GCQfCV0D2MGr6ttB06ZfmuRTwyke6Jy6NyzIdYkGhLREUjPhL8Nl.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-22T16:37:07.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-22T16:37:07.638Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694f850a6e9787d80bb27e69"
+  },
+  "name": "sam",
+  "email": "arckivee@gmail.com",
+  "phone": "01881400777",
+  "password": "$2a$10$agFJb/r7gEqfRBMKdjo.Ze9JVNpOS.4TAqxTN8xVBfDju8MKQHHU.",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-27T07:04:42.536Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-27T07:04:42.536Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6952d17f6e9787d80bb3771c"
+  },
+  "name": "Jeba Farbin",
+  "email": "jebafarbin437@gmail.com",
+  "phone": "01756065778",
+  "password": "$2a$10$CftIzf0wnYlFpTNkFOAsCO.oGEow3KPLrNIMWLFsoFGm24m1ToeLO",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-29T19:07:43.768Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-29T19:07:43.768Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "695379f66e9787d80bb3892c"
+  },
+  "name": "test",
+  "email": "test@gmail.com",
+  "phone": "0172334343454",
+  "password": "$2a$10$SQEeJrarQI.1cQUdqP14X.5AQUdnPAV/zZtinuRaF/cShr9V8AoA6",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-30T07:06:30.550Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-30T07:06:30.550Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "695412096e9787d80bb39a8f"
+  },
+  "name": "Anisa Tabassum",
+  "email": "anisatabassumprogga@gmail.com",
+  "phone": "01736771609",
+  "password": "$2a$10$yX5WnInROuy7KiGgnztvXuNB3eanfHCCX63wnajADR8nc44OwtiwW",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-30T17:55:21.752Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-30T17:55:21.752Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "695b67f070cc0871a816beea"
+  },
+  "name": "Kristen Jones",
+  "email": "lysomedob@mailinator.com",
+  "phone": "+1 (213) 703-7075",
+  "password": "$2a$10$y.58rIOr/2CcSVMBQrMoAOIxEn//ZM7/ifOGngnpW3rAj3/Y5C5Yy",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-01-05T07:27:44.492Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-05T07:27:44.492Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "695e389770cc0871a8174d8c"
+  },
+  "name": "Sneha",
+  "email": "ifsneha@gmail.com",
+  "phone": "017660113374",
+  "password": "$2a$10$I21WyyHH6RpSq0Uxgjwsxu6okqj32pLypBhGWvkrbYeMeh8QHU/Yq",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-01-07T10:42:31.143Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-07T10:42:31.143Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6965149c70cc0871a818b955"
+  },
+  "name": "Fatema",
+  "email": "fatematuz434@gmail.com",
+  "phone": "01318900899",
+  "password": "$2a$10$xkEBWg3amG0S8MrWxbM5LelRLphrV349q2aTzaWrl.psDjubqXa3W",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-01-12T15:34:52.964Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-12T15:34:52.964Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6968ba6770cc0871a81917b3"
+  },
+  "name": "Jannat Meem",
+  "email": "jannatul0ferdous@gmail.com",
+  "phone": "01886888459",
+  "password": "$2a$10$QDtZgALhrh3wAb76DN9hL.05IBS.K3DNs.OftEGAcq..eJOz0xB6C",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-01-15T09:59:03.116Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-15T09:59:03.116Z"
+  },
+  "__v": 0
+}]

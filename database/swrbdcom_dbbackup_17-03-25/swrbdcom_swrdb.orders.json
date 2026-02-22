@@ -1,0 +1,96 @@
+[{
+  "_id": {
+    "$oid": "67c6abd5df471f5f58b1581d"
+  },
+  "invoice": "INV-O2503040001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "67c6ab8adf471f5f58b1580e"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67adce17f94e0ba3f83d9232"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 1400,
+      "_id": {
+        "$oid": "67c6abd5df471f5f58b1581e"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a38c5225f20cf018a7bc3f"
+      },
+      "size": "38",
+      "color": "",
+      "quantity": 1,
+      "price": 2900,
+      "_id": {
+        "$oid": "67c6abd5df471f5f58b1581f"
+      }
+    }
+  ],
+  "totalAmount": 4420,
+  "shippingCost": 120,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Address: Road-1, lane-3 (Razbari) Bashundhara Halishahar Chittagong",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T07:29:25.961Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-05T17:49:12.606Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d49202db81f09dc42e5f19"
+  },
+  "invoice": "INV-O2503150001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "67d3f11b489d05b08f62a01f"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5ebced0222889a038a4c5"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 1500,
+      "_id": {
+        "$oid": "67d49202db81f09dc42e5f1a"
+      }
+    }
+  ],
+  "totalAmount": 1570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "30 BK ganguli lane kayettuli,heritage apartment",
+  "notes": "Size 37/38 ",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T20:30:58.461Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-15T10:48:46.445Z"
+  },
+  "__v": 0
+}]

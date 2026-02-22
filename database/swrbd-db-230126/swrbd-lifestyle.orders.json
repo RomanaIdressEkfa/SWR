@@ -1,0 +1,5543 @@
+[{
+  "_id": {
+    "$oid": "685ef57cee4e7d0b128c0873"
+  },
+  "invoice": "INV-O2506280001",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "685ef471ee4e7d0b128c084f"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68303863d1f6ef6c75270e0e"
+      },
+      "size": "",
+      "color": "Chocolate",
+      "quantity": 1,
+      "price": 380,
+      "_id": {
+        "$oid": "685ef57cee4e7d0b128c0874"
+      }
+    },
+    {
+      "product": {
+        "$oid": "6851b2f5ee4e7d0b128a244d"
+      },
+      "size": "",
+      "color": "Nude",
+      "quantity": 1,
+      "price": 400,
+      "_id": {
+        "$oid": "685ef57cee4e7d0b128c0875"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67de5b39db81f09dc42fe4a5"
+      },
+      "size": "37",
+      "color": "Black",
+      "quantity": 1,
+      "price": 1400,
+      "_id": {
+        "$oid": "685ef57cee4e7d0b128c0876"
+      }
+    }
+  ],
+  "totalAmount": 2250,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Ta 99, Homestead Gulshan Link Tower,  Gulshan Badda Link Road,  Dhaka 1212",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-06-27T19:48:12.053Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-29T06:06:37.601Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6873b92ff4d3f8f7e5efbea1"
+  },
+  "invoice": "INV-O2507130001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6870af85f4d3f8f7e5ef7d06"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67fcbdb38c95e388986b901e"
+      },
+      "size": "S",
+      "color": "Nude",
+      "quantity": 1,
+      "price": 1720,
+      "_id": {
+        "$oid": "6873b92ff4d3f8f7e5efbea2"
+      }
+    }
+  ],
+  "totalAmount": 1790,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Shariatpur, naria ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-07-13T13:48:31.034Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T11:59:27.958Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c45011e5894a0ad5a1731e"
+  },
+  "invoice": "INV-O2509120006",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68c44f23e5894a0ad5a172c0"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6896365de5894a0ad59ce691"
+      },
+      "size": "M",
+      "color": "",
+      "quantity": 2,
+      "price": 1600,
+      "_id": {
+        "$oid": "68c45011e5894a0ad5a1731f"
+      }
+    }
+  ],
+  "totalAmount": 3270,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "dd",
+  "notes": "fdfd",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-12T16:53:37.204Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-14T11:40:35.427Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67fd87908c95e388986b99e3"
+  },
+  "invoice": "INV-O2504150001",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "67fd87238c95e388986b99dc"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67b1f795df471f5f58b0b101"
+      },
+      "size": "30",
+      "color": "",
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "67fd87908c95e388986b99e4"
+      }
+    }
+  ],
+  "totalAmount": 2620,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Manju dewan, idris road, zirabo, ashulia, Dhaka ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-14T22:09:20.528Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-02T08:37:00.481Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680d0c0a8c95e388986cedc0"
+  },
+  "invoice": "INV-O2504260002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "680d0b8f8c95e388986ceda6"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67f8b7138c95e388986b2b92"
+      },
+      "size": "32",
+      "color": "",
+      "quantity": 1,
+      "price": 2200,
+      "_id": {
+        "$oid": "680d0c0a8c95e388986cedc1"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Shantibag,Housing 1no gate,HouseNo4,AyeshaMonjil,Agrabad",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-26T16:38:34.154Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-28T10:36:59.620Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c02d8ee4e7d0b1287f421"
+  },
+  "invoice": "INV-O2506010001",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "683c0261ee4e7d0b1287f3ff"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "683c02d8ee4e7d0b1287f422"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "28/29,ware street, Wari , Dhaka ( Shapla Homes)",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-06-01T07:35:52.080Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-02T12:00:51.709Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "685ef8d9ee4e7d0b128c094a"
+  },
+  "invoice": "INV-O2506280002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "685ef85bee4e7d0b128c0913"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3c2d8d0222889a03899b9"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "685ef8d9ee4e7d0b128c094b"
+      }
+    }
+  ],
+  "totalAmount": 2050,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Sylhet",
+  "address": "29 moushumi mirabazar agpara sylhet ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-06-27T20:02:33.289Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-24T09:46:21.529Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6871f793f4d3f8f7e5ef9821"
+  },
+  "invoice": "INV-O2507120001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6871f745f4d3f8f7e5ef981a"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4e039d0222889a0389e6d"
+      },
+      "size": "38",
+      "color": "",
+      "quantity": 1,
+      "price": 3050,
+      "_id": {
+        "$oid": "6871f793f4d3f8f7e5ef9822"
+      }
+    }
+  ],
+  "totalAmount": 3120,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Flat 2/B, house 2/16, block B, lalmatia ",
+  "notes": "Please inform delivery man to call before the delivery. ",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-07-12T05:50:11.033Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-13T14:02:36.031Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b1b93be5894a0ad59fbb5a"
+  },
+  "invoice": "INV-O2508290002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68b19eeee5894a0ad59fa425"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5eae3d0222889a038a4b2"
+      },
+      "size": "36",
+      "color": "",
+      "quantity": 1,
+      "price": 2150,
+      "_id": {
+        "$oid": "68b1b93be5894a0ad59fbb5b"
+      }
+    }
+  ],
+  "totalAmount": 2220,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Mirpur 12 block d road 5 house 31",
+  "notes": "Pls give a good quality one",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-08-29T14:29:15.823Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-30T11:48:48.958Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b6ac03e5894a0ad5a02aea"
+  },
+  "invoice": "INV-O2509020001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68b6abcfe5894a0ad5a02ae3"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6862a310f4d3f8f7e5ee6c35"
+      },
+      "size": "",
+      "color": "White",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "68b6ac03e5894a0ad5a02aeb"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68142f3b8c95e388986d9c12"
+      },
+      "size": "40",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "68b6ac03e5894a0ad5a02aec"
+      }
+    }
+  ],
+  "totalAmount": 2870,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "57 manda khalpar  beside sukhnagar bridge  area-basabo ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-02T08:34:11.060Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T10:39:13.616Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c99ee1e5894a0ad5a1e4a1"
+  },
+  "invoice": "INV-O2509160001",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "68c99ea0e5894a0ad5a1e49a"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a25e4a25f20cf018a7b9d7"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 1350,
+      "_id": {
+        "$oid": "68c99ee1e5894a0ad5a1e4a2"
+      }
+    }
+  ],
+  "totalAmount": 1420,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Jatrabari to ranimohol to lalshahmajar",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-16T17:31:13.283Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-19T05:29:50.362Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f09ff1e5894a0ad5a5a771"
+  },
+  "invoice": "INV-O2510160002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68f09d18e5894a0ad5a5a664"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3c2d8d0222889a03899b9"
+      },
+      "size": "36",
+      "color": "",
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "68f09ff1e5894a0ad5a5a772"
+      }
+    }
+  ],
+  "totalAmount": 2050,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Khulna",
+  "address": "Meherpur sador\nMeherpur ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-10-16T07:34:09.689Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-16T11:13:18.893Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6912c040e5894a0ad5a903f5"
+  },
+  "invoice": "INV-O2511110003",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6895d49fe5894a0ad59cd786"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68ff1455e5894a0ad5a6f9db"
+      },
+      "size": "XL",
+      "color": "Brown",
+      "quantity": 1,
+      "price": 1580,
+      "_id": {
+        "$oid": "6912c040e5894a0ad5a903f6"
+      }
+    }
+  ],
+  "totalAmount": 1650,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Bushundhara r/a rd 8 block h house 438",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-11T04:49:04.927Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-12T10:29:37.732Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692782dee5894a0ad5ab49ed"
+  },
+  "invoice": "INV-O2511270001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "692782a1e5894a0ad5ab49e6"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a268a325f20cf018a7bb17"
+      },
+      "size": "36",
+      "color": "",
+      "quantity": 1,
+      "price": 3150,
+      "_id": {
+        "$oid": "692782dee5894a0ad5ab49ee"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a25e4a25f20cf018a7b9d7"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 1350,
+      "_id": {
+        "$oid": "692782dee5894a0ad5ab49ef"
+      }
+    }
+  ],
+  "totalAmount": 4570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "House 461 road 7 block H basundhora R/A ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-26T22:44:46.695Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-28T05:33:43.117Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68297990ca1dfe41ce0bb26a"
+  },
+  "invoice": "INV-O2505180001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6829793bca1dfe41ce0bb263"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67b1f795df471f5f58b0b101"
+      },
+      "size": "36",
+      "color": "",
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "68297990ca1dfe41ce0bb26b"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67f6194f8c95e388986af13c"
+      },
+      "size": "38",
+      "color": "",
+      "quantity": 1,
+      "price": 2800,
+      "_id": {
+        "$oid": "68297990ca1dfe41ce0bb26c"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67ff39fb8c95e388986ba512"
+      },
+      "size": "",
+      "color": "Black",
+      "quantity": 1,
+      "price": 350,
+      "_id": {
+        "$oid": "68297990ca1dfe41ce0bb26d"
+      }
+    }
+  ],
+  "totalAmount": 5850,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Sylhet",
+  "address": "\nAddress: Sylhet, Jalalabad Cantonment , Boteshar , Ronokoli housing , Sharif tower(3rd floor)\n",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-18T06:09:20.601Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-25T05:08:30.446Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683f7934ee4e7d0b12888ae4"
+  },
+  "invoice": "INV-O2506040001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "683f788dee4e7d0b12888ac4"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "681f2b9fca1dfe41ce0ac97c"
+      },
+      "size": "40",
+      "color": "Mauve",
+      "quantity": 1,
+      "price": 1750,
+      "_id": {
+        "$oid": "683f7934ee4e7d0b12888ae5"
+      }
+    }
+  ],
+  "totalAmount": 1820,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "463/4 Noyatola Greenway, Moghbazar, Dhaka-1217",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-06-03T22:37:40.914Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-09T05:51:10.552Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c45017e5894a0ad5a1732e"
+  },
+  "invoice": "INV-O2509120007",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68c44f23e5894a0ad5a172c7"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6896365de5894a0ad59ce691"
+      },
+      "size": "M",
+      "color": "",
+      "quantity": 2,
+      "price": 1600,
+      "_id": {
+        "$oid": "68c45017e5894a0ad5a1732f"
+      }
+    }
+  ],
+  "totalAmount": 3270,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "dd",
+  "notes": "fdfd",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-12T16:53:43.523Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-14T11:40:37.025Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6922c049e5894a0ad5aaa031"
+  },
+  "invoice": "INV-O2511230001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6922bf74e5894a0ad5aaa02a"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "680347cb8c95e388986c076d"
+      },
+      "size": "",
+      "color": "Pink",
+      "quantity": 1,
+      "price": 2100,
+      "_id": {
+        "$oid": "6922c049e5894a0ad5aaa032"
+      }
+    },
+    {
+      "product": {
+        "$oid": "681430998c95e388986d9c1f"
+      },
+      "size": "",
+      "color": "Black",
+      "quantity": 1,
+      "price": 2080,
+      "_id": {
+        "$oid": "6922c049e5894a0ad5aaa033"
+      }
+    },
+    {
+      "product": {
+        "$oid": "684af8c7ee4e7d0b12898ce5"
+      },
+      "size": "",
+      "color": "Brown",
+      "quantity": 1,
+      "price": 1850,
+      "_id": {
+        "$oid": "6922c049e5894a0ad5aaa034"
+      }
+    }
+  ],
+  "totalAmount": 6180,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "\"Society Apartment\", Nasirabad Housing Society, Road no 1, House no 15, Flat 502, beside Carefour Departmental Store, Chittagong ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-23T08:05:29.647Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-23T10:23:31.418Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680a5a038c95e388986cb0fa"
+  },
+  "invoice": "INV-O2504240002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "680a59188c95e388986cb0d6"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a26f8225f20cf018a7bb3f"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2050,
+      "_id": {
+        "$oid": "680a5a038c95e388986cb0fb"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a9aa6bf94e0ba3f83d8af3"
+      },
+      "size": "34",
+      "color": "",
+      "quantity": 1,
+      "price": 2150,
+      "_id": {
+        "$oid": "680a5a038c95e388986cb0fc"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a662c8d0222889a038a77b"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 2,
+      "price": 150,
+      "_id": {
+        "$oid": "680a5a038c95e388986cb0fd"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67dc7fc5db81f09dc42fae1e"
+      },
+      "size": "",
+      "color": "Silver",
+      "quantity": 1,
+      "price": 150,
+      "_id": {
+        "$oid": "680a5a038c95e388986cb0fe"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67e120cadb81f09dc430c341"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "680a5a038c95e388986cb0ff"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6a0dff94e0ba3f83d86a4"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 210,
+      "_id": {
+        "$oid": "680a5a038c95e388986cb100"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67cdc0fb489d05b08f621c5b"
+      },
+      "size": "M",
+      "color": "",
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "680a5a038c95e388986cb101"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67cb359dfe82da60504995e3"
+      },
+      "size": "36",
+      "color": "",
+      "quantity": 1,
+      "price": 2750,
+      "_id": {
+        "$oid": "680a5a038c95e388986cb102"
+      }
+    }
+  ],
+  "totalAmount": 9660,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "9D aerial KR heights, b nag lane , goshaildanga agrabad chattogram ",
+  "notes": "Please send these products asap",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-24T15:34:27.958Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-26T09:41:05.228Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68262293ca1dfe41ce0b577f"
+  },
+  "invoice": "INV-O2505150001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68262217ca1dfe41ce0b5766"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68142f3b8c95e388986d9c12"
+      },
+      "size": "32",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "68262293ca1dfe41ce0b5780"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "pending",
+  "division": "Dhaka",
+  "address": "Bashundhara J block 20 number road 591  house",
+  "notes": "size 38 ",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-15T17:21:23.451Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-15T17:21:23.451Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686906daf4d3f8f7e5eed9e4"
+  },
+  "invoice": "INV-O2507050001",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "68690690f4d3f8f7e5eed9dd"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2861c25f20cf018a7bb93"
+      },
+      "size": "36",
+      "color": "",
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "686906daf4d3f8f7e5eed9e5"
+      }
+    }
+  ],
+  "totalAmount": 2500,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Khulna",
+  "address": "Boro Bazar,Meherpur Sadar,Meherpur",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-07-05T11:04:58.620Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-29T06:06:42.047Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "687763d2f4d3f8f7e5eff19f"
+  },
+  "invoice": "INV-O2507160001",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "687762e8f4d3f8f7e5eff17f"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "687763d2f4d3f8f7e5eff1a0"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "169 green road,Kalabagan,Charmvill apartment, b-1,flat-503",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-07-16T08:33:22.460Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-21T12:53:34.297Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688c84f3e5894a0ad59c10aa"
+  },
+  "invoice": "INV-O2508010001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "688c82e7e5894a0ad59c1077"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6862a310f4d3f8f7e5ee6c35"
+      },
+      "size": "",
+      "color": "White",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "688c84f3e5894a0ad59c10ab"
+      }
+    },
+    {
+      "product": {
+        "$oid": "684ac0c0ee4e7d0b1289898f"
+      },
+      "size": "",
+      "color": "Mauve",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "688c84f3e5894a0ad59c10ac"
+      }
+    }
+  ],
+  "totalAmount": 670,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Mirpur 10, Dhaka 1216,shenpara porbota, Adorsho road, seltech bagan bilash #242\n",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-08-01T09:12:19.029Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-03T05:11:01.404Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68cb12a0e5894a0ad5a20919"
+  },
+  "invoice": "INV-O2509180001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68cb1234e5894a0ad5a20912"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67cd566e489d05b08f620830"
+      },
+      "size": "",
+      "color": "Coffee",
+      "quantity": 1,
+      "price": 550,
+      "_id": {
+        "$oid": "68cb12a0e5894a0ad5a2091a"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a5ecded0222889a038a4d8"
+      },
+      "size": "38",
+      "color": "",
+      "quantity": 1,
+      "price": 1250,
+      "_id": {
+        "$oid": "68cb12a0e5894a0ad5a2091b"
+      }
+    }
+  ],
+  "totalAmount": 1950,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Sadia Tahsin \nHalishahar, b block, 17no lane,14no house, Chittagong.. \n01766471655",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-17T19:57:20.657Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-18T10:31:52.312Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d5bdf1e5894a0ad5a34ed5"
+  },
+  "invoice": "INV-O2509260001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68d5bd53e5894a0ad5a34ebf"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5dff9d0222889a038a41c"
+      },
+      "size": "32",
+      "color": "",
+      "quantity": 1,
+      "price": 2300,
+      "_id": {
+        "$oid": "68d5bdf1e5894a0ad5a34ed6"
+      }
+    }
+  ],
+  "totalAmount": 2370,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "block-B , Road-1, house no-51/53 , Mirpur-11 ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-25T22:10:57.324Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-01T06:11:39.139Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681a463fca1dfe41ce09d5bc"
+  },
+  "invoice": "INV-O2505060001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "681a4486ca1dfe41ce09d559"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "681a463fca1dfe41ce09d5bd"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "popular Hospital unit: 1\n(The building next to the hospital)\nBuilding Name: Rajnigandha Tower\nmirpur : 6 \n",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-06T17:26:23.378Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-07T13:12:17.827Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6856188bee4e7d0b128aa132"
+  },
+  "invoice": "INV-O2506210001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68561825ee4e7d0b128aa12b"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67b1f4dbdf471f5f58b0b0f0"
+      },
+      "size": "38",
+      "color": "",
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "6856188bee4e7d0b128aa133"
+      }
+    }
+  ],
+  "totalAmount": 2700,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Sayad Ahmed Chowdhury Lane(Hotel tower inn er pasher abashik), Tin poler matha, Chittagong",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-06-21T02:27:23.467Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-22T12:01:28.839Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6857f8e0ee4e7d0b128afaae"
+  },
+  "invoice": "INV-O2506220001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6857f893ee4e7d0b128afaa7"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3be6a25f20cf018a7bd79"
+      },
+      "size": "34",
+      "color": "",
+      "quantity": 1,
+      "price": 2100,
+      "_id": {
+        "$oid": "6857f8e0ee4e7d0b128afaaf"
+      }
+    }
+  ],
+  "totalAmount": 2170,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "874, dhupachaya , east kazipara",
+  "notes": "I nedd the parcel by tommorrow anyhow \nIts an urgent",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-06-22T12:36:48.144Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-22T12:46:24.248Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b87169e5894a0ad5a05f7f"
+  },
+  "invoice": "INV-O2509030001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68b840a9e5894a0ad5a043ee"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68b1350be5894a0ad59f98a9"
+      },
+      "size": "",
+      "color": "Skyblue",
+      "quantity": 1,
+      "price": 790,
+      "_id": {
+        "$oid": "68b87169e5894a0ad5a05f80"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68963810e5894a0ad59ce6b6"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "68b87169e5894a0ad5a05f81"
+      }
+    },
+    {
+      "product": {
+        "$oid": "688717caf4d3f8f7e5f16cc9"
+      },
+      "size": "",
+      "color": "Coffee",
+      "quantity": 1,
+      "price": 420,
+      "_id": {
+        "$oid": "68b87169e5894a0ad5a05f82"
+      }
+    },
+    {
+      "product": {
+        "$oid": "6862a310f4d3f8f7e5ee6c35"
+      },
+      "size": "",
+      "color": "Yellow",
+      "quantity": 2,
+      "price": 300,
+      "_id": {
+        "$oid": "68b87169e5894a0ad5a05f83"
+      }
+    }
+  ],
+  "totalAmount": 2180,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Gazipur, Sreepur, Uttar Pelaid, CCDB Climate Centre ",
+  "notes": "Je bandana ta 2 ta order krlm tar moddhey 1ta yellow, arek pink er moddhey magenta strawberry ta diben",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-03T16:48:41.575Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-04T12:54:27.849Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691c0e47e5894a0ad5aa2247"
+  },
+  "invoice": "INV-O2511180001",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "691c0e00e5894a0ad5aa223a"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6878fccff4d3f8f7e5f0291a"
+      },
+      "size": "XL",
+      "color": "Brown",
+      "quantity": 1,
+      "price": 2200,
+      "_id": {
+        "$oid": "691c0e47e5894a0ad5aa2248"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Rajshahi",
+  "address": "Adamdighi,Bogura",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-18T06:12:23.483Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-19T11:35:50.255Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68094c768c95e388986c949a"
+  },
+  "invoice": "INV-O2504240001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68094bd78c95e388986c9493"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "68094c768c95e388986c949b"
+      }
+    }
+  ],
+  "totalAmount": 2650,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Sylhet",
+  "address": "Chhatak 3080\nCourt Road\nChhatak bazar\nSunamganj",
+  "notes": "Direct chhatak bazar diyen ",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-23T20:24:22.194Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-24T07:47:45.360Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681cb5c9ca1dfe41ce0a2a57"
+  },
+  "invoice": "INV-O2505080001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "681cb53fca1dfe41ce0a2a41"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5e86bd0222889a038a491"
+      },
+      "size": "37",
+      "color": "Off white",
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "681cb5c9ca1dfe41ce0a2a58"
+      }
+    }
+  ],
+  "totalAmount": 1670,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Bhagalpur,Bajitpur,Kishoreganj",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-08T13:46:49.881Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-09T10:55:26.304Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6856e72bee4e7d0b128ac940"
+  },
+  "invoice": "INV-O2506210002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6856dc0eee4e7d0b128ac8a9"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68142f3b8c95e388986d9c12"
+      },
+      "size": "32",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "6856e72bee4e7d0b128ac941"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "53/1 runner atlas building tenary morh sher e bangla road jigatola Dhaka",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-06-21T17:08:59.764Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-22T07:49:59.836Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c4500ce5894a0ad5a17310"
+  },
+  "invoice": "INV-O2509120005",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68c44f23e5894a0ad5a172c1"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6896365de5894a0ad59ce691"
+      },
+      "size": "M",
+      "color": "",
+      "quantity": 2,
+      "price": 1600,
+      "_id": {
+        "$oid": "68c4500ce5894a0ad5a17311"
+      }
+    }
+  ],
+  "totalAmount": 3270,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "dd",
+  "notes": "fdfd",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-12T16:53:32.846Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-14T11:40:33.553Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67e2b107db81f09dc431279c"
+  },
+  "invoice": "INV-O2503250001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "67e2b094db81f09dc4312795"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c318fedf471f5f58b13713"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 220,
+      "_id": {
+        "$oid": "67e2b107db81f09dc431279d"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67dc7fc5db81f09dc42fae1e"
+      },
+      "size": "",
+      "color": "Silver",
+      "quantity": 1,
+      "price": 150,
+      "_id": {
+        "$oid": "67e2b107db81f09dc431279e"
+      }
+    }
+  ],
+  "totalAmount": 440,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Matuail majhpara Hasan member bari Jatrabari ",
+  "notes": "Please deliver as soon as possible ☺️",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-25T13:35:03.732Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-26T11:17:56.579Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681221b48c95e388986d8237"
+  },
+  "invoice": "INV-O2504300001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "681220e58c95e388986d822d"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "681221b48c95e388986d8238"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Dutch Bangla bank, uttara branch,  Jasimuddin bus stop, uttara,  dhaka",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-30T13:12:20.809Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-30T14:26:06.582Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6813c1d18c95e388986d9a74"
+  },
+  "invoice": "INV-O2505020001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68135a4d8c95e388986d9184"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2861c25f20cf018a7bb93"
+      },
+      "size": "36",
+      "color": "",
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "6813c1d18c95e388986d9a75"
+      }
+    }
+  ],
+  "totalAmount": 2420,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Azimpur 20 tola colony,building no 10 ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-01T18:47:45.662Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-07T05:18:15.321Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681cfffaca1dfe41ce0a38d1"
+  },
+  "invoice": "INV-O2505090001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "681cff71ca1dfe41ce0a38c7"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68142f3b8c95e388986d9c12"
+      },
+      "size": "34",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "681cfffaca1dfe41ce0a38d2"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "House no: 40, Block: C, Road no: 03, Mirpur: 13",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-08T19:03:22.949Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-09T10:56:01.749Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6894eb5be5894a0ad59ccac0"
+  },
+  "invoice": "INV-O2508080001",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "6894eaa9e5894a0ad59ccab9"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "6894eb5be5894a0ad59ccac1"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Zakir hossain road,h/40,block -e,lalmatia",
+  "notes": "Can you give me the product before september 15? It will be benifit for me .",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-08-07T18:07:23.084Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-10T09:37:24.691Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67f91ffc8c95e388986b4762"
+  },
+  "invoice": "INV-O2504110001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "67f609498c95e388986aee68"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a1ef5b25f20cf018a7b819"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 350,
+      "_id": {
+        "$oid": "67f91ffc8c95e388986b4763"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67bef612df471f5f58b0ea7e"
+      },
+      "size": "",
+      "color": "Black",
+      "quantity": 1,
+      "price": 350,
+      "_id": {
+        "$oid": "67f91ffc8c95e388986b4764"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a5effbd0222889a038a4ff"
+      },
+      "size": "40",
+      "color": "",
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "67f91ffc8c95e388986b4765"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a5dff9d0222889a038a41c"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2300,
+      "_id": {
+        "$oid": "67f91ffc8c95e388986b4766"
+      }
+    }
+  ],
+  "totalAmount": 4750,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "৮নং ইউনিয়ন পরিষদ, ইশান ভট্টের হাট,কদলপুর, রাউজান",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-11T13:58:20.589Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-12T08:12:09.248Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686ce949f4d3f8f7e5ef4b52"
+  },
+  "invoice": "INV-O2507080001",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "686ce76cf4d3f8f7e5ef4b3f"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "686ce949f4d3f8f7e5ef4b53"
+      }
+    }
+  ],
+  "totalAmount": 2650,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "COX'S BAZAR\nCHAKARIA\nISLAM NAGAR",
+  "notes": "extra phone number  : 016018123 , ",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-07-08T09:47:53.832Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-29T06:06:44.709Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c6dc77e5894a0ad5a1a6e8"
+  },
+  "invoice": "INV-O2509140001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68c6dbbce5894a0ad5a1a6bb"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6862a310f4d3f8f7e5ee6c35"
+      },
+      "size": "",
+      "color": "Blue",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "68c6dc77e5894a0ad5a1a6e9"
+      }
+    },
+    {
+      "product": {
+        "$oid": "681af757ca1dfe41ce09d9a5"
+      },
+      "size": "42",
+      "color": "",
+      "quantity": 1,
+      "price": 3000,
+      "_id": {
+        "$oid": "68c6dc77e5894a0ad5a1a6ea"
+      }
+    }
+  ],
+  "totalAmount": 3450,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Barishal",
+  "address": "South Lakurtala, Barguna",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-14T15:17:11.219Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-15T12:29:26.790Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6900d100e5894a0ad5a73d54"
+  },
+  "invoice": "INV-O2510280001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "689c315ee5894a0ad59d5b19"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68fefbfce5894a0ad5a6f396"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "6900d100e5894a0ad5a73d55"
+      }
+    }
+  ],
+  "totalAmount": 2150,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Rangpur",
+  "address": "Madina para, Lalmonirhat sadar, Lalmonirhat ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-10-28T14:19:44.851Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:55:34.864Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f5b00ca1dfe41ce0ad7c6"
+  },
+  "invoice": "INV-O2505100001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "681f5a74ca1dfe41ce0ad7bf"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67b1f795df471f5f58b0b101"
+      },
+      "size": "40",
+      "color": "",
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "681f5b00ca1dfe41ce0ad7c7"
+      }
+    }
+  ],
+  "totalAmount": 2620,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "House #10, Road#32 A, Sector#7, Uttara, Dhaka-1230",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-10T13:56:16.980Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-11T12:52:45.287Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6895d4d3e5894a0ad59cd78f"
+  },
+  "invoice": "INV-O2508080002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6895d49fe5894a0ad59cd786"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6862a310f4d3f8f7e5ee6c35"
+      },
+      "size": "",
+      "color": "Blue",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "6895d4d3e5894a0ad59cd790"
+      }
+    }
+  ],
+  "totalAmount": 370,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Bushundhara r/a rd 8 block h house 438",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-08-08T10:43:31.161Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-08T12:27:24.011Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68af3cd4e5894a0ad59f81e7"
+  },
+  "invoice": "INV-O2508270001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68af3c59e5894a0ad59f81d4"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6862a310f4d3f8f7e5ee6c35"
+      },
+      "size": "",
+      "color": "Multi colour",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "68af3cd4e5894a0ad59f81e8"
+      }
+    }
+  ],
+  "totalAmount": 370,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "12 no building,Azimpur Government staff Quarter,Azimpur bus stand",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-08-27T17:13:56.265Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-28T11:08:41.805Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d28471e5894a0ad5a2df68"
+  },
+  "invoice": "INV-O2509230001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68d283dee5894a0ad5a2df60"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67b1f4dbdf471f5f58b0b0f0"
+      },
+      "size": "38",
+      "color": "",
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "68d28471e5894a0ad5a2df69"
+      }
+    }
+  ],
+  "totalAmount": 2620,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Name: Fahmida Islam\n\nContact number: 01325887178\n\nAddress:Shahjadpur confidence tower er pichone house no. Kha-38/4,kha-38/5 Ali Imaam cottage",
+  "notes": "Please delivery this tomorrow because I have to send this to someone who will leave they country the day after tomorrow ",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-23T11:28:49.300Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-24T05:40:24.727Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ee357ae5894a0ad5a52839"
+  },
+  "invoice": "INV-O2510140001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68ee3505e5894a0ad5a52832"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6862a310f4d3f8f7e5ee6c35"
+      },
+      "size": "",
+      "color": "White",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "68ee357ae5894a0ad5a5283a"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68a6b99ee5894a0ad59e6a8a"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 30,
+      "_id": {
+        "$oid": "68ee357ae5894a0ad5a5283b"
+      }
+    },
+    {
+      "product": {
+        "$oid": "6895c865e5894a0ad59cd5e8"
+      },
+      "size": "",
+      "color": "Silver",
+      "quantity": 1,
+      "price": 150,
+      "_id": {
+        "$oid": "68ee357ae5894a0ad5a5283c"
+      }
+    }
+  ],
+  "totalAmount": 550,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "H.I. Banu Tower, House: 391,391/1, Free School Street, Hatirpool, Dhaka, 1205. Flat :A7 (7th floor)",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-10-14T11:35:22.796Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-15T12:27:18.814Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69173894e5894a0ad5a9afdf"
+  },
+  "invoice": "INV-O2511140001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "691737e4e5894a0ad5a9afd5"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68dbf678e5894a0ad5a3c678"
+      },
+      "size": "Free size",
+      "color": "Baby pink",
+      "quantity": 1,
+      "price": 1350,
+      "_id": {
+        "$oid": "69173894e5894a0ad5a9afe0"
+      }
+    }
+  ],
+  "totalAmount": 1420,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "House no-15, road-29/a,Nova strawberry, flat-9A, pallabi, MIRPUR-12",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-14T14:11:32.061Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-15T12:36:52.295Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6808fd9e8c95e388986c8ffe"
+  },
+  "invoice": "INV-O2504230001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6808fd3c8c95e388986c8fef"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "6808fd9e8c95e388986c8fff"
+      }
+    }
+  ],
+  "totalAmount": 2650,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Rangpur",
+  "address": "66,1/1,Kalibaripara, Gaibandha Sadar, Gaibandha ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-23T14:47:58.086Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-25T09:51:14.404Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68184744ca1dfe41ce098c46"
+  },
+  "invoice": "INV-O2505050001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "681846c4ca1dfe41ce098c3f"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a662c8d0222889a038a77b"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 150,
+      "_id": {
+        "$oid": "68184744ca1dfe41ce098c47"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "68184744ca1dfe41ce098c48"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a4e7ead0222889a0389ebe"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 220,
+      "_id": {
+        "$oid": "68184744ca1dfe41ce098c49"
+      }
+    }
+  ],
+  "totalAmount": 3020,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Digamboritola, Nadipa Housing Society, Cumilla sadar Cumilla.",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-05T05:06:12.543Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-05T12:18:17.155Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681cb71cca1dfe41ce0a2a9c"
+  },
+  "invoice": "INV-O2505080002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "681cb53fca1dfe41ce0a2a41"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5e86bd0222889a038a491"
+      },
+      "size": "37",
+      "color": "Off white",
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "681cb71cca1dfe41ce0a2a9d"
+      }
+    }
+  ],
+  "totalAmount": 1670,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "pending",
+  "division": "Dhaka",
+  "address": "Bhagalpur,bajitpur,kishoreganj",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-08T13:52:28.249Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-08T13:52:28.249Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6860223df4d3f8f7e5ede102"
+  },
+  "invoice": "INV-O2506280004",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "68602206f4d3f8f7e5ede0ed"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "684afa87ee4e7d0b12898d0a"
+      },
+      "size": "S",
+      "color": "",
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "6860223df4d3f8f7e5ede103"
+      }
+    }
+  ],
+  "totalAmount": 1720,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Middle badda near Canadian university, Kha 200/H",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-06-28T17:11:25.439Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-29T06:06:39.519Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688a41e6f4d3f8f7e5f1a81d"
+  },
+  "invoice": "INV-O2507300001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68882681f4d3f8f7e5f18491"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3c2d8d0222889a03899b9"
+      },
+      "size": "38",
+      "color": "",
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "688a41e6f4d3f8f7e5f1a81e"
+      }
+    }
+  ],
+  "totalAmount": 1970,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "103/1 paradise tahmina garden, meradia hindupara panir pump, meradia main road,banasree, rampura, dhaka-1219",
+  "notes": "please make sure to deliver it within saturday afternoon. ",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-07-30T16:01:42.215Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-01T06:35:26.435Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c44f94e5894a0ad5a172df"
+  },
+  "invoice": "INV-O2509120001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68c44f23e5894a0ad5a172c2"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6896365de5894a0ad59ce691"
+      },
+      "size": "M",
+      "color": "",
+      "quantity": 2,
+      "price": 1600,
+      "_id": {
+        "$oid": "68c44f94e5894a0ad5a172e0"
+      }
+    }
+  ],
+  "totalAmount": 3270,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "dd",
+  "notes": "fdfd",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-12T16:51:32.971Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-14T11:40:25.323Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692dcf53e5894a0ad5abf965"
+  },
+  "invoice": "INV-O2512010001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "692db5dce5894a0ad5abf70b"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a25e4a25f20cf018a7b9d7"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 1350,
+      "_id": {
+        "$oid": "692dcf53e5894a0ad5abf966"
+      }
+    }
+  ],
+  "totalAmount": 1420,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Shahid Smrity High School, Joydebpur Bus-stand, Joydebpur, Gazipur ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-12-01T17:24:35.748Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-03T11:49:02.556Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69300a3fe5894a0ad5ac13ee"
+  },
+  "invoice": "INV-O2512030001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "693006dae5894a0ad5ac13cf"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "692fc931e5894a0ad5ac08ba"
+      },
+      "size": "",
+      "color": "Golden",
+      "quantity": 1,
+      "price": 200,
+      "_id": {
+        "$oid": "69300a3fe5894a0ad5ac13ef"
+      }
+    },
+    {
+      "product": {
+        "$oid": "69295eabe5894a0ad5ab7cd6"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 100,
+      "_id": {
+        "$oid": "69300a3fe5894a0ad5ac13f0"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68b87f77e5894a0ad5a06129"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 220,
+      "_id": {
+        "$oid": "69300a3fe5894a0ad5ac13f1"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68a6b99ee5894a0ad59e6a8a"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 30,
+      "_id": {
+        "$oid": "69300a3fe5894a0ad5ac13f2"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68775310f4d3f8f7e5eff06c"
+      },
+      "size": "",
+      "color": "Brown",
+      "quantity": 1,
+      "price": 380,
+      "_id": {
+        "$oid": "69300a3fe5894a0ad5ac13f3"
+      }
+    },
+    {
+      "product": {
+        "$oid": "6862a310f4d3f8f7e5ee6c35"
+      },
+      "size": "",
+      "color": "Yellow",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "69300a3fe5894a0ad5ac13f4"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6c220f94e0ba3f83d8796"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 130,
+      "_id": {
+        "$oid": "69300a3fe5894a0ad5ac13f5"
+      }
+    }
+  ],
+  "totalAmount": 1430,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "House-26, Road-5, Dhanmondi, Dhaka\nNadim Ahmed \n01939764111\n",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-12-03T10:00:31.370Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-04T05:53:47.108Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680f67af8c95e388986d36c9"
+  },
+  "invoice": "INV-O2504280001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "680f67698c95e388986d36c2"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "680f67af8c95e388986d36ca"
+      }
+    }
+  ],
+  "totalAmount": 2650,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Primrose park,house-04,road-01,or nizam residential area, Chattogram ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-28T11:34:07.735Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-30T14:24:12.507Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "682301a1ca1dfe41ce0b22d5"
+  },
+  "invoice": "INV-O2505130001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "682300bdca1dfe41ce0b22ce"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a26bd425f20cf018a7bb2a"
+      },
+      "size": "30",
+      "color": "",
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "682301a1ca1dfe41ce0b22d6"
+      }
+    }
+  ],
+  "totalAmount": 1970,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "pending",
+  "division": "Dhaka",
+  "address": "Ho-36,Ro-8,Bl-L,South Banasree,Dhaka",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-13T08:24:01.015Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-13T08:24:01.015Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68593a5aee4e7d0b128b3960"
+  },
+  "invoice": "INV-O2506230001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68593a04ee4e7d0b128b3959"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a9aa6bf94e0ba3f83d8af3"
+      },
+      "size": "36",
+      "color": "",
+      "quantity": 1,
+      "price": 2150,
+      "_id": {
+        "$oid": "68593a5aee4e7d0b128b3961"
+      }
+    }
+  ],
+  "totalAmount": 2300,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Khulna",
+  "address": "green hospital,kotchandpur,Jhenaidah",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-06-23T11:28:26.494Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-25T12:19:59.473Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68640a8ff4d3f8f7e5ee7c34"
+  },
+  "invoice": "INV-O2507010001",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "686408d4f4d3f8f7e5ee7c1c"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "68640a8ff4d3f8f7e5ee7c35"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "international medical College ,gazipura",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-07-01T16:19:27.911Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-19T14:18:25.084Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "687f9c6cf4d3f8f7e5f0a7df"
+  },
+  "invoice": "INV-O2507220001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "687f9b63f4d3f8f7e5f0a7c0"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67dc6532db81f09dc42fac41"
+      },
+      "size": "36",
+      "color": "",
+      "quantity": 1,
+      "price": 1750,
+      "_id": {
+        "$oid": "687f9c6cf4d3f8f7e5f0a7e0"
+      }
+    }
+  ],
+  "totalAmount": 1820,
+  "shippingCost": 70,
+  "paymentStatus": "paid",
+  "paymentMethod": "bkash",
+  "transactionId": "CGM0ULUZ22",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "172/B, FlatA1, a Chowdhurypara \nKhilgaon",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-07-22T14:13:00.884Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-25T06:23:34.082Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690ddddbe5894a0ad5a8923f"
+  },
+  "invoice": "INV-O2511070001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "690cf8fce5894a0ad5a87c84"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "684afa87ee4e7d0b12898d0a"
+      },
+      "size": "XL",
+      "color": "",
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "690ddddbe5894a0ad5a89240"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68d43fcae5894a0ad5a3229b"
+      },
+      "size": "XL",
+      "color": "",
+      "quantity": 1,
+      "price": 2650,
+      "_id": {
+        "$oid": "690ddddbe5894a0ad5a89241"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68b13eeae5894a0ad59f9acb"
+      },
+      "size": "S",
+      "color": "Black",
+      "quantity": 1,
+      "price": 1250,
+      "_id": {
+        "$oid": "690ddddbe5894a0ad5a89242"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68775310f4d3f8f7e5eff06c"
+      },
+      "size": "",
+      "color": "Black",
+      "quantity": 1,
+      "price": 380,
+      "_id": {
+        "$oid": "690ddddbe5894a0ad5a89243"
+      }
+    }
+  ],
+  "totalAmount": 6080,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Name: Nowshin Tabassum \n\nThikana:আলহাজ মোহাম্মদ ইলিয়াস ম্যানসন মোহাম্মদ খোরশেদ আলম আবাসিক এলাকা এম কে আলম সড়ক (১)\n১৭ নং ওয়ার্ড পশ্চিম বাকলিয়া ( চান্দা পুকুড় পাড়) চট্টগ্রাম \nহোল্ডিং নং- ৩১৬১ / জি\nথানা- বাকলিয়া\n\n",
+  "notes": "Vlo quality r kapor diyen.. quality jno vlo hoiiiii....",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-07T11:54:03.647Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-08T11:45:21.158Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67c6abd5df471f5f58b1581d"
+  },
+  "invoice": "INV-O2503040001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "67c6ab8adf471f5f58b1580e"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67adce17f94e0ba3f83d9232"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 1400,
+      "_id": {
+        "$oid": "67c6abd5df471f5f58b1581e"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a38c5225f20cf018a7bc3f"
+      },
+      "size": "38",
+      "color": "",
+      "quantity": 1,
+      "price": 2900,
+      "_id": {
+        "$oid": "67c6abd5df471f5f58b1581f"
+      }
+    }
+  ],
+  "totalAmount": 4420,
+  "shippingCost": 120,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Address: Road-1, lane-3 (Razbari) Bashundhara Halishahar Chittagong",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-04T07:29:25.961Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-05T17:49:12.606Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6800cd418c95e388986bbcac"
+  },
+  "invoice": "INV-O2504170001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "67fe939c8c95e388986ba17f"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a233b825f20cf018a7b8f2"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 1200,
+      "_id": {
+        "$oid": "6800cd418c95e388986bbcad"
+      }
+    }
+  ],
+  "totalAmount": 1270,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Shondhay block C flat 303 Building 04, RUAP, Dhaka 1230, Bangladesh",
+  "notes": "Size 38 ",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-17T09:43:29.011Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-17T10:15:11.168Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683f2df3ee4e7d0b128888ab"
+  },
+  "invoice": "INV-O2506030001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "683f2d7eee4e7d0b1288889b"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67cdc0fb489d05b08f621c5b"
+      },
+      "size": "S",
+      "color": "",
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "683f2df3ee4e7d0b128888ac"
+      }
+    }
+  ],
+  "totalAmount": 1670,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Dr Mahmuda hussain priyanka\nABPL.mangroove 2nd colony\nMirpur 1 Mazar road\nOpp of lalkuthi masjid\nNear ific bank\n",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-06-03T17:16:35.708Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-09T05:51:12.260Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "685ef969ee4e7d0b128c0958"
+  },
+  "invoice": "INV-O2506280003",
+  "orderType": "order",
+  "customer": {
+    "$oid": "685ef85bee4e7d0b128c0913"
+  },
+  "products": [],
+  "totalAmount": 150,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Sylhet",
+  "address": "29 moushumi mirabazar agpara sylhet ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-06-27T20:04:57.942Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-24T09:46:23.706Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68066c778c95e388986c5a3c"
+  },
+  "invoice": "INV-O2504210001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "680666008c95e388986c5989"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a25e4a25f20cf018a7b9d7"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 1350,
+      "_id": {
+        "$oid": "68066c778c95e388986c5a3d"
+      }
+    }
+  ],
+  "totalAmount": 1500,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Gouripur bazar,daudkandi,cumilla ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-21T16:04:07.344Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-24T05:40:40.189Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6807bd268c95e388986c7193"
+  },
+  "invoice": "INV-O2504220001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6807bce08c95e388986c7184"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "6807bd268c95e388986c7194"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "246/middle bashabo sobujbag dhaka ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-22T16:00:38.618Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-23T06:23:45.963Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68305970d1f6ef6c75271a98"
+  },
+  "invoice": "INV-O2505230001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6830588cd1f6ef6c75271a8d"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "68305970d1f6ef6c75271a99"
+      }
+    }
+  ],
+  "totalAmount": 2650,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "pending",
+  "division": "Chattogram",
+  "address": "Rajkonna Nibash Kajir Goli ,Epz Ctg ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-23T11:18:08.716Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-23T11:18:08.716Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68828ef0f4d3f8f7e5f0f035"
+  },
+  "invoice": "INV-O2507250001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68828e60f4d3f8f7e5f0f02e"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67d094a0489d05b08f625f5d"
+      },
+      "size": "",
+      "color": "Golden",
+      "quantity": 1,
+      "price": 220,
+      "_id": {
+        "$oid": "68828ef0f4d3f8f7e5f0f036"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a6c220f94e0ba3f83d8796"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 130,
+      "_id": {
+        "$oid": "68828ef0f4d3f8f7e5f0f037"
+      }
+    }
+  ],
+  "totalAmount": 500,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "30,Jamalkhan,Chittagong ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-07-24T19:52:16.892Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-27T10:06:33.442Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c44fe7e5894a0ad5a172e9"
+  },
+  "invoice": "INV-O2509120002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68c44f23e5894a0ad5a172c2"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6896365de5894a0ad59ce691"
+      },
+      "size": "M",
+      "color": "",
+      "quantity": 2,
+      "price": 1600,
+      "_id": {
+        "$oid": "68c44fe7e5894a0ad5a172ea"
+      }
+    }
+  ],
+  "totalAmount": 3270,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "dd",
+  "notes": "fdfd",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-12T16:52:55.736Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-14T11:40:27.198Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c45008e5894a0ad5a17304"
+  },
+  "invoice": "INV-O2509120004",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68c44f23e5894a0ad5a172c2"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6896365de5894a0ad59ce691"
+      },
+      "size": "M",
+      "color": "",
+      "quantity": 2,
+      "price": 1600,
+      "_id": {
+        "$oid": "68c45008e5894a0ad5a17305"
+      }
+    }
+  ],
+  "totalAmount": 3270,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "dd",
+  "notes": "fdfd",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-12T16:53:28.789Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-14T11:40:32.106Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c4502be5894a0ad5a17340"
+  },
+  "invoice": "INV-O2509120008",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68c44f23e5894a0ad5a172c2"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6896365de5894a0ad59ce691"
+      },
+      "size": "M",
+      "color": "",
+      "quantity": 2,
+      "price": 1600,
+      "_id": {
+        "$oid": "68c4502be5894a0ad5a17341"
+      }
+    }
+  ],
+  "totalAmount": 3270,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "dd",
+  "notes": "fdfd",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-12T16:54:03.316Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-14T11:40:39.032Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6915c5f8e5894a0ad5a98485"
+  },
+  "invoice": "INV-O2511130001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6915c5a4e5894a0ad5a9847e"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a50774d0222889a038a00b"
+      },
+      "size": "Free size",
+      "color": "",
+      "quantity": 1,
+      "price": 2230,
+      "_id": {
+        "$oid": "6915c5f8e5894a0ad5a98486"
+      }
+    }
+  ],
+  "totalAmount": 2300,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Block-B,road no.1,house no.22, Aftabnagar,Dhaka",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-13T11:50:16.370Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-13T13:08:23.995Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67fae07b8c95e388986b6d81"
+  },
+  "invoice": "INV-O2504130001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "67fad8728c95e388986b6ceb"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a39a1b25f20cf018a7bc8b"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 230,
+      "_id": {
+        "$oid": "67fae07b8c95e388986b6d82"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a1bc3b25f20cf018a7b7db"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "67fae07b8c95e388986b6d83"
+      }
+    }
+  ],
+  "totalAmount": 1950,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Uttar khan, moddho para , hajibari masjid , Dhaka -1230 ",
+  "notes": "If you can send the products within 2 days, that would be great.\n\t",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-12T21:51:55.885Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-13T12:26:03.433Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680c39d68c95e388986ccd1e"
+  },
+  "invoice": "INV-O2504260001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "680c39988c95e388986ccd17"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "680c39d68c95e388986ccd1f"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "304/2/A, J.N Shaha Road, Lalbagh, Dhaka",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-04-26T01:41:42.232Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-26T05:18:43.929Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6836a202ee4e7d0b1286be4b"
+  },
+  "invoice": "INV-O2505280001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "67fe939c8c95e388986ba17f"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c6d47adf471f5f58b15d93"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 250,
+      "_id": {
+        "$oid": "6836a202ee4e7d0b1286be4c"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a4e686d0222889a0389eb1"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 170,
+      "_id": {
+        "$oid": "6836a202ee4e7d0b1286be4d"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a39a1b25f20cf018a7bc8b"
+      },
+      "size": "",
+      "color": "Cream",
+      "quantity": 1,
+      "price": 230,
+      "_id": {
+        "$oid": "6836a202ee4e7d0b1286be4e"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a2298c25f20cf018a7b8c7"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 170,
+      "_id": {
+        "$oid": "6836a202ee4e7d0b1286be4f"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a220fa25f20cf018a7b8ad"
+      },
+      "size": "Design 1",
+      "color": "",
+      "quantity": 1,
+      "price": 170,
+      "_id": {
+        "$oid": "6836a202ee4e7d0b1286be50"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a1f08725f20cf018a7b81f"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 230,
+      "_id": {
+        "$oid": "6836a202ee4e7d0b1286be51"
+      }
+    }
+  ],
+  "totalAmount": 1290,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Uttara 18 Diabari Shondhyamaloti Block C Flat 303",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-28T05:41:22.642Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-29T12:00:15.934Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686e58fef4d3f8f7e5ef6bef"
+  },
+  "invoice": "INV-O2507090001",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "686e5867f4d3f8f7e5ef6be8"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a2861c25f20cf018a7bb93"
+      },
+      "size": "32",
+      "color": "",
+      "quantity": 1,
+      "price": 2350,
+      "_id": {
+        "$oid": "686e58fef4d3f8f7e5ef6bf0"
+      }
+    }
+  ],
+  "totalAmount": 2420,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Dhaka,demra , konapara ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-07-09T11:56:46.732Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-29T06:06:46.067Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901f6b0e5894a0ad5a74d9d"
+  },
+  "invoice": "INV-O2510290001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68ffb17ee5894a0ad5a734c2"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5da6fd0222889a038a3ea"
+      },
+      "size": "32",
+      "color": "",
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "6901f6b0e5894a0ad5a74d9e"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67cd566e489d05b08f620830"
+      },
+      "size": "",
+      "color": "Coffee",
+      "quantity": 1,
+      "price": 550,
+      "_id": {
+        "$oid": "6901f6b0e5894a0ad5a74d9f"
+      }
+    }
+  ],
+  "totalAmount": 2350,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Khulna",
+  "address": "Zilla: Bagerhat, Upazilla : sharonkhola \n(Rajapur Bazar)",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-10-29T11:12:48.668Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T11:15:19.068Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d49202db81f09dc42e5f19"
+  },
+  "invoice": "INV-O2503150001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "67d3f11b489d05b08f62a01f"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5ebced0222889a038a4c5"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 1500,
+      "_id": {
+        "$oid": "67d49202db81f09dc42e5f1a"
+      }
+    }
+  ],
+  "totalAmount": 1570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "30 BK ganguli lane kayettuli,heritage apartment",
+  "notes": "Size 37/38 ",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-03-14T20:30:58.461Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-15T10:48:46.445Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681cb83aca1dfe41ce0a2b21"
+  },
+  "invoice": "INV-O2505080003",
+  "orderType": "order",
+  "customer": {
+    "$oid": "681cb7ffca1dfe41ce0a2aca"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "681cb83aca1dfe41ce0a2b22"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Hathkhola Road,Tikatuli,Dhaka",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-05-08T13:57:14.902Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-09T10:55:46.913Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c5a5aee4e7d0b128806e2"
+  },
+  "invoice": "INV-O2506010002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "67c6ab8adf471f5f58b1580e"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a39bb525f20cf018a7bc93"
+      },
+      "size": "40",
+      "color": "",
+      "quantity": 1,
+      "price": 2600,
+      "_id": {
+        "$oid": "683c5a5aee4e7d0b128806e3"
+      }
+    }
+  ],
+  "totalAmount": 2750,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Road-1, Lane-3, Block-A  (Razbari) Bashundhara Halishahar Chittagong",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-06-01T13:49:14.336Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-02T13:38:23.667Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689c3295e5894a0ad59d5b36"
+  },
+  "invoice": "INV-O2508130001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "689c315ee5894a0ad59d5b19"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "687e9214f4d3f8f7e5f0a3af"
+      },
+      "size": "",
+      "color": "Lavender",
+      "quantity": 1,
+      "price": 750,
+      "_id": {
+        "$oid": "689c3295e5894a0ad59d5b37"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68963b88e5894a0ad59ce6d8"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 330,
+      "_id": {
+        "$oid": "689c3295e5894a0ad59d5b38"
+      }
+    }
+  ],
+  "totalAmount": 1230,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Rangpur",
+  "address": "মদিনাপারা, লালমনিরহাট সদর, লালমনিরহাট.\n",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-08-13T06:37:09.302Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-15T10:40:39.174Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a9ca8ae5894a0ad59eadf3"
+  },
+  "invoice": "INV-O2508230001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68a95661e5894a0ad59ea130"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c14618df471f5f58b10431"
+      },
+      "size": "",
+      "color": "Black",
+      "quantity": 1,
+      "price": 1350,
+      "_id": {
+        "$oid": "68a9ca8ae5894a0ad59eadf4"
+      }
+    }
+  ],
+  "totalAmount": 1420,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "64/3 siddheshwari circular road dhaka 1217",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-08-23T14:04:58.669Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-24T12:13:12.772Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b349ebe5894a0ad59fe36c"
+  },
+  "invoice": "INV-O2508310001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68b349b5e5894a0ad59fe365"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "684afa87ee4e7d0b12898d0a"
+      },
+      "size": "L",
+      "color": "",
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "68b349ebe5894a0ad59fe36d"
+      }
+    }
+  ],
+  "totalAmount": 1720,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "56 kawla Shamshul ulum madrasa road dhaka house name:Alo chaya",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-08-30T18:58:51.490Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T11:54:53.099Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68bc3227e5894a0ad5a0bfe6"
+  },
+  "invoice": "INV-O2509060001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68bc31b2e5894a0ad5a0bfd8"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a5da6fd0222889a038a3ea"
+      },
+      "size": "38",
+      "color": "",
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "68bc3227e5894a0ad5a0bfe7"
+      }
+    }
+  ],
+  "totalAmount": 1720,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Block C,  Road 6, House 136",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-06T13:07:51.798Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-07T14:06:16.385Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c44feee5894a0ad5a172f1"
+  },
+  "invoice": "INV-O2509120003",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68c44f23e5894a0ad5a172c1"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6896365de5894a0ad59ce691"
+      },
+      "size": "M",
+      "color": "",
+      "quantity": 2,
+      "price": 1600,
+      "_id": {
+        "$oid": "68c44feee5894a0ad5a172f2"
+      }
+    }
+  ],
+  "totalAmount": 3270,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "dd",
+  "notes": "fdfd",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-12T16:53:02.045Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-14T11:40:30.376Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68cd366fe5894a0ad5a250aa"
+  },
+  "invoice": "INV-O2509190001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68cd3636e5894a0ad5a250a3"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68775310f4d3f8f7e5eff06c"
+      },
+      "size": "",
+      "color": "Brown",
+      "quantity": 1,
+      "price": 380,
+      "_id": {
+        "$oid": "68cd366fe5894a0ad5a250ab"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67d0a261489d05b08f625f7b"
+      },
+      "size": "",
+      "color": "Golden",
+      "quantity": 1,
+      "price": 170,
+      "_id": {
+        "$oid": "68cd366fe5894a0ad5a250ac"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67cd566e489d05b08f620830"
+      },
+      "size": "",
+      "color": "Black",
+      "quantity": 1,
+      "price": 550,
+      "_id": {
+        "$oid": "68cd366fe5894a0ad5a250ad"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a68697f94e0ba3f83d84e6"
+      },
+      "size": "",
+      "color": "Peach",
+      "quantity": 1,
+      "price": 270,
+      "_id": {
+        "$oid": "68cd366fe5894a0ad5a250ae"
+      }
+    }
+  ],
+  "totalAmount": 1520,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Rangpur",
+  "address": "Medical more,dhap,rangpur",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-19T10:54:39.965Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-20T10:59:41.703Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68e0e1b8e5894a0ad5a440a6"
+  },
+  "invoice": "INV-O2510040001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68e0e121e5894a0ad5a44074"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "68e0e1b8e5894a0ad5a440a7"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "3/3 bhogoboti benarjee road hatkhola tikatuli motijheel ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-10-04T08:58:32.361Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-05T10:36:49.089Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f09debe5894a0ad5a5a66d"
+  },
+  "invoice": "INV-O2510160001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68f09d18e5894a0ad5a5a664"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a3c2d8d0222889a03899b9"
+      },
+      "size": "30",
+      "color": "",
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "68f09debe5894a0ad5a5a66e"
+      }
+    }
+  ],
+  "totalAmount": 2050,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Khulna",
+  "address": "Meherpur sador\nMeherpur sonali bank",
+  "notes": "Meherpur Chuadanga er aidike porse division ta oi jonno khulna deta hoise",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-10-16T07:25:31.872Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-16T11:28:07.744Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6910afa1e5894a0ad5a8d4fc"
+  },
+  "invoice": "INV-O2511090001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6910af57e5894a0ad5a8d4f5"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67c4b296df471f5f58b13ef3"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 2500,
+      "_id": {
+        "$oid": "6910afa1e5894a0ad5a8d4fd"
+      }
+    }
+  ],
+  "totalAmount": 2570,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Flat A2 House number 399 C block 11 number road bashundhara ra ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-09T15:13:37.299Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-10T11:02:40.172Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692170bae5894a0ad5aa7a2b"
+  },
+  "invoice": "INV-O2511220001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "67c6ab8adf471f5f58b1580e"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6862a310f4d3f8f7e5ee6c35"
+      },
+      "size": "",
+      "color": "Multi colour",
+      "quantity": 2,
+      "price": 300,
+      "_id": {
+        "$oid": "692170bae5894a0ad5aa7a2c"
+      }
+    },
+    {
+      "product": {
+        "$oid": "684fbdbeee4e7d0b1289f17c"
+      },
+      "size": "",
+      "color": "Multi colour",
+      "quantity": 2,
+      "price": 320,
+      "_id": {
+        "$oid": "692170bae5894a0ad5aa7a2d"
+      }
+    }
+  ],
+  "totalAmount": 1390,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Road-1, Lane-3, Block-A (Raj Bari) Halishahar Bashundhara Chittagong",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-22T08:13:46.888Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-22T12:38:21.382Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68791a99f4d3f8f7e5f02a9d"
+  },
+  "invoice": "INV-O2507170001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68791a6bf4d3f8f7e5f02a93"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6870bb0cf4d3f8f7e5ef805b"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "68791a99f4d3f8f7e5f02a9e"
+      }
+    }
+  ],
+  "totalAmount": 370,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "1010/1, East Shewrapara, Dhaka, Bangladesh",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-07-17T15:45:29.254Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-18T12:19:35.053Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6893c7d9e5894a0ad59cb0ae"
+  },
+  "invoice": "INV-O2508070001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6893c77ce5894a0ad59cb0a6"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6888e851f4d3f8f7e5f18ca4"
+      },
+      "size": "",
+      "color": "Brown",
+      "quantity": 1,
+      "price": 720,
+      "_id": {
+        "$oid": "6893c7d9e5894a0ad59cb0af"
+      }
+    }
+  ],
+  "totalAmount": 790,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "House41 road 16 nikunja 2",
+  "notes": "Brown color one",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-08-06T21:23:37.808Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-07T05:52:32.886Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b0ad69e5894a0ad59f9645"
+  },
+  "invoice": "INV-O2508290001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68ae0735e5894a0ad59f6ac5"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67dc5556db81f09dc42faaed"
+      },
+      "size": "34",
+      "color": "",
+      "quantity": 1,
+      "price": 2600,
+      "_id": {
+        "$oid": "68b0ad69e5894a0ad59f9646"
+      }
+    }
+  ],
+  "totalAmount": 2750,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Bohoddarhat chandgaon Residential area , Chittagong\nBlock A\nRoad no 2\nHouse no X19\n",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-08-28T19:26:33.844Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T12:57:06.844Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d0d9ede5894a0ad5a2c9e3"
+  },
+  "invoice": "INV-O2509220001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "68d0d93fe5894a0ad5a2c9d8"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67dc70fbdb81f09dc42fad25"
+      },
+      "size": "42",
+      "color": "",
+      "quantity": 1,
+      "price": 2950,
+      "_id": {
+        "$oid": "68d0d9ede5894a0ad5a2c9e4"
+      }
+    }
+  ],
+  "totalAmount": 3100,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Panchlaish thana,golpahar mor amirbag abashik road 01,12 no house",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-09-22T05:09:01.144Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-24T12:30:25.573Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6912aa0ee5894a0ad5a90345"
+  },
+  "invoice": "INV-O2511110001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6912a888e5894a0ad5a90325"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a688c6f94e0ba3f83d852c"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 1480,
+      "_id": {
+        "$oid": "6912aa0ee5894a0ad5a90346"
+      }
+    }
+  ],
+  "totalAmount": 1550,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Flat A5, Cha 141/1/C, tropical homes lake nibash, gupipara, gulshan lake drive road, north badda, dhaka #1212",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-11T03:14:22.093Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-12T12:27:58.437Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6912c007e5894a0ad5a903d9"
+  },
+  "invoice": "INV-O2511110002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6895d49fe5894a0ad59cd786"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68ff1455e5894a0ad5a6f9db"
+      },
+      "size": "XL",
+      "color": "Blue",
+      "quantity": 1,
+      "price": 1580,
+      "_id": {
+        "$oid": "6912c007e5894a0ad5a903da"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68b13eeae5894a0ad59f9acb"
+      },
+      "size": "XL",
+      "color": "Black",
+      "quantity": 1,
+      "price": 1250,
+      "_id": {
+        "$oid": "6912c007e5894a0ad5a903db"
+      }
+    }
+  ],
+  "totalAmount": 2900,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Bushundhara r/a rd 8 block h house 438",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-11T04:48:07.176Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-12T10:29:39.756Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691815a0e5894a0ad5a9bf16"
+  },
+  "invoice": "INV-O2511150001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "69181543e5894a0ad5a9bf0f"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67bef612df471f5f58b0ea7e"
+      },
+      "size": "",
+      "color": "Coffee",
+      "quantity": 1,
+      "price": 350,
+      "_id": {
+        "$oid": "691815a0e5894a0ad5a9bf17"
+      }
+    }
+  ],
+  "totalAmount": 420,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "House 73 road 18 sector 7 uttara ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-15T05:54:40.431Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-15T12:58:19.986Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69293398e5894a0ad5ab77a6"
+  },
+  "invoice": "INV-O2511280001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "69293239e5894a0ad5ab778d"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67a4fbb3d0222889a0389f87"
+      },
+      "size": "34",
+      "color": "",
+      "quantity": 1,
+      "price": 1900,
+      "_id": {
+        "$oid": "69293398e5894a0ad5ab77a7"
+      }
+    }
+  ],
+  "totalAmount": 1970,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Rupaly bank,Sakhipur, tangail",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-11-28T05:31:04.409Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-28T13:06:17.403Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693e75da7a9d22852754b116"
+  },
+  "invoice": "INV-O2512140001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "67a3bfb9d0222889a0389947"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "692fd749e5894a0ad5ac0af8"
+      },
+      "size": "Free size",
+      "color": "Mauve",
+      "quantity": 1,
+      "price": 1400,
+      "_id": {
+        "$oid": "693e75da7a9d22852754b117"
+      }
+    }
+  ],
+  "totalAmount": 1470,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "house 19",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-12-14T08:31:22.526Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-14T08:58:57.794Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693ef1727a9d22852754c316"
+  },
+  "invoice": "INV-O2512140002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "693ef0cf7a9d22852754c30d"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6896365de5894a0ad59ce691"
+      },
+      "size": "M",
+      "color": "",
+      "quantity": 1,
+      "price": 1600,
+      "_id": {
+        "$oid": "693ef1727a9d22852754c317"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a5da6fd0222889a038a3ea"
+      },
+      "size": "32",
+      "color": "",
+      "quantity": 1,
+      "price": 1650,
+      "_id": {
+        "$oid": "693ef1727a9d22852754c318"
+      }
+    }
+  ],
+  "totalAmount": 3320,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Kaimpur,motlob tower, Narayanganj ",
+  "notes": "Plz parcel ta ami vacation er jonno last moment e order kortesi so 17 or 18 tarik sokaler moddhe deoya try korben",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-12-14T17:18:42.117Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-17T05:11:28.952Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693fb2ea6e9787d80bafec11"
+  },
+  "invoice": "INV-O2512150001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "693fb2b56e9787d80bafeb22"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68c7c434e5894a0ad5a1b0e5"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 400,
+      "_id": {
+        "$oid": "693fb2ea6e9787d80bafec12"
+      }
+    }
+  ],
+  "totalAmount": 470,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "83, North bashabo, Mozumdar bari ",
+  "notes": "Please send the fresh product ",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-12-15T07:04:10.894Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-15T10:53:02.731Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6943cb7c6e9787d80bb08656"
+  },
+  "invoice": "INV-O2512180001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6943cb2b6e9787d80bb0864f"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68127b5a8c95e388986d86d7"
+      },
+      "size": "",
+      "color": "White",
+      "quantity": 1,
+      "price": 2550,
+      "_id": {
+        "$oid": "6943cb7c6e9787d80bb08657"
+      }
+    }
+  ],
+  "totalAmount": 2620,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "22/ f satish sarker road gandaria dhaka ",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-12-18T09:38:04.698Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-19T12:21:02.752Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694bbf8d6e9787d80bb1fbea"
+  },
+  "invoice": "INV-O2512240001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6899c743e5894a0ad59d1fd0"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6862a310f4d3f8f7e5ee6c35"
+      },
+      "size": "",
+      "color": "White",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "694bbf8d6e9787d80bb1fbeb"
+      }
+    },
+    {
+      "product": {
+        "$oid": "694632326e9787d80bb0eb66"
+      },
+      "size": "",
+      "color": "White",
+      "quantity": 1,
+      "price": 120,
+      "_id": {
+        "$oid": "694bbf8d6e9787d80bb1fbec"
+      }
+    },
+    {
+      "product": {
+        "$oid": "694628b06e9787d80bb0e896"
+      },
+      "size": "",
+      "color": "White",
+      "quantity": 1,
+      "price": 120,
+      "_id": {
+        "$oid": "694bbf8d6e9787d80bb1fbed"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68efc73ee5894a0ad5a587f7"
+      },
+      "size": "Free size",
+      "color": "Off white",
+      "quantity": 1,
+      "price": 1300,
+      "_id": {
+        "$oid": "694bbf8d6e9787d80bb1fbee"
+      }
+    }
+  ],
+  "totalAmount": 1910,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Halishohor edgha bowbazar amtol fokirgoli",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-12-24T10:25:17.869Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-25T07:01:03.563Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694bc4966e9787d80bb1fc9b"
+  },
+  "invoice": "INV-O2512240002",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6899c743e5894a0ad59d1fd0"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "68f33d40e5894a0ad5a5ce85"
+      },
+      "size": "",
+      "color": "White",
+      "quantity": 1,
+      "price": 600,
+      "_id": {
+        "$oid": "694bc4966e9787d80bb1fc9c"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68ab58bfe5894a0ad59f270c"
+      },
+      "size": "",
+      "color": "Baby pink",
+      "quantity": 1,
+      "price": 1180,
+      "_id": {
+        "$oid": "694bc4966e9787d80bb1fc9d"
+      }
+    },
+    {
+      "product": {
+        "$oid": "689ed8dee5894a0ad59da205"
+      },
+      "size": "",
+      "color": "Off white",
+      "quantity": 1,
+      "price": 700,
+      "_id": {
+        "$oid": "694bc4966e9787d80bb1fc9e"
+      }
+    },
+    {
+      "product": {
+        "$oid": "689700b8e5894a0ad59cec61"
+      },
+      "size": "",
+      "color": "Maroon",
+      "quantity": 1,
+      "price": 65,
+      "_id": {
+        "$oid": "694bc4966e9787d80bb1fc9f"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68964217e5894a0ad59ce790"
+      },
+      "size": "S",
+      "color": "",
+      "quantity": 1,
+      "price": 170,
+      "_id": {
+        "$oid": "694bc4966e9787d80bb1fca0"
+      }
+    },
+    {
+      "product": {
+        "$oid": "6895c865e5894a0ad59cd5e8"
+      },
+      "size": "",
+      "color": "Pink",
+      "quantity": 1,
+      "price": 150,
+      "_id": {
+        "$oid": "694bc4966e9787d80bb1fca1"
+      }
+    },
+    {
+      "product": {
+        "$oid": "688bbce2e5894a0ad59c0821"
+      },
+      "size": "",
+      "color": "Baby pink",
+      "quantity": 1,
+      "price": 70,
+      "_id": {
+        "$oid": "694bc4966e9787d80bb1fca2"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a5edfad0222889a038a4e7"
+      },
+      "size": "35",
+      "color": "White",
+      "quantity": 1,
+      "price": 1050,
+      "_id": {
+        "$oid": "694bc4966e9787d80bb1fca3"
+      }
+    }
+  ],
+  "totalAmount": 4135,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "Halishohor edgha bowbazar amtol fokirgoli ctg",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-12-24T10:46:46.181Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-25T07:01:00.025Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69537a2a6e9787d80bb38941"
+  },
+  "invoice": "INV-O2512300001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "695379f66e9787d80bb3892c"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6950ee4f6e9787d80bb2c7dd"
+      },
+      "size": "",
+      "color": "",
+      "quantity": 1,
+      "price": 90,
+      "_id": {
+        "$oid": "69537a2a6e9787d80bb38942"
+      }
+    }
+  ],
+  "totalAmount": 240,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Chattogram",
+  "address": "fdsgfdg",
+  "notes": "sdfdgd",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2025-12-30T07:07:22.709Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-02T05:29:03.165Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "695dc68870cc0871a81706d2"
+  },
+  "invoice": "INV-O2601070001",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "695b67f070cc0871a816beea"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "688bbce2e5894a0ad59c0821"
+      },
+      "size": "",
+      "color": "Baby pink",
+      "quantity": 1,
+      "price": 70,
+      "_id": {
+        "$oid": "695dc68870cc0871a81706d3"
+      }
+    },
+    {
+      "product": {
+        "$oid": "694d19436e9787d80bb22f98"
+      },
+      "size": "S",
+      "color": "Off white",
+      "quantity": 1,
+      "price": 1620,
+      "_id": {
+        "$oid": "695dc68870cc0871a81706d4"
+      }
+    },
+    {
+      "product": {
+        "$oid": "6954f4f46e9787d80bb3e14e"
+      },
+      "size": "38",
+      "color": "Baby pink",
+      "quantity": 1,
+      "price": 1300,
+      "_id": {
+        "$oid": "695dc68870cc0871a81706d5"
+      }
+    }
+  ],
+  "totalAmount": 3060,
+  "shippingCost": 70,
+  "paymentStatus": "paid",
+  "paymentMethod": "bkash",
+  "transactionId": "Ipsum molestias cons",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "Vel qui totam sed di",
+  "notes": "Repellendus Volupta",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2026-01-07T02:35:52.114Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-07T04:49:52.077Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "695e38dc70cc0871a8174d97"
+  },
+  "invoice": "INV-O2601070002",
+  "orderType": "pre_order",
+  "customer": {
+    "$oid": "695e389770cc0871a8174d8c"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "67d2bf77489d05b08f627f73"
+      },
+      "size": "36",
+      "color": "Deep red",
+      "quantity": 1,
+      "price": 2000,
+      "_id": {
+        "$oid": "695e38dc70cc0871a8174d98"
+      }
+    },
+    {
+      "product": {
+        "$oid": "6949008c6e9787d80bb1b81e"
+      },
+      "size": "",
+      "color": "Coffee",
+      "quantity": 1,
+      "price": 380,
+      "_id": {
+        "$oid": "695e38dc70cc0871a8174d99"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68395c24ee4e7d0b1287769e"
+      },
+      "size": "",
+      "color": "Maroon",
+      "quantity": 1,
+      "price": 230,
+      "_id": {
+        "$oid": "695e38dc70cc0871a8174d9a"
+      }
+    }
+  ],
+  "totalAmount": 2760,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "pending",
+  "division": "Rangpur",
+  "address": "Saidpur, mesgate,Nilphamaari",
+  "notes": "",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2026-01-07T10:43:40.483Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-07T10:43:40.483Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6965157b70cc0871a818b963"
+  },
+  "invoice": "INV-O2601120001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6965149c70cc0871a818b955"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6940fe736e9787d80bb021b4"
+      },
+      "size": "",
+      "color": "Golden",
+      "quantity": 1,
+      "price": 320,
+      "_id": {
+        "$oid": "6965157b70cc0871a818b964"
+      }
+    }
+  ],
+  "totalAmount": 470,
+  "shippingCost": 150,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Rajshahi",
+  "address": "Saheb bazar, zero point, Rajshahi ",
+  "notes": "I have a tour on 15th January, so please send me the product in urgent delivery. ",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2026-01-12T15:38:35.255Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-14T06:35:08.431Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6968bafa70cc0871a81917c5"
+  },
+  "invoice": "INV-O2601150001",
+  "orderType": "order",
+  "customer": {
+    "$oid": "6968ba6770cc0871a81917b3"
+  },
+  "products": [
+    {
+      "product": {
+        "$oid": "6949008c6e9787d80bb1b81e"
+      },
+      "size": "",
+      "color": "Coffee",
+      "quantity": 1,
+      "price": 380,
+      "_id": {
+        "$oid": "6968bafa70cc0871a81917c6"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68d0f0cce5894a0ad5a2cd99"
+      },
+      "size": "",
+      "color": "Off white",
+      "quantity": 1,
+      "price": 200,
+      "_id": {
+        "$oid": "6968bafa70cc0871a81917c7"
+      }
+    },
+    {
+      "product": {
+        "$oid": "67a3b55e25f20cf018a7bd01"
+      },
+      "size": "",
+      "color": "Maroon",
+      "quantity": 1,
+      "price": 200,
+      "_id": {
+        "$oid": "6968bafa70cc0871a81917c8"
+      }
+    },
+    {
+      "product": {
+        "$oid": "6862a310f4d3f8f7e5ee6c35"
+      },
+      "size": "",
+      "color": "Blue",
+      "quantity": 1,
+      "price": 300,
+      "_id": {
+        "$oid": "6968bafa70cc0871a81917c9"
+      }
+    }
+  ],
+  "totalAmount": 1150,
+  "shippingCost": 70,
+  "paymentStatus": "pending",
+  "paymentMethod": "cash_on_delivery",
+  "transactionId": "",
+  "orderStatus": "confirmed",
+  "division": "Dhaka",
+  "address": "House 8 Road 6 Baridhara diplomatic zone \nGulshan Dhaka ",
+  "notes": "Please call before making delivery ",
+  "vat": 0,
+  "discount": 0,
+  "createdAt": {
+    "$date": "2026-01-15T10:01:30.424Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-16T09:14:53.004Z"
+  },
+  "__v": 0
+}]
